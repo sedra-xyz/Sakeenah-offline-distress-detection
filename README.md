@@ -80,7 +80,7 @@ What this means:
 Inter-annotator agreement on the hand-built test set: Cohen's kappa 0.86. Full tables are in `results/tables/`,
 and the reports are in `reports/`.
 
-## The demo website
+## The demo
 
 Two pages, in English and Arabic:
 
