@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/images/banner.png" alt="Sakeenah: an offline, bilingual companion for elderly Hajj pilgrims" width="100%"></p>
 
-# Sakeenah (سكينة)
+# Sakeenah 
 
 Sakeenah is a voice companion for elderly Hajj pilgrims. A pilgrim talks to it in Arabic (Gulf or Levantine) or English.
 When it hears distress, it asks **"Do you need help?"**, and after a yes it tells the pilgrim's campaign leader,
