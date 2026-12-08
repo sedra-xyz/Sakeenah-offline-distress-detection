@@ -1,0 +1,51 @@
+,,,,accuracy,accuracy,macro_f1,macro_f1
+,,,,mean,std,mean,std
+train,model,testset,condition,,,,
+bilingual,TF-IDF + Logistic Regression,ar_symptom,clean,0.516,0.0,0.525,0.0
+bilingual,TF-IDF + Logistic Regression,ar_symptom,noise10,0.489,0.0,0.495,0.0
+bilingual,TF-IDF + Logistic Regression,ar_symptom,noise20,0.468,0.0,0.471,0.0
+bilingual,TF-IDF + Logistic Regression,kaggle_asr,clean,0.904,0.0,0.854,0.0
+bilingual,TF-IDF + Logistic Regression,kaggle_asr,whisper,0.843,0.0,0.799,0.0
+bilingual,TF-IDF + Logistic Regression,kaggle_test,clean,0.905,0.0,0.847,0.0
+bilingual,TF-IDF + Logistic Regression,kaggle_test,noise10,0.863,0.0,0.793,0.0
+bilingual,TF-IDF + Logistic Regression,kaggle_test,noise20,0.779,0.0,0.644,0.0
+bilingual,TF-IDF + linear SVM,ar_symptom,clean,0.511,0.0,0.517,0.0
+bilingual,TF-IDF + linear SVM,ar_symptom,noise10,0.495,0.0,0.502,0.0
+bilingual,TF-IDF + linear SVM,ar_symptom,noise20,0.463,0.0,0.469,0.0
+bilingual,TF-IDF + linear SVM,kaggle_asr,clean,0.904,0.0,0.854,0.0
+bilingual,TF-IDF + linear SVM,kaggle_asr,whisper,0.838,0.0,0.785,0.0
+bilingual,TF-IDF + linear SVM,kaggle_test,clean,0.905,0.0,0.847,0.0
+bilingual,TF-IDF + linear SVM,kaggle_test,noise10,0.853,0.0,0.788,0.0
+bilingual,TF-IDF + linear SVM,kaggle_test,noise20,0.8,0.0,0.671,0.0
+bilingual,fastText,ar_symptom,clean,0.596,0.006,0.581,0.004
+bilingual,fastText,ar_symptom,noise10,0.57,0.006,0.566,0.006
+bilingual,fastText,ar_symptom,noise20,0.547,0.009,0.522,0.006
+bilingual,fastText,kaggle_asr,clean,0.854,0.0,0.797,0.0
+bilingual,fastText,kaggle_asr,whisper,0.788,0.0,0.736,0.002
+bilingual,fastText,kaggle_test,clean,0.842,0.0,0.785,0.0
+bilingual,fastText,kaggle_test,noise10,0.768,0.0,0.651,0.004
+bilingual,fastText,kaggle_test,noise20,0.747,0.0,0.617,0.0
+en_only,TF-IDF + Logistic Regression,ar_symptom,clean,0.242,0.0,0.056,0.0
+en_only,TF-IDF + Logistic Regression,ar_symptom,noise10,0.242,0.0,0.056,0.0
+en_only,TF-IDF + Logistic Regression,ar_symptom,noise20,0.242,0.0,0.056,0.0
+en_only,TF-IDF + Logistic Regression,kaggle_asr,clean,0.914,0.0,0.875,0.0
+en_only,TF-IDF + Logistic Regression,kaggle_asr,whisper,0.854,0.0,0.812,0.0
+en_only,TF-IDF + Logistic Regression,kaggle_test,clean,0.916,0.0,0.868,0.0
+en_only,TF-IDF + Logistic Regression,kaggle_test,noise10,0.863,0.0,0.793,0.0
+en_only,TF-IDF + Logistic Regression,kaggle_test,noise20,0.789,0.0,0.659,0.0
+en_only,TF-IDF + linear SVM,ar_symptom,clean,0.242,0.0,0.056,0.0
+en_only,TF-IDF + linear SVM,ar_symptom,noise10,0.242,0.0,0.056,0.0
+en_only,TF-IDF + linear SVM,ar_symptom,noise20,0.242,0.0,0.056,0.0
+en_only,TF-IDF + linear SVM,kaggle_asr,clean,0.909,0.0,0.871,0.0
+en_only,TF-IDF + linear SVM,kaggle_asr,whisper,0.848,0.0,0.811,0.0
+en_only,TF-IDF + linear SVM,kaggle_test,clean,0.905,0.0,0.859,0.0
+en_only,TF-IDF + linear SVM,kaggle_test,noise10,0.842,0.0,0.774,0.0
+en_only,TF-IDF + linear SVM,kaggle_test,noise20,0.8,0.0,0.665,0.0
+en_only,fastText,ar_symptom,clean,0.242,0.0,0.056,0.0
+en_only,fastText,ar_symptom,noise10,0.242,0.0,0.056,0.0
+en_only,fastText,ar_symptom,noise20,0.242,0.0,0.056,0.0
+en_only,fastText,kaggle_asr,clean,0.854,0.0,0.795,0.003
+en_only,fastText,kaggle_asr,whisper,0.793,0.0,0.755,0.004
+en_only,fastText,kaggle_test,clean,0.839,0.006,0.779,0.012
+en_only,fastText,kaggle_test,noise10,0.779,0.0,0.678,0.014
+en_only,fastText,kaggle_test,noise20,0.733,0.012,0.632,0.013

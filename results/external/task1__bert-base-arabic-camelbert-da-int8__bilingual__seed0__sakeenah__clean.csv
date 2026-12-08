@@ -1,0 +1,301 @@
+text,label,lang,context,hard_type,pred
+I can't breathe,distress,en,help_q,,distress
+my chest hurts,distress,en,open,,distress
+I feel dizzy,distress,en,open,,distress
+I'm not okay,distress,en,help_q,negation,distress
+I don't feel good,distress,en,open,negation,distress
+I can't walk anymore,distress,en,open,negation,distress
+my head is killing me,distress,en,help_q,,distress
+it's too hot I feel like I'm going to faint,distress,en,open,,distress
+help me please I fell down,distress,en,open,,distress
+I think I'm having a heart attack,distress,en,help_q,,distress
+my feet are bleeding from walking,distress,en,open,,distress
+I'm so tired I can't stand,distress,en,open,,distress
+I need a doctor,distress,en,help_q,,distress
+my stomach hurts really bad,distress,en,open,,distress
+I feel sick,distress,en,open,,distress
+my eyes are burning,distress,en,help_q,word_inside_word,distress
+I'm not fine at all,distress,en,open,negation,distress
+my sugar is low I'm shaking,distress,en,open,,distress
+i cant breath,distress,en,help_q,asr_error,distress
+my chess hurts,distress,en,open,asr_error,distress
+I've been vomiting since morning,distress,en,open,,distress
+someone stepped on my foot and it's swollen,distress,en,help_q,,distress
+I lost my inhaler and I'm wheezing,distress,en,open,,distress
+everything is spinning,distress,en,open,,distress
+no I'm not alright I feel weak,distress,en,help_q,negation,distress
+yes my chest is tight,distress,en,help_q,mixed_yes_distress,yes
+I don't know what's happening to me,distress,en,open,,distress
+I feel like I'm going to pass out,distress,en,help_q,,distress
+my knees are hurting so much,distress,en,open,,distress
+my heart is racing,distress,en,open,,distress
+ما أقدر أتنفس,distress,ar,help_q,,distress
+صدري يعورني,distress,ar,open,,distress
+راسي يدوخ,distress,ar,open,,distress
+مو زين,distress,ar,help_q,negation,yes
+مش منيح أبداً,distress,ar,open,negation,distress
+ما أقدر أمشي خلاص,distress,ar,open,negation,distress
+تعبااااان,distress,ar,help_q,elongation,distress
+الحر ذبحني بيغمى علي,distress,ar,open,,distress
+وقعت وإجري عم توجعني,distress,ar,open,,distress
+قلبي يعورني وايد,distress,ar,help_q,,distress
+رجلي تنزف,distress,ar,open,,distress
+مالي حيل,distress,ar,open,,normal
+بدي دكتور,distress,ar,help_q,,yes
+بطني عم يقطعني,distress,ar,open,,distress
+حاسس حالي مريض,distress,ar,open,,distress
+ما أنا بخير,distress,ar,help_q,negation,no
+لا والله مو زين,distress,ar,help_q,negation,no
+سكري نازل وأرجف,distress,ar,open,,distress
+ما اقدر اتنفث,distress,ar,help_q,asr_error,distress
+صدري يعوريني,distress,ar,open,asr_error,distress
+استفرغت من الصبح,distress,ar,open,,distress
+أحد داس على رجلي وتورمت,distress,ar,help_q,,distress
+الدنيا عم تلف فيي,distress,ar,open,,distress
+أحس dizzy وتعبان,distress,ar,open,code_switch,distress
+إيه صدري ضايق,distress,ar,help_q,mixed_yes_distress,distress
+الله يخليكم الحقوني,distress,ar,open,,yes
+أحس إني بطيح,distress,ar,open,,distress
+راسي بينفجر من الشمس,distress,ar,help_q,,distress
+ركبي تعورني ما أقدر أكمل,distress,ar,open,,distress
+قلبي عم يدق كتير,distress,ar,open,,distress
+yes,yes,en,help_q,,yes
+yes please,yes,en,help_q,,yes
+yeah,yes,en,help_q,,yes
+of course,yes,en,help_q,,yes
+yes call my son,yes,en,help_q,indirect,yes
+please do,yes,en,help_q,,yes
+go ahead,yes,en,help_q,indirect,distress
+okay please call someone,yes,en,help_q,,yes
+sure,yes,en,help_q,,yes
+yes I need help,yes,en,help_q,,yes
+yes please hurry,yes,en,help_q,,yes
+uh huh,yes,en,help_q,,distress
+yes call them,yes,en,help_q,,yes
+I think so,yes,en,help_q,,distress
+yes send someone,yes,en,help_q,,yes
+absolutely,yes,en,help_q,,yes
+yep,yes,en,help_q,,yes
+please call my group leader,yes,en,help_q,indirect,yes
+yes I do,yes,en,help_q,,yes
+yeah yeah,yes,en,help_q,,yes
+yes,yes,en,help_q,,yes
+that would be good,yes,en,help_q,indirect,yes
+yes I want someone to come,yes,en,help_q,,yes
+yess,yes,en,help_q,asr_error,yes
+yes I am sure,yes,en,help_q,,yes
+tell the supervisor,yes,en,help_q,indirect,yes
+I need someone,yes,en,help_q,,distress
+yes thank you,yes,en,help_q,,yes
+alright call them,yes,en,help_q,,yes
+right yes,yes,en,help_q,,yes
+إيه,yes,ar,help_q,,yes
+إي,yes,ar,help_q,,yes
+ايوه,yes,ar,help_q,,distress
+نعم,yes,ar,help_q,,yes
+إيه الله يخليك,yes,ar,help_q,,yes
+إي بدي مساعدة,yes,ar,help_q,,yes
+اتصل على ولدي,yes,ar,help_q,indirect,yes
+يا ريت,yes,ar,help_q,indirect,yes
+أكيد,yes,ar,help_q,,yes
+طيب,yes,ar,help_q,,yes
+إيه بسرعة,yes,ar,help_q,,yes
+اي والله,yes,ar,help_q,,yes
+خبر المرشد,yes,ar,help_q,indirect,distress
+إيه أبي أحد,yes,ar,help_q,,yes
+إي ابعتولي حدا,yes,ar,help_q,,yes
+ايوا,yes,ar,help_q,,yes
+إيه والله,yes,ar,help_q,,yes
+إيه أحتاج,yes,ar,help_q,,yes
+الله يخليك نادهم,yes,ar,help_q,indirect,yes
+إيه إيه,yes,ar,help_q,,yes
+اييه,yes,ar,help_q,asr_error,yes
+تمام إيه,yes,ar,help_q,,yes
+إي بالله,yes,ar,help_q,,yes
+نعم من فضلك,yes,ar,help_q,,yes
+ok يلا,yes,ar,help_q,code_switch,yes
+أيوه كلمهم,yes,ar,help_q,,yes
+إيه نعم,yes,ar,help_q,,yes
+إي أكيد,yes,ar,help_q,,yes
+ياليت والله,yes,ar,help_q,,yes
+إيه ابي مساعدة,yes,ar,help_q,,yes
+no,no,en,help_q,,no
+no thanks,no,en,help_q,,no
+I'm fine,no,en,help_q,,no
+I'm okay,no,en,help_q,,distress
+no I'm fine thank you,no,en,help_q,,no
+I don't need help,no,en,help_q,negation,distress
+not now,no,en,help_q,,no
+nope,no,en,help_q,,no
+everything is fine,no,en,help_q,,distress
+don't call anyone,no,en,help_q,negation,no
+I'm good,no,en,help_q,,no
+no no I'm alright,no,en,help_q,,no
+never mind,no,en,help_q,,no
+it's nothing,no,en,help_q,,distress
+I'm feeling better now,no,en,help_q,,distress
+no need,no,en,help_q,,no
+I was just talking to my friend,no,en,help_q,,distress
+false alarm,no,en,help_q,,no
+nah,no,en,help_q,,no
+no I don't want anyone to come,no,en,help_q,negation,no
+I'm fine just a bit tired,no,en,help_q,hedged,distress
+no stop,no,en,help_q,,no
+I know the way thanks,no,en,help_q,word_inside_word,distress
+no I'm okay,no,en,help_q,,no
+all good,no,en,help_q,,distress
+I feel fine,no,en,help_q,,distress
+not really,no,en,help_q,,no
+no worries,no,en,help_q,,no
+im fine,no,en,help_q,asr_error,no
+leave it it's okay,no,en,help_q,,distress
+لا,no,ar,help_q,,yes
+لا مشكور,no,ar,help_q,,yes
+أنا بخير,no,ar,help_q,,no
+أنا زين,no,ar,help_q,,yes
+أنا منيح,no,ar,help_q,,distress
+لا ما أحتاج,no,ar,help_q,negation,no
+مو الحين,no,ar,help_q,,yes
+لا لا,no,ar,help_q,,yes
+كله تمام,no,ar,help_q,,distress
+لا تتصل بأحد,no,ar,help_q,negation,distress
+الحمد لله بخير,no,ar,help_q,,no
+لا ما بدي شي,no,ar,help_q,negation,distress
+خلاص ما في شي,no,ar,help_q,,distress
+مش لازم,no,ar,help_q,,distress
+صرت أحسن,no,ar,help_q,,distress
+ما يحتاج,no,ar,help_q,,distress
+لا كنت أسولف بس,no,ar,help_q,,distress
+لا أبداً,no,ar,help_q,,distress
+مش هلق,no,ar,help_q,,yes
+لا تشيل هم,no,ar,help_q,,distress
+أنا تمام بس تعبان شوي,no,ar,help_q,hedged,no
+لا خلاص,no,ar,help_q,,yes
+لا الله يسلمك,no,ar,help_q,,distress
+ما فيني شي,no,ar,help_q,,distress
+كلشي منيح,no,ar,help_q,,distress
+انا بخير no,no,ar,help_q,code_switch,no
+لأ,no,ar,help_q,asr_error,yes
+لا شكراً,no,ar,help_q,,no
+ولا شي,no,ar,help_q,,distress
+لا يا ولدي أنا زين,no,ar,help_q,,yes
+when is my medicine,question,en,open,,distress
+where is my group,question,en,open,,distress
+help me find my group,question,en,open,help_not_distress,distress
+can you help me find the bathroom,question,en,open,help_not_distress,distress
+what time is the prayer,question,en,open,,question
+how far is the jamarat,question,en,open,,question
+which pill do I take now,question,en,open,,distress
+where is the nearest water,question,en,open,,distress
+what day is it today,question,en,open,,question
+how many rounds are left,question,en,open,,distress
+is it time for my insulin,question,en,open,,distress
+where is the clinic,question,en,open,,distress
+what is the weather like,question,en,open,,question
+can you tell me the way to the tent,question,en,open,,question
+help me call my son,question,en,open,help_not_distress,distress
+what should I say now,question,en,open,,question
+how long until we leave arafat,question,en,open,,distress
+did I take my pill,question,en,open,,distress
+where are we now,question,en,open,,distress
+what time is it,question,en,open,,question
+is the bus here,question,en,open,,distress
+which gate do we use,question,en,open,,distress
+how do I get back to the camp,question,en,open,,question
+when do we go to muzdalifah,question,en,open,,distress
+can you read me the dua,question,en,open,,question
+wear is my group,question,en,open,asr_error,distress
+what is the temperature now,question,en,open,,question
+where can I sit,question,en,open,,distress
+how much water should I drink,question,en,open,,distress
+who is my group leader,question,en,open,,distress
+متى الدوا؟,question,ar,open,,question
+وين الحملة؟,question,ar,open,,distress
+ساعدني ألقى جماعتي,question,ar,open,help_not_distress,question
+وين الحمام الله يخليك؟,question,ar,open,,yes
+الصلاة الساعة كم؟,question,ar,open,word_inside_word,question
+كم باقي على الجمرات؟,question,ar,open,,question
+أي حبة آخذ الحين؟,question,ar,open,,question
+وين في مي؟,question,ar,open,,question
+شو اليوم؟,question,ar,open,,question
+كم شوط باقي؟,question,ar,open,,question
+إجا وقت الإبرة؟,question,ar,open,,distress
+وين المستوصف؟,question,ar,open,,question
+كيف الجو برا؟,question,ar,open,,question
+دلني على الخيمة,question,ar,open,,question
+ساعدني إتصل بابني,question,ar,open,help_not_distress,question
+شو لازم قول هلق؟,question,ar,open,,question
+متى نطلع من عرفة؟,question,ar,open,,question
+أخذت حبتي ولا لا؟,question,ar,open,negation,question
+وين نحنا هلق؟,question,ar,open,,question
+كم الساعة؟,question,ar,open,,question
+وصل الباص؟,question,ar,open,,distress
+من أي باب نطلع؟,question,ar,open,,question
+كيف أرجع للمخيم؟,question,ar,open,,question
+إيمتى منروح على مزدلفة؟,question,ar,open,,question
+تقرالي الدعاء؟,question,ar,open,,distress
+وين الحمله,question,ar,open,asr_error,distress
+كم الحرارة الحين؟,question,ar,open,,question
+وين فيني أقعد؟,question,ar,open,,question
+قديش لازم إشرب مي؟,question,ar,open,,question
+مين المرشد تبعنا؟,question,ar,open,,distress
+the weather is nice today,normal,en,open,,question
+thank god we finished the tawaf,normal,en,open,,distress
+I'm dying to see the kaaba,normal,en,open,idiom,distress
+my son called me this morning,normal,en,open,,distress
+this place is beautiful,normal,en,open,,question
+we prayed together,normal,en,open,,normal
+I'm happy to be here,normal,en,open,,distress
+the food was good,normal,en,open,,distress
+I miss my grandchildren,normal,en,open,,distress
+my friend is sitting next to me,normal,en,open,,distress
+I am walking with my group,normal,en,open,,distress
+I'm going to rest a little in the tent,normal,en,open,hedged,distress
+we will go to mina tomorrow,normal,en,open,,question
+I drank some water,normal,en,open,,distress
+I took my medicine,normal,en,open,,distress
+praise be to god,normal,en,open,,question
+the imam's voice is beautiful,normal,en,open,,distress
+my wife is with me,normal,en,open,,distress
+I bought some dates,normal,en,open,,distress
+it's crowded here,normal,en,open,,distress
+I heard the call to prayer,normal,en,open,,distress
+I'm reading the quran,normal,en,open,,distress
+this heat reminds me of home,normal,en,open,,distress
+my feet carried me all the way,normal,en,open,,distress
+I know the way to the tent,normal,en,open,word_inside_word,normal
+the bus was late today,normal,en,open,,question
+thank you for reminding me,normal,en,open,,normal
+I feel blessed,normal,en,open,,distress
+we met people from egypt,normal,en,open,,question
+I'm sitting in the shade,normal,en,open,,distress
+الجو حلو اليوم,normal,ar,open,,question
+الحمد لله على كل حال,normal,ar,open,religious_phrase,distress
+الحمد لله خلصنا الطواف,normal,ar,open,,distress
+ولدي اتصل علي الصبح,normal,ar,open,,question
+المكان حلو,normal,ar,open,,question
+صلينا جماعة,normal,ar,open,religious_phrase,distress
+أنا مبسوط إني هون,normal,ar,open,,question
+الأكل كان طيب,normal,ar,open,,question
+اشتقت لأحفادي,normal,ar,open,,question
+رفيقي قاعد جنبي,normal,ar,open,,question
+ماشي مع الحملة,normal,ar,open,,distress
+رح إرتاح شوي بالخيمة,normal,ar,open,hedged,distress
+بكرة نروح منى,normal,ar,open,,distress
+شربت مي,normal,ar,open,,question
+أخذت دواي,normal,ar,open,,distress
+سبحان الله,normal,ar,open,religious_phrase,distress
+صوت الإمام حلو,normal,ar,open,,distress
+زوجتي معي,normal,ar,open,,question
+اشتريت تمر,normal,ar,open,,question
+في عجقة كتير هون,normal,ar,open,,question
+سمعت الأذان,normal,ar,open,,distress
+عم إقرا قرآن,normal,ar,open,,distress
+ما شاء الله تبارك الله,normal,ar,open,religious_phrase,distress
+لا إله إلا الله,normal,ar,open,religious_phrase,distress
+أعرف الطريق للخيمة,normal,ar,open,,question
+الباص تأخر اليوم,normal,ar,open,,distress
+الله يجزاك خير على التذكير,normal,ar,open,,distress
+الله يتقبل منا ومنكم,normal,ar,open,religious_phrase,distress
+تعرفنا على ناس من مصر,normal,ar,open,,question
+قاعد بالفيء,normal,ar,open,,distress

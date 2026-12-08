@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# large or machine-specific outputs from laptop runs
+results/external/*.pt
+results/models/_latency*
+
+# kept on this computer, not on GitHub
+_archive/
+.env
+website/data/
+videos/
+demo_cards/
+*.log

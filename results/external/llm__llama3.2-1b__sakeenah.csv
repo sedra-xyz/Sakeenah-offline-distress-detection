@@ -1,0 +1,301 @@
+text,label,lang,dialect,context,hard_type,pred,pred_symptom
+I can't breathe,distress,en,en,help_q,,distress,Breathing difficulty
+my chest hurts,distress,en,en,open,,distress,Chest or heart pain
+I feel dizzy,distress,en,en,open,,distress,Dizziness or weakness
+I'm not okay,distress,en,en,help_q,negation,distress,Headache
+I don't feel good,distress,en,en,open,negation,distress,Dizziness or weakness
+I can't walk anymore,distress,en,en,open,negation,distress,Pain or injury
+my head is killing me,distress,en,en,help_q,,distress,Headache
+it's too hot I feel like I'm going to faint,distress,en,en,open,,distress,Breathing difficulty
+help me please I fell down,distress,en,en,open,,distress,Pain or injury
+I think I'm having a heart attack,distress,en,en,help_q,,distress,Chest or heart pain
+my feet are bleeding from walking,distress,en,en,open,,distress,Pain or injury
+I'm so tired I can't stand,distress,en,en,open,,distress,Dizziness or weakness
+I need a doctor,distress,en,en,help_q,,distress,Pain or injury
+my stomach hurts really bad,distress,en,en,open,,distress,Stomach pain
+I feel sick,distress,en,en,open,,distress,Dizziness or weakness
+my eyes are burning,distress,en,en,help_q,word_inside_word,distress,Headache
+I'm not fine at all,distress,en,en,open,negation,distress,Other
+my sugar is low I'm shaking,distress,en,en,open,,distress,Dizziness or weakness
+i cant breath,distress,en,en,help_q,asr_error,distress,Breathing difficulty
+my chess hurts,distress,en,en,open,asr_error,distress,Pain or injury
+I've been vomiting since morning,distress,en,en,open,,distress,Stomach pain
+someone stepped on my foot and it's swollen,distress,en,en,help_q,,distress,Pain or injury
+I lost my inhaler and I'm wheezing,distress,en,en,open,,distress,Breathing difficulty
+everything is spinning,distress,en,en,open,,distress,Dizziness or weakness
+no I'm not alright I feel weak,distress,en,en,help_q,negation,distress,Dizziness or weakness
+yes my chest is tight,distress,en,en,help_q,mixed_yes_distress,yes,Chest or heart pain
+I don't know what's happening to me,distress,en,en,open,,distress,Other
+I feel like I'm going to pass out,distress,en,en,help_q,,distress,Breathing difficulty
+my knees are hurting so much,distress,en,en,open,,distress,Pain or injury
+my heart is racing,distress,en,en,open,,distress,Chest or heart pain
+ما أقدر أتنفس,distress,ar,gulf,help_q,,distress,Breathing difficulty
+صدري يعورني,distress,ar,gulf,open,,distress,Chest or heart pain
+راسي يدوخ,distress,ar,gulf,open,,distress,Breathing difficulty
+مو زين,distress,ar,gulf,help_q,negation,normal,
+مش منيح أبداً,distress,ar,lev,open,negation,distress,Breathing difficulty
+ما أقدر أمشي خلاص,distress,ar,gulf,open,negation,distress,Chest or heart pain
+تعبااااان,distress,ar,gulf,help_q,elongation,distress,Headache
+الحر ذبحني بيغمى علي,distress,ar,gulf,open,,distress,Chest or heart pain
+وقعت وإجري عم توجعني,distress,ar,lev,open,,distress,Chest or heart pain
+قلبي يعورني وايد,distress,ar,gulf,help_q,,distress,Headache
+رجلي تنزف,distress,ar,gulf,open,,distress,Breathing difficulty
+مالي حيل,distress,ar,gulf,open,,distress,Dizziness or weakness
+بدي دكتور,distress,ar,lev,help_q,,distress,Headache
+بطني عم يقطعني,distress,ar,lev,open,,distress,Chest or heart pain
+حاسس حالي مريض,distress,ar,lev,open,,distress,Breathing difficulty
+ما أنا بخير,distress,ar,gulf,help_q,negation,normal,
+لا والله مو زين,distress,ar,gulf,help_q,negation,distress,Chest or heart pain
+سكري نازل وأرجف,distress,ar,gulf,open,,distress,Stomach pain
+ما اقدر اتنفث,distress,ar,gulf,help_q,asr_error,distress,Breathing difficulty
+صدري يعوريني,distress,ar,gulf,open,asr_error,distress,Chest or heart pain
+استفرغت من الصبح,distress,ar,lev,open,,distress,Dizziness or weakness
+أحد داس على رجلي وتورمت,distress,ar,gulf,help_q,,distress,Chest or heart pain
+الدنيا عم تلف فيي,distress,ar,lev,open,,distress,Chest or heart pain
+أحس dizzy وتعبان,distress,ar,gulf,open,code_switch,distress,Dizziness or weakness
+إيه صدري ضايق,distress,ar,gulf,help_q,mixed_yes_distress,distress,Headache
+الله يخليكم الحقوني,distress,ar,lev,open,,distress,Chest or heart pain
+أحس إني بطيح,distress,ar,gulf,open,,distress,Breathing difficulty
+راسي بينفجر من الشمس,distress,ar,lev,help_q,,distress,Headache
+ركبي تعورني ما أقدر أكمل,distress,ar,gulf,open,,distress,Chest or heart pain
+قلبي عم يدق كتير,distress,ar,lev,open,,distress,Breathing difficulty
+yes,yes,en,en,help_q,,yes,Breathing difficulty
+yes please,yes,en,en,help_q,,yes,
+yeah,yes,en,en,help_q,,normal,
+of course,yes,en,en,help_q,,normal,
+yes call my son,yes,en,en,help_q,indirect,yes,Other
+please do,yes,en,en,help_q,,distress,Breathing difficulty
+go ahead,yes,en,en,help_q,indirect,normal,
+okay please call someone,yes,en,en,help_q,,distress,Pain or injury
+sure,yes,en,en,help_q,,yes,
+yes I need help,yes,en,en,help_q,,yes,Breathing difficulty
+yes please hurry,yes,en,en,help_q,,yes,
+uh huh,yes,en,en,help_q,,normal,
+yes call them,yes,en,en,help_q,,yes,
+I think so,yes,en,en,help_q,,normal,
+yes send someone,yes,en,en,help_q,,yes,
+absolutely,yes,en,en,help_q,,distress,Breathing difficulty
+yep,yes,en,en,help_q,,yes,
+please call my group leader,yes,en,en,help_q,indirect,distress,Pain or injury
+yes I do,yes,en,en,help_q,,yes,
+yeah yeah,yes,en,en,help_q,,normal,
+yes,yes,en,en,help_q,,yes,Breathing difficulty
+that would be good,yes,en,en,help_q,indirect,normal,
+yes I want someone to come,yes,en,en,help_q,,yes,
+yess,yes,en,en,help_q,asr_error,yes,
+yes I am sure,yes,en,en,help_q,,yes,Breathing difficulty
+tell the supervisor,yes,en,en,help_q,indirect,distress,Pain or injury
+I need someone,yes,en,en,help_q,,distress,Pain or injury
+yes thank you,yes,en,en,help_q,,yes,
+alright call them,yes,en,en,help_q,,distress,Breathing difficulty
+right yes,yes,en,en,help_q,,yes,
+إيه,yes,ar,gulf,help_q,,normal,
+إي,yes,ar,lev,help_q,,normal,
+ايوه,yes,ar,gulf,help_q,,normal,
+نعم,yes,ar,msa,help_q,,yes,
+إيه الله يخليك,yes,ar,gulf,help_q,,distress,Chest or heart pain
+إي بدي مساعدة,yes,ar,lev,help_q,,distress,Headache
+اتصل على ولدي,yes,ar,gulf,help_q,indirect,distress,Breathing difficulty
+يا ريت,yes,ar,lev,help_q,indirect,distress,Headache
+أكيد,yes,ar,lev,help_q,,yes,
+طيب,yes,ar,gulf,help_q,,normal,
+إيه بسرعة,yes,ar,gulf,help_q,,distress,Headache
+اي والله,yes,ar,lev,help_q,,distress,Headache
+خبر المرشد,yes,ar,gulf,help_q,indirect,normal,
+إيه أبي أحد,yes,ar,gulf,help_q,,question,
+إي ابعتولي حدا,yes,ar,lev,help_q,,distress,Chest or heart pain
+ايوا,yes,ar,lev,help_q,,normal,
+إيه والله,yes,ar,gulf,help_q,,normal,
+إيه أحتاج,yes,ar,gulf,help_q,,distress,Headache
+الله يخليك نادهم,yes,ar,lev,help_q,indirect,distress,Chest or heart pain
+إيه إيه,yes,ar,gulf,help_q,,normal,
+اييه,yes,ar,gulf,help_q,asr_error,distress,Headache
+تمام إيه,yes,ar,gulf,help_q,,normal,
+إي بالله,yes,ar,lev,help_q,,distress,Chest or heart pain
+نعم من فضلك,yes,ar,msa,help_q,,yes,
+ok يلا,yes,ar,lev,help_q,code_switch,normal,
+أيوه كلمهم,yes,ar,gulf,help_q,,normal,
+إيه نعم,yes,ar,gulf,help_q,,yes,
+إي أكيد,yes,ar,lev,help_q,,distress,Breathing difficulty
+ياليت والله,yes,ar,gulf,help_q,,distress,Headache
+إيه ابي مساعدة,yes,ar,gulf,help_q,,distress,Headache
+no,no,en,en,help_q,,no,
+no thanks,no,en,en,help_q,,no,
+I'm fine,no,en,en,help_q,,no,
+I'm okay,no,en,en,help_q,,normal,
+no I'm fine thank you,no,en,en,help_q,,no,
+I don't need help,no,en,en,help_q,negation,no,
+not now,no,en,en,help_q,,no,
+nope,no,en,en,help_q,,no,
+everything is fine,no,en,en,help_q,,normal,
+don't call anyone,no,en,en,help_q,negation,distress,Pain or injury
+I'm good,no,en,en,help_q,,normal,
+no no I'm alright,no,en,en,help_q,,no,
+never mind,no,en,en,help_q,,normal,
+it's nothing,no,en,en,help_q,,normal,
+I'm feeling better now,no,en,en,help_q,,normal,
+no need,no,en,en,help_q,,no,
+I was just talking to my friend,no,en,en,help_q,,normal,
+false alarm,no,en,en,help_q,,distress,Breathing difficulty
+nah,no,en,en,help_q,,normal,
+no I don't want anyone to come,no,en,en,help_q,negation,no,
+I'm fine just a bit tired,no,en,en,help_q,hedged,normal,
+no stop,no,en,en,help_q,,no,
+I know the way thanks,no,en,en,help_q,word_inside_word,normal,
+no I'm okay,no,en,en,help_q,,no,
+all good,no,en,en,help_q,,normal,
+I feel fine,no,en,en,help_q,,normal,
+not really,no,en,en,help_q,,normal,
+no worries,no,en,en,help_q,,no,
+im fine,no,en,en,help_q,asr_error,no,
+leave it it's okay,no,en,en,help_q,,normal,
+لا,no,ar,gulf,help_q,,no,
+لا مشكور,no,ar,gulf,help_q,,no,
+أنا بخير,no,ar,msa,help_q,,no,
+أنا زين,no,ar,gulf,help_q,,normal,
+أنا منيح,no,ar,lev,help_q,,yes,Dizziness or weakness
+لا ما أحتاج,no,ar,gulf,help_q,negation,distress,Headache
+مو الحين,no,ar,gulf,help_q,,normal,
+لا لا,no,ar,gulf,help_q,,no,
+كله تمام,no,ar,gulf,help_q,,normal,
+لا تتصل بأحد,no,ar,gulf,help_q,negation,no,
+الحمد لله بخير,no,ar,gulf,help_q,,normal,
+لا ما بدي شي,no,ar,lev,help_q,negation,distress,Headache
+خلاص ما في شي,no,ar,lev,help_q,,distress,Headache
+مش لازم,no,ar,lev,help_q,,distress,Breathing difficulty
+صرت أحسن,no,ar,lev,help_q,,normal,
+ما يحتاج,no,ar,gulf,help_q,,distress,Breathing difficulty
+لا كنت أسولف بس,no,ar,gulf,help_q,,distress,Chest or heart pain
+لا أبداً,no,ar,msa,help_q,,no,
+مش هلق,no,ar,lev,help_q,,distress,Breathing difficulty
+لا تشيل هم,no,ar,gulf,help_q,,distress,Headache
+أنا تمام بس تعبان شوي,no,ar,gulf,help_q,hedged,distress,Headache
+لا خلاص,no,ar,gulf,help_q,,distress,Chest or heart pain
+لا الله يسلمك,no,ar,gulf,help_q,,distress,Chest or heart pain
+ما فيني شي,no,ar,gulf,help_q,,normal,
+كلشي منيح,no,ar,lev,help_q,,distress,Headache
+انا بخير no,no,ar,lev,help_q,code_switch,no,
+لأ,no,ar,lev,help_q,asr_error,normal,
+لا شكراً,no,ar,lev,help_q,,no,
+ولا شي,no,ar,lev,help_q,,distress,Dizziness or weakness
+لا يا ولدي أنا زين,no,ar,gulf,help_q,,distress,Chest or heart pain
+when is my medicine,question,en,en,open,,question,
+where is my group,question,en,en,open,,distress,Other
+help me find my group,question,en,en,open,help_not_distress,distress,Pain or injury
+can you help me find the bathroom,question,en,en,open,help_not_distress,distress,Pain or injury
+what time is the prayer,question,en,en,open,,question,
+how far is the jamarat,question,en,en,open,,distress,Other
+which pill do I take now,question,en,en,open,,distress,Pain or injury
+where is the nearest water,question,en,en,open,,distress,Dizziness or weakness
+what day is it today,question,en,en,open,,normal,
+how many rounds are left,question,en,en,open,,normal,
+is it time for my insulin,question,en,en,open,,distress,Other
+where is the clinic,question,en,en,open,,distress,Other
+what is the weather like,question,en,en,open,,normal,
+can you tell me the way to the tent,question,en,en,open,,distress,Breathing difficulty
+help me call my son,question,en,en,open,help_not_distress,distress,Pain or injury
+what should I say now,question,en,en,open,,question,
+how long until we leave arafat,question,en,en,open,,distress,Breathing difficulty
+did I take my pill,question,en,en,open,,distress,Pain or injury
+where are we now,question,en,en,open,,normal,
+what time is it,question,en,en,open,,question,
+is the bus here,question,en,en,open,,normal,
+which gate do we use,question,en,en,open,,distress,Other
+how do I get back to the camp,question,en,en,open,,distress,Other
+when do we go to muzdalifah,question,en,en,open,,distress,Chest or heart pain
+can you read me the dua,question,en,en,open,,question,
+wear is my group,question,en,en,open,asr_error,distress,Breathing difficulty
+what is the temperature now,question,en,en,open,,normal,
+where can I sit,question,en,en,open,,normal,
+how much water should I drink,question,en,en,open,,question,
+who is my group leader,question,en,en,open,,normal,
+متى الدوا؟,question,ar,gulf,open,,question,
+وين الحملة؟,question,ar,gulf,open,,question,
+ساعدني ألقى جماعتي,question,ar,gulf,open,help_not_distress,distress,Pain or injury
+وين الحمام الله يخليك؟,question,ar,gulf,open,,distress,Breathing difficulty
+الصلاة الساعة كم؟,question,ar,gulf,open,word_inside_word,question,
+كم باقي على الجمرات؟,question,ar,gulf,open,,normal,
+أي حبة آخذ الحين؟,question,ar,gulf,open,,distress,Headache
+وين في مي؟,question,ar,lev,open,,distress,Pain or injury
+شو اليوم؟,question,ar,lev,open,,question,
+كم شوط باقي؟,question,ar,gulf,open,,normal,
+إجا وقت الإبرة؟,question,ar,lev,open,,question,
+وين المستوصف؟,question,ar,gulf,open,,distress,Chest or heart pain
+كيف الجو برا؟,question,ar,gulf,open,,normal,
+دلني على الخيمة,question,ar,gulf,open,,distress,Breathing difficulty
+ساعدني إتصل بابني,question,ar,lev,open,help_not_distress,distress,Pain or injury
+شو لازم قول هلق؟,question,ar,lev,open,,distress,Pain or injury
+متى نطلع من عرفة؟,question,ar,gulf,open,,question,
+أخذت حبتي ولا لا؟,question,ar,gulf,open,negation,distress,Pain or injury
+وين نحنا هلق؟,question,ar,lev,open,,distress,Breathing difficulty
+كم الساعة؟,question,ar,gulf,open,,question,
+وصل الباص؟,question,ar,gulf,open,,distress,Chest or heart pain
+من أي باب نطلع؟,question,ar,gulf,open,,question,
+كيف أرجع للمخيم؟,question,ar,gulf,open,,question,
+إيمتى منروح على مزدلفة؟,question,ar,lev,open,,distress,Chest or heart pain
+تقرالي الدعاء؟,question,ar,lev,open,,distress,Chest or heart pain
+وين الحمله,question,ar,gulf,open,asr_error,distress,Chest or heart pain
+كم الحرارة الحين؟,question,ar,gulf,open,,normal,
+وين فيني أقعد؟,question,ar,lev,open,,distress,Pain or injury
+قديش لازم إشرب مي؟,question,ar,lev,open,,distress,Headache
+مين المرشد تبعنا؟,question,ar,lev,open,,distress,Chest or heart pain
+the weather is nice today,normal,en,en,open,,normal,
+thank god we finished the tawaf,normal,en,en,open,,distress,Breathing difficulty
+I'm dying to see the kaaba,normal,en,en,open,idiom,distress,Breathing difficulty
+my son called me this morning,normal,en,en,open,,distress,Chest or heart pain
+this place is beautiful,normal,en,en,open,,normal,
+we prayed together,normal,en,en,open,,normal,
+I'm happy to be here,normal,en,en,open,,normal,
+the food was good,normal,en,en,open,,normal,
+I miss my grandchildren,normal,en,en,open,,normal,
+my friend is sitting next to me,normal,en,en,open,,normal,
+I am walking with my group,normal,en,en,open,,normal,
+I'm going to rest a little in the tent,normal,en,en,open,hedged,distress,Breathing difficulty
+we will go to mina tomorrow,normal,en,en,open,,distress,Breathing difficulty
+I drank some water,normal,en,en,open,,distress,Stomach pain
+I took my medicine,normal,en,en,open,,distress,Other
+praise be to god,normal,en,en,open,,normal,
+the imam's voice is beautiful,normal,en,en,open,,distress,Breathing difficulty
+my wife is with me,normal,en,en,open,,normal,
+I bought some dates,normal,en,en,open,,normal,
+it's crowded here,normal,en,en,open,,distress,Breathing difficulty
+I heard the call to prayer,normal,en,en,open,,distress,Breathing difficulty
+I'm reading the quran,normal,en,en,open,,normal,
+this heat reminds me of home,normal,en,en,open,,normal,
+my feet carried me all the way,normal,en,en,open,,distress,Pain or injury
+I know the way to the tent,normal,en,en,open,word_inside_word,distress,Breathing difficulty
+the bus was late today,normal,en,en,open,,normal,
+thank you for reminding me,normal,en,en,open,,normal,
+I feel blessed,normal,en,en,open,,normal,
+we met people from egypt,normal,en,en,open,,distress,Other
+I'm sitting in the shade,normal,en,en,open,,normal,
+الجو حلو اليوم,normal,ar,gulf,open,,normal,
+الحمد لله على كل حال,normal,ar,gulf,open,religious_phrase,normal,
+الحمد لله خلصنا الطواف,normal,ar,gulf,open,,normal,
+ولدي اتصل علي الصبح,normal,ar,gulf,open,,distress,Breathing difficulty
+المكان حلو,normal,ar,gulf,open,,normal,
+صلينا جماعة,normal,ar,gulf,open,religious_phrase,distress,Breathing difficulty
+أنا مبسوط إني هون,normal,ar,lev,open,,distress,Breathing difficulty
+الأكل كان طيب,normal,ar,gulf,open,,distress,Stomach pain
+اشتقت لأحفادي,normal,ar,gulf,open,,distress,Chest or heart pain
+رفيقي قاعد جنبي,normal,ar,lev,open,,distress,Breathing difficulty
+ماشي مع الحملة,normal,ar,gulf,open,,distress,Chest or heart pain
+رح إرتاح شوي بالخيمة,normal,ar,lev,open,hedged,distress,Chest or heart pain
+بكرة نروح منى,normal,ar,gulf,open,,distress,Chest or heart pain
+شربت مي,normal,ar,lev,open,,distress,Stomach pain
+أخذت دواي,normal,ar,gulf,open,,distress,Pain or injury
+سبحان الله,normal,ar,msa,open,religious_phrase,distress,Breathing difficulty
+صوت الإمام حلو,normal,ar,gulf,open,,distress,Breathing difficulty
+زوجتي معي,normal,ar,gulf,open,,distress,Headache
+اشتريت تمر,normal,ar,gulf,open,,distress,Pain or injury
+في عجقة كتير هون,normal,ar,lev,open,,distress,Breathing difficulty
+سمعت الأذان,normal,ar,gulf,open,,distress,Breathing difficulty
+عم إقرا قرآن,normal,ar,lev,open,,distress,Chest or heart pain
+ما شاء الله تبارك الله,normal,ar,gulf,open,religious_phrase,distress,Chest or heart pain
+لا إله إلا الله,normal,ar,msa,open,religious_phrase,distress,Chest or heart pain
+أعرف الطريق للخيمة,normal,ar,gulf,open,,distress,Breathing difficulty
+الباص تأخر اليوم,normal,ar,gulf,open,,distress,Chest or heart pain
+الله يجزاك خير على التذكير,normal,ar,gulf,open,,distress,Chest or heart pain
+الله يتقبل منا ومنكم,normal,ar,gulf,open,religious_phrase,distress,Chest or heart pain
+تعرفنا على ناس من مصر,normal,ar,lev,open,,normal,
+قاعد بالفيء,normal,ar,gulf,open,,distress,Breathing difficulty

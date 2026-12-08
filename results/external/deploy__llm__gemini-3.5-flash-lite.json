@@ -1,0 +1,1 @@
+{"model": "gemini-3.5-flash-lite", "backend": "gemini", "median_ms": 1519.9185000965372, "p95_ms": 4966.388289968017, "offline": false, "n_api_calls": 635}

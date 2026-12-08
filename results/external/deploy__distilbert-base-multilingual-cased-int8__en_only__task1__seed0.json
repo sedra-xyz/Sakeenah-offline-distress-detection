@@ -1,0 +1,1 @@
+{"model": "distilbert-base-multilingual-cased (8-bit)", "task": 1, "seed": 0, "threshold": 0.9505000114440918, "size_mb": 412.208819, "median_ms": 44.730400026310235, "p95_ms": 66.48822508868761, "offline": true}

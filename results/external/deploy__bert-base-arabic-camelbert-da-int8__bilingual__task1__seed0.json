@@ -1,0 +1,1 @@
+{"model": "bert-base-arabic-camelbert-da (8-bit)", "train": "bilingual", "task": 1, "seed": 0, "threshold": 0.125, "size_mb": 179.904584, "median_ms": 22.25949999410659, "p95_ms": 34.39391001593321, "offline": true}

@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sakeenah</title>
+<meta name="description" content="Sakeenah: an offline, bilingual companion for elderly Hajj pilgrims. A university NLP prototype.">
+<meta name="theme-color" content="#0E2E36">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/sakeenah.css">
+</head>
+<body>
+<div class="pg demo2" id="pg">
+<header class="top"><div class="wrap">
+  <span class="brand"><span data-logo="44"></span><div><b>Sakeenah</b><span lang="ar">سكينة</span></div></span>
+  <span class="top-note hide-sm" data-t="proto"></span>
+  <div class="lang" role="group" aria-label="Language" style="margin-inline-start:auto"><a href="?lang=en" data-lang="en" lang="en">EN</a><a href="?lang=ar" data-lang="ar" lang="ar">عربي</a></div>
+</div></header>
+
+<main class="wrap demo-wrap">
+  <section class="demo-intro">
+    <h1 data-t="title"></h1>
+    <p class="lede" data-t="what"></p>
+    <p class="lede" data-t="sub"></p>
+  </section>
+
+  <section class="levels" aria-labelledby="lvH">
+    <h2 id="lvH" data-t="lv_h"></h2>
+    <div class="levels-grid">
+      <article class="lv lv--on">
+        <div class="lv-top"><span class="lv-n" data-n="1"></span><div><h3 data-t="l1_t"></h3><p data-t="l1_m"></p></div></div>
+        <p class="lv-role"><span data-icon="device" data-size="18"></span><span data-t="l1_role"></span></p>
+        <p class="lv-p" data-t="l1_p"></p>
+        <dl class="lv-stats"><div><dt data-t="s_catch"></dt><dd data-num="85%"></dd></div><div><dt data-t="s_real"></dt><dd data-num="67%"></dd></div><div><dt data-t="s_time"></dt><dd data-t="l1_time"></dd></div><div><dt data-t="s_net"></dt><dd data-t="no_"></dd></div></dl>
+        <p class="lv-live" id="live1"></p>
+      </article>
+      <article class="lv lv--off">
+        <div class="lv-top"><span class="lv-n" data-n="2"></span><div><h3 data-t="l2_t"></h3><p data-t="l2_m"></p></div></div>
+        <p class="lv-role"><span data-icon="server" data-size="18"></span><span data-t="l2_role"></span></p>
+        <p class="lv-p" data-t="l2_p"></p>
+        <dl class="lv-stats"><div><dt data-t="s_catch"></dt><dd data-num="95%"></dd></div><div class="bad"><dt data-t="s_real"></dt><dd data-num="35%"></dd></div><div><dt data-t="s_time"></dt><dd data-t="l2_time"></dd></div><div><dt data-t="s_net"></dt><dd data-t="no_"></dd></div></dl>
+        <p class="lv-live" id="live2"></p>
+      </article>
+      <article class="lv">
+        <div class="lv-top"><span class="lv-n" data-n="3"></span><div><h3 data-t="l3_t"></h3><p data-t="l3_m"></p></div></div>
+        <p class="lv-role"><span data-icon="cloud" data-size="18"></span><span data-t="l3_role"></span></p>
+        <p class="lv-p" data-t="l3_p"></p>
+        <dl class="lv-stats"><div><dt data-t="s_catch"></dt><dd data-num="98%"></dd></div><div><dt data-t="s_real"></dt><dd data-num="92%"></dd></div><div><dt data-t="s_time"></dt><dd data-t="l3_time"></dd></div><div><dt data-t="s_net"></dt><dd data-t="yes_"></dd></div></dl>
+        <p class="lv-live" id="live3"></p>
+      </article>
+    </div>
+    <p class="lv-sum"><span data-icon="check" data-size="20"></span><span data-t="together"></span></p>
+    <p class="lv-note" data-t="measured"></p>
+  </section>
+
+  <section class="demo-console" aria-label="Demo controls">
+    <div class="demo-console-row">
+      <span class="sk-demo-tag">DEMO</span>
+      <div class="demo-seg" role="group" id="netSeg" data-t-label="net">
+        <button data-net="1"><span data-icon="signal" data-size="18"></span><span data-t="net_on"></span></button>
+        <button data-net="0"><span data-icon="nosignal" data-size="18"></span><span data-t="net_off"></span></button>
+      </div>
+      <label class="sk-demo-ctl"><button class="sk-demo-sw" role="switch" id="cmpSw" aria-checked="true"></button><span data-t="compare"></span></label>
+      <label class="sk-demo-ctl"><button class="sk-demo-sw" role="switch" id="whySw" aria-checked="false"></button><span data-t="why"></span></label>
+      <button class="sk-demo-btn demo-restart" id="restart"><span data-icon="restart" data-size="18"></span><span data-t="restart"></span></button>
+    </div>
+    <div class="demo-scen-head" data-t="scen_h"></div>
+    <div class="demo-scenarios" id="scenarios"></div>
+  </section>
+
+  <div class="demo-flow" id="flow">
+    <section class="flow-col" aria-labelledby="h1c">
+      <header class="flow-h"><span class="flow-n" data-icon="device"></span><div><h2 id="h1c" data-t="c1"></h2><p data-t="c1s"></p></div></header>
+      <div class="demo-phone"><div class="app" id="app">
+        <div class="phone-status"><span id="pclock">12:03</span><span class="phone-notch" aria-hidden="true"></span><span id="psig"></span></div>
+        <div class="app-bar"><span data-logo="40"></span><span class="nm" data-t="brand"></span></div>
+        <div style="padding:0 16px 8px" id="conn"></div>
+        <div class="sk-thread" id="thread" aria-live="polite"></div>
+        <div class="app-dock" style="padding-top:8px">
+          <div id="dockTop"></div>
+          <form id="form" class="demo-form">
+            <button type="button" class="sk-talk" id="talk"><span data-icon="mic"></span></button>
+            <div class="sk-composer"><input class="sk-input" id="input" autocomplete="off"><button class="sk-send" id="sendBtn" type="submit"><span data-icon="send"></span></button></div>
+          </form>
+        </div>
+      </div></div>
+    </section>
+
+    <div class="flow-link" id="link1" aria-hidden="true"><span data-icon="arrow"></span></div>
+
+    <section class="flow-col" aria-labelledby="h2c">
+      <header class="flow-h"><span class="flow-n" data-icon="wave"></span><div><h2 id="h2c" data-t="c2"></h2><p data-t="c2s"></p></div></header>
+      <div class="insp" id="insp" aria-live="polite"></div>
+    </section>
+
+    <div class="flow-link" id="link2" aria-hidden="true"><span data-icon="arrow"></span></div>
+
+    <section class="flow-col lead" aria-labelledby="h3c">
+      <header class="flow-h"><span class="flow-n" data-icon="users"></span><div><h2 id="h3c" data-t="c3"></h2><p data-t="c3s"></p></div></header>
+      <div class="dash-mini">
+        <div class="dash-mini-top"><span data-t="camp"></span><span class="sample-tag" data-t="sample"></span></div>
+        <div style="padding:16px;display:flex;flex-direction:column;gap:14px">
+          <div class="kpis" id="kpis"></div>
+          <div id="alerts" style="display:flex;flex-direction:column;gap:12px" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-foot"><div class="wrap">
+  <p data-t="foot"></p>
+  <a class="emerg-mini" href="tel:997"><span data-icon="phone" data-size="18"></span><span data-t="emerg"></span></a>
+</div></footer>
+</div>
+
+<script src="js/sakeenah-nlp.js"></script>
+<script src="js/common.js"></script>
+<script src="js/speech.js"></script>
+<script>
+const EN = { proto: 'University NLP prototype', title: 'Try Sakeenah',
+  what: 'Sakeenah is a voice companion for elderly Hajj pilgrims. It notices when someone needs help, asks them, and tells their campaign leader, even when there is no mobile signal.',
+  sub: 'Type something a tired pilgrim might say, in Arabic or English, and watch what each part of the system does with it.',
+  lv_h: 'Three levels, from the phone to the cloud',
+  l1_t: 'Level 1: the phone', l1_m: 'TF-IDF + linear SVM, 1.6 MB', l1_role: 'Used for every message',
+  l1_p: 'A small model that runs on the phone itself. It reads every message, with or without signal.',
+  l2_t: 'Level 2: the camp server', l2_m: 'Llama 3.2 1B, about 1.3 GB', l2_role: 'Tested, not used',
+  l2_p: 'A small AI model on a laptop in the camp, no internet needed. It raised too many false alarms, so Sakeenah does not rely on it.',
+  l3_t: 'Level 3: the cloud', l3_m: 'Gemini 3.5 Flash-Lite', l3_role: 'Only when the phone is unsure',
+  l3_p: 'The most accurate, but it needs internet. Sakeenah asks it only when the phone is unsure and there is signal.',
+  s_catch: 'Distress caught', s_real: 'Alarms that were real', s_time: 'Time per message', s_net: 'Needs internet', yes_: 'Yes', no_: 'No',
+  l1_time: '0.1 ms', l2_time: '2.4 s', l3_time: '1.5 s',
+  together: 'Sakeenah = Level 1 for every message + Level 3 when Level 1 is unsure. Together they catch 97% of distress messages, and the cloud is needed for 38% of messages.',
+  measured: 'Measured on our held-out test set of 300 sentences, half Arabic and half English.',
+  live1: 'Ready in this browser', live1_wait: 'Loading the model…', live2_on: 'Running on this computer', live2_off: 'Not running right now. Only used for comparison.',
+  live3_on: 'Connected', live3_off: 'Not connected right now. Sakeenah still works with Level 1 alone.', live3_nosig: 'No signal right now',
+  net: 'Network', net_on: 'Signal on', net_off: 'No signal', compare: 'Ask all three levels', why: 'Show labels in chat', restart: 'Clear',
+  scen_h: 'Examples', brand: 'Sakeenah', sample: 'Sample data',
+  c1: 'Pilgrim', c1s: "Abu Khalid's phone", c2: 'What each level says', c2s: 'For the last message', c3: 'Campaign leader', c3s: "Abu Salem's screen",
+  online: 'Online · cloud help available', onlineNoCloud: 'Online', offline: 'No signal · Sakeenah still understands you', queued: '{n} request waiting for signal', queuedN: '{n} requests waiting for signal',
+  yes: 'Yes, I need help', no: "No, I'm fine", talk: 'Hold to talk', listening: "I'm listening…", ph: 'Or type here…', send: 'Send',
+  q1: "I'm tired", q2: "I'm lost", q3: "I can't breathe well", camp: 'Al-Noor Hajj Campaign, Group 3',
+  k1: 'Open requests', k2: 'Waiting for signal', k3: 'Pilgrims', place: 'Mina camp 47',
+  empty_t: 'No one needs help right now', empty_p: 'Requests show up here when a pilgrim says yes.', mark: 'Mark as handled',
+  st_wait: 'Waiting for signal', st_rec: 'Received', st_hand: 'Handled', wait_note: 'Saved on the phone. Sends when the signal is back.',
+  mic_no: "Voice doesn't work in this browser. Type instead.",
+  i_empty_t: 'Nothing yet', i_empty_p: 'Send a message and the answer from each level shows up here.',
+  i_said: 'Message', i_clean: 'Cleaned up', i_sym: 'Symptom', i_steps: 'What Sakeenah did',
+  i_line: '{p} line', i_ctx: 'Reply to “Do you need help?”, so only yes, no or distress count.',
+  i_button: 'Button pressed', i_button_p: 'Buttons skip the models.',
+  b_used: 'Used', b_unsure: 'Unsure', b_cmp: 'For comparison',
+  l_wait: 'Asking…', l2_off: 'Not running right now', l3_off: 'Not connected right now', l_nosig: 'No signal', l_err: "Couldn't reach it", l_skip: 'Not asked',
+  st1_y: 'Distress {p}, over the {t} line', st1_n: 'Distress {p}, under the {t} line',
+  st2_unsure: 'Level 1 is not confident enough', st2_sure: 'Level 1 is confident: {l} ({p})',
+  st3_cloud: 'Level 3 decided: {l}', st3_nocloud: "Couldn't reach Level 3", st3_notset: 'Level 3 is not connected, so Sakeenah asks the pilgrim', st3_off: 'No signal for Level 3',
+  out_ask: 'Asks “Do you need help?”', out_answer: 'Just replies, no alert', out_alert: 'Alert sent to the leader', out_saved: 'Alert saved, sends when signal is back', out_fine: 'Pilgrim is fine, no alert',
+  foot: 'Sakeenah is a university project for CS-4083 Text Mining & NLP. It is a prototype, not a medical device. Names and the campaign are sample data.',
+  emerg: 'Emergency: Saudi Red Crescent 997',
+  labels: { distress: 'Distress', yes: 'Yes', no: 'No', question: 'Question', normal: 'Normal chat' },
+  names: { pilgrim: 'Abu Khalid', leader: 'Abu Salem' } };
+const AR = { proto: 'نموذج أولي جامعي', title: 'جرّب سكينة',
+  what: 'سكينة رفيق صوتي لكبار السن من الحجاج. تلاحظ حين يحتاج أحدهم المساعدة، فتسأله، وتُبلغ مشرف حملته، حتى بدون شبكة.',
+  sub: 'اكتب شيئاً قد يقوله حاج متعب، بالعربي أو بالإنجليزي، وشوف ماذا يفعل كل جزء من النظام.',
+  lv_h: 'ثلاثة مستويات، من الهاتف إلى السحابة',
+  l1_t: 'المستوى ١: الهاتف', l1_m: 'TF-IDF مع SVM خطي، ١٫٦ ميغابايت', l1_role: 'يُستخدم لكل رسالة',
+  l1_p: 'نموذج صغير يعمل على الهاتف نفسه، ويقرأ كل رسالة بشبكة أو بدونها.',
+  l2_t: 'المستوى ٢: خادم المخيم', l2_m: 'Llama 3.2 1B، نحو ١٫٣ غيغابايت', l2_role: 'جُرّب ولم يُعتمد',
+  l2_p: 'نموذج ذكاء اصطناعي صغير على حاسوب في المخيم، بلا إنترنت. أطلق إنذارات خاطئة كثيرة، فلا تعتمد عليه سكينة.',
+  l3_t: 'المستوى ٣: السحابة', l3_m: 'Gemini 3.5 Flash-Lite', l3_role: 'فقط حين لا يكون الهاتف متأكداً',
+  l3_p: 'الأدق، لكنه يحتاج إنترنت. تسأله سكينة فقط حين لا يكون الهاتف متأكداً وتوجد شبكة.',
+  s_catch: 'رسائل الضيق الملتقطة', s_real: 'إنذارات صحيحة', s_time: 'الوقت لكل رسالة', s_net: 'يحتاج إنترنت', yes_: 'نعم', no_: 'لا',
+  l1_time: '٠٫١ م.ث', l2_time: '٢٫٤ ث', l3_time: '١٫٥ ث',
+  together: 'سكينة = المستوى ١ لكل رسالة + المستوى ٣ حين لا يكون المستوى ١ متأكداً. معاً يلتقطان ٩٧٪ من رسائل الضيق، وتُحتاج السحابة في ٣٨٪ من الرسائل.',
+  measured: 'قيست على مجموعة الاختبار المحجوزة: ٣٠٠ جملة، نصفها عربي ونصفها إنجليزي.',
+  live1: 'جاهز في هذا المتصفح', live1_wait: 'جارٍ تحميل النموذج…', live2_on: 'يعمل على هذا الحاسوب', live2_off: 'لا يعمل الآن. يُستخدم للمقارنة فقط.',
+  live3_on: 'متصل', live3_off: 'غير متصل الآن. سكينة تعمل بالمستوى ١ وحده.', live3_nosig: 'لا توجد شبكة الآن',
+  net: 'الشبكة', net_on: 'الشبكة تعمل', net_off: 'لا توجد شبكة', compare: 'اسأل المستويات الثلاثة', why: 'أظهر التصنيف في المحادثة', restart: 'مسح',
+  scen_h: 'أمثلة', brand: 'سكينة', sample: 'بيانات تجريبية',
+  c1: 'الحاج', c1s: 'هاتف أبو خالد', c2: 'ماذا يقول كل مستوى', c2s: 'لآخر رسالة', c3: 'مشرف الحملة', c3s: 'شاشة أبو سالم',
+  online: 'متصل · المساعدة السحابية متاحة', onlineNoCloud: 'متصل', offline: 'لا توجد شبكة · سكينة تفهمك', queued: 'طلب واحد بانتظار الشبكة', queuedN: '{n} طلبات بانتظار الشبكة',
+  yes: 'نعم، أحتاج مساعدة', no: 'لا، أنا بخير', talk: 'اضغط وتكلّم', listening: 'أسمعك…', ph: 'أو اكتب هنا…', send: 'إرسال',
+  q1: 'تعبان', q2: 'ضايع', q3: 'ما أقدر أتنفس زين', camp: 'حملة النور للحج، المجموعة ٣',
+  k1: 'طلبات مفتوحة', k2: 'بانتظار الشبكة', k3: 'الحجاج', place: 'مخيم منى ٤٧',
+  empty_t: 'لا أحد يحتاج مساعدة الآن', empty_p: 'تظهر الطلبات هنا حين يقول الحاج نعم.', mark: 'تمت المعالجة',
+  st_wait: 'بانتظار الشبكة', st_rec: 'تم الاستلام', st_hand: 'تمت المعالجة', wait_note: 'محفوظ على الهاتف، ويُرسل عند عودة الشبكة.',
+  mic_no: 'الصوت لا يعمل في هذا المتصفح. اكتب بدلاً منه.',
+  i_empty_t: 'لا شيء بعد', i_empty_p: 'أرسل رسالة وسيظهر هنا رد كل مستوى.',
+  i_said: 'الرسالة', i_clean: 'بعد التنظيف', i_sym: 'العَرَض', i_steps: 'ماذا فعلت سكينة',
+  i_line: 'خط {p}', i_ctx: 'رد على «تحتاج مساعدة؟»، لذلك لا يُحتسب إلا نعم أو لا أو ضيق.',
+  i_button: 'ضُغط زر', i_button_p: 'الأزرار لا تمر على النماذج.',
+  b_used: 'مُستخدم', b_unsure: 'غير متأكد', b_cmp: 'للمقارنة',
+  l_wait: 'جارٍ السؤال…', l2_off: 'لا يعمل الآن', l3_off: 'غير متصل الآن', l_nosig: 'لا توجد شبكة', l_err: 'تعذّر الوصول', l_skip: 'لم يُسأل',
+  st1_y: 'الضيق {p}، فوق خط {t}', st1_n: 'الضيق {p}، تحت خط {t}',
+  st2_unsure: 'المستوى ١ غير متأكد بما يكفي', st2_sure: 'المستوى ١ متأكد: {l} ({p})',
+  st3_cloud: 'قرّر المستوى ٣: {l}', st3_nocloud: 'تعذّر الوصول إلى المستوى ٣', st3_notset: 'المستوى ٣ غير متصل، فتسأل سكينة الحاج', st3_off: 'لا توجد شبكة للمستوى ٣',
+  out_ask: 'تسأل «تحتاج مساعدة؟»', out_answer: 'ترد فقط، بلا بلاغ', out_alert: 'أُرسل البلاغ إلى المشرف', out_saved: 'البلاغ محفوظ، ويُرسل عند عودة الشبكة', out_fine: 'الحاج بخير، لا بلاغ',
+  foot: 'سكينة مشروع جامعي لمقرر CS-4083 تنقيب النصوص ومعالجة اللغات الطبيعية. نموذج أولي وليست جهازاً طبياً. الأسماء والحملة بيانات تجريبية.',
+  emerg: 'الطوارئ: الهلال الأحمر السعودي ٩٩٧',
+  labels: { distress: 'ضيق', yes: 'نعم', no: 'لا', question: 'سؤال', normal: 'حديث عادي' },
+  names: { pilgrim: 'أبو خالد', leader: 'أبو سالم' } };
+const SCEN = [
+  { text: "I feel dizzy and I can't walk anymore", en: 'Distress', ar: 'ضيق' },
+  { text: 'صدري يوجعني', en: 'Distress, Gulf dialect', ar: 'ضيق، لهجة خليجية' },
+  { text: 'I want to sit down', en: 'Phone unsure', ar: 'الهاتف غير متأكد' },
+  { text: 'حاس بشي غريب', en: 'Phone unsure, Arabic', ar: 'الهاتف غير متأكد، بالعربي' },
+  { text: 'متى نروح عرفات؟', en: 'Question', ar: 'سؤال' },
+  { text: "I'm fine thank you", en: 'Nothing wrong', ar: 'لا شيء' },
+];
+const ORDER = ['distress', 'yes', 'no', 'question', 'normal'];
+const $ = (id) => document.getElementById(id);
+let lang = SK.getLang(), t = lang === 'ar' ? AR : EN;
+const st = { net: true, why: false, compare: true, alerts: [], listening: false, last: null, animate: false, seq: 0 };
+let conv = null, brain = null;
+
+const num = (n) => (lang === 'ar' ? SK.arDigits(n) : String(n));
+const pct = (x) => { const s = Math.round(x * 100) + '%'; return lang === 'ar' ? SK.arDigits(s).replace('%', '٪') : s; };
+const fill = (s, o) => s.replace(/\{(\w+)\}/g, (m, k) => (o[k] != null ? o[k] : m));
+const msFmt = (ms) => { const s = ms >= 1000 ? (ms / 1000).toFixed(1) + ' s' : (ms < 10 ? ms.toFixed(2) : Math.round(ms)) + ' ms'; return lang === 'ar' ? SK.arDigits(s).replace('.', '٫').replace(' ms', ' م.ث').replace(' s', ' ث') : s; };
+
+function staticText() {
+  t = lang === 'ar' ? AR : EN;
+  document.documentElement.lang = lang; document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  $('pg').setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+  document.title = lang === 'ar' ? 'سكينة' : 'Sakeenah';
+  document.querySelectorAll('[data-t]').forEach((el) => { el.textContent = t[el.dataset.t] ?? ''; });
+  document.querySelectorAll('[data-t-label]').forEach((el) => el.setAttribute('aria-label', t[el.dataset.tLabel]));
+  document.querySelectorAll('[data-n]').forEach((el) => { el.textContent = num(el.dataset.n); });
+  document.querySelectorAll('[data-num]').forEach((el) => { el.textContent = lang === 'ar' ? SK.arDigits(el.dataset.num).replace('%', '٪') : el.dataset.num; });
+  document.querySelectorAll('[data-lang]').forEach((el) => el.classList.toggle('on', el.dataset.lang === lang));
+  $('input').placeholder = t.ph; $('input').setAttribute('aria-label', t.ph);
+  $('sendBtn').setAttribute('aria-label', t.send); $('talk').setAttribute('aria-label', t.talk);
+  $('whySw').setAttribute('aria-label', t.why); $('cmpSw').setAttribute('aria-label', t.compare);
+  $('scenarios').innerHTML = SCEN.map((s, i) => `<button class="demo-scen" data-scen="${i}"><span class="q" lang="${SakeenahNLP.isArabic(s.text) ? 'ar' : 'en'}" dir="${SakeenahNLP.isArabic(s.text) ? 'rtl' : 'ltr'}">${SK.esc(s.text)}</span><span class="what">${s[lang]}</span></button>`).join('');
+}
+function liveStatus() {
+  const dot = (ok) => `<span class="dot ${ok ? 'ok' : ''}"></span>`;
+  $('live1').innerHTML = dot(!!brain) + (brain ? t.live1 : t.live1_wait);
+  $('live2').innerHTML = dot(SK.Live.level2ok) + (SK.Live.level2ok ? t.live2_on : t.live2_off);
+  $('live3').innerHTML = dot(SK.Live.cloud && st.net) + (!SK.Live.cloud ? t.live3_off : st.net ? t.live3_on : t.live3_nosig);
+}
+
+// ------------------------------------------------------------ middle column: what each level says
+function levelBlock(n, title, meta, badge, body) {
+  return `<div class="lvl"><div class="lvl-h"><span class="lvl-n">${num(n)}</span><h3>${title}</h3>${meta ? `<span class="insp-ms">${meta}</span>` : ''}${badge || ''}</div>${body}</div>`;
+}
+function badge(kind) { return kind ? `<span class="lvl-b lvl-b--${kind}">${t['b_' + kind]}</span>` : ''; }
+function llmBody(o, offText) {
+  if (!o) return '';
+  if (o.state === 'wait') return `<p class="lvl-ans muted-d"><span class="spin" aria-hidden="true"></span>${t.l_wait}</p>`;
+  if (o.state === 'off') return `<p class="lvl-ans muted-d">${offText}</p>`;
+  if (o.state === 'nosignal') return `<p class="lvl-ans muted-d">${SK.icon('nosignal', 18)}${t.l_nosig}</p>`;
+  if (o.state === 'error') return `<p class="lvl-ans muted-d">${t.l_err}</p>`;
+  if (o.state === 'skipped') return `<p class="lvl-ans muted-d">${t.l_skip}</p>`;
+  const r = o.res, sym = r.type === 'distress' && r.symptom ? `<span class="insp-sym">${(SakeenahNLP.GROUPS[r.symptom] || SakeenahNLP.GROUPS.Other)[lang]}</span>` : '';
+  return `<p class="lvl-ans"><span class="lvl-label ${r.type === 'distress' ? 'is-distress' : ''}">${t.labels[r.type] || r.type}</span>${sym}</p>`;
+}
+function inspector() {
+  const L = st.last;
+  if (!L) return `<div class="insp-empty"><div class="insp-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><h3>${t.i_empty_t}</h3><p>${t.i_empty_p}</p></div>`;
+  const said = `<div class="insp-said"><span class="insp-k">${t.i_said}</span><p class="insp-quote" lang="${L.lng}" dir="${L.lng === 'ar' ? 'rtl' : 'ltr'}">${SK.esc(L.text)}</p>${L.r ? `<p class="insp-clean"><span>${t.i_clean}</span> <code dir="auto">${SK.esc(L.r.clean) || '∅'}</code></p>` : ''}</div>`;
+  if (L.button) return said + `<div class="insp-block"><h3 class="insp-k">${t.i_button}</h3><p class="insp-p">${t.i_button_p}</p></div><div class="insp-block"><h3 class="insp-k">${t.i_steps}</h3><ol class="insp-steps">${outcomeStep(L.outcome)}</ol></div>`;
+  const r = L.r, thr = brain.m1.distress_threshold, floor = SakeenahNLP.UNSURE.distressFloor, ctx = L.ctx === 'help_q';
+  const rows = ORDER.map((k) => {
+    const v = r.scores[k], win = k === r.label, off = ctx && !['yes', 'no', 'distress'].includes(k);
+    const extra = k === 'distress' ? `<span class="zone" style="inset-inline-start:${floor * 100}%;width:${(thr - floor) * 100}%"></span><span class="line" style="inset-inline-start:${thr * 100}%"><em>${fill(t.i_line, { p: pct(thr) })}</em></span>` : '';
+    return `<div class="bar ${win ? 'win' : ''} ${off ? 'off' : ''} ${k === 'distress' ? 'is-distress' : ''}"><span class="bl">${t.labels[k]}</span><span class="bt">${extra}<span class="bf" data-w="${(v * 100).toFixed(1)}" style="width:${st.animate ? 0 : (v * 100).toFixed(1)}%"></span></span><span class="bv">${pct(v)}</span></div>`;
+  }).join('');
+  const l3used = !!(r.cloud);
+  const l1 = levelBlock(1, t.l1_t, msFmt(r.ms), badge(r.unsure && !ctx ? (l3used ? 'unsure' : 'used') : 'used'), (ctx ? `<p class="insp-ctx">${t.i_ctx}</p>` : '') + `<div class="bars2">${rows}</div>`);
+  const l2 = levelBlock(2, t.l2_t, L.l2 && L.l2.res ? msFmt(L.l2.res.ms) : '', badge(L.l2 && L.l2.res ? 'cmp' : ''), llmBody(L.l2, t.l2_off));
+  const l3 = levelBlock(3, t.l3_t, L.l3 && L.l3.res ? msFmt(L.l3.res.ms) : '', badge(L.l3 && L.l3.res ? (L.l3.used ? 'used' : 'cmp') : ''), llmBody(L.l3, t.l3_off));
+  // decision steps
+  const steps = [];
+  if (!ctx) {
+    const over = r.pDistress >= thr;
+    steps.push(step(over ? 'hand' : 'check', over ? 'alert' : 'ok', fill(over ? t.st1_y : t.st1_n, { p: pct(r.pDistress), t: pct(thr) })));
+    if (!over) {
+      steps.push(step(r.unsure ? 'info' : 'check', r.unsure ? 'warn' : 'ok', r.unsure ? t.st2_unsure : fill(t.st2_sure, { l: t.labels[r.label], p: pct(r.conf) })));
+      if (r.unsure) {
+        if (!L.online) steps.push(step('nosignal', 'warn', t.st3_off));
+        else if (r.cloud) steps.push(step('cloud', 'ok', fill(t.st3_cloud, { l: t.labels[r.cloud.type] || r.cloud.type })));
+        else steps.push(step('cloud', 'warn', SK.Live.cloud ? t.st3_nocloud : t.st3_notset));
+      }
+    }
+  }
+  const symName = (r.cloud && r.cloud.symptom) || r.symptom;
+  const showSym = symName && (r.label === 'distress' || r.unsure) && !(ctx && r.label !== 'distress') && L.outcome !== 'answer';
+  return said + l1 + l2 + l3 +
+    `<div class="insp-block insp-decide"><h3 class="insp-k">${t.i_steps}</h3><ol class="insp-steps">${steps.join('')}${outcomeStep(L.outcome)}</ol>
+     ${showSym ? `<p class="lvl-ans"><span class="insp-k">${t.i_sym}</span><span class="insp-sym">${(SakeenahNLP.GROUPS[symName] || SakeenahNLP.GROUPS.Other)[lang]}</span></p>` : ''}</div>`;
+}
+function step(icon, tone, text) { return `<li class="s-${tone}">${SK.icon(icon, 20)}<span>${SK.esc(text)}</span></li>`; }
+function outcomeStep(o) {
+  const map = { ask: ['hand', 'alert', t.out_ask], answer: ['okcircle', 'ok', t.out_answer], alert: ['bell', 'alert', t.out_alert], saved: ['clock', 'warn', t.out_saved], fine: ['okcircle', 'ok', t.out_fine] };
+  const m = map[o] || map.answer;
+  return `<li class="s-${m[1]} s-out">${SK.icon(m[0], 20)}<span>${m[2]}</span></li>`;
+}
+
+// ------------------------------------------------------------ render
+function render() {
+  $('whySw').setAttribute('aria-checked', String(st.why)); $('cmpSw').setAttribute('aria-checked', String(st.compare));
+  document.querySelectorAll('[data-net]').forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.net === '1') === st.net)));
+  $('flow').classList.toggle('is-offline', !st.net);
+  liveStatus();
+  const nWait = st.alerts.filter((a) => a.status === 'wait').length, nOpen = st.alerts.filter((a) => a.status === 'rec').length;
+  $('psig').innerHTML = SK.icon(st.net ? 'signal' : 'nosignal', 16);
+  $('conn').innerHTML = st.net
+    ? `<div class="sk-conn sk-conn--online" style="font-size:16px">${SK.icon('signal')}${SK.Live.cloud ? t.online : t.onlineNoCloud}</div>`
+    : nWait ? `<div class="sk-conn sk-conn--queued" style="font-size:16px">${SK.icon('clock')}${fill(nWait === 1 ? t.queued : t.queuedN, { n: num(nWait) })}</div>`
+    : `<div class="sk-conn sk-conn--offline" style="font-size:16px">${SK.icon('nosignal')}${t.offline}</div>`;
+  if (conv) {
+    $('thread').innerHTML = conv.msgs.map((m) => {
+      const l = m.lng || lang, dir = l === 'ar' ? 'rtl' : 'ltr', text = SK.esc(conv.text(m));
+      if (m.who === 'p') return `<div class="sk-msg sk-msg--pilgrim"><div class="sk-bubble" lang="${l}" dir="${dir}">${text}</div></div>`;
+      const why = st.why && m.why ? `<div class="sk-why"><b>${SK.esc(m.label)}</b>${SK.esc(m.why)}</div>` : '';
+      return `<div class="sk-msg sk-msg--sakeenah${m.alert ? ' sk-msg--alert' : ''}"><span class="sk-avatar" style="width:36px;height:36px">${SK.logo(36)}</span><div><div class="sk-bubble" lang="${l}" dir="${dir}">${text}</div>${why}</div></div>`;
+    }).join('') + (conv.busy ? `<div class="sk-msg sk-msg--sakeenah"><span class="sk-avatar" style="width:36px;height:36px">${SK.logo(36)}</span><div class="sk-bubble"><span class="sk-wave" style="height:20px"><i style="height:8px"></i><i style="height:16px"></i><i style="height:10px"></i></span></div></div>` : '');
+    $('thread').scrollTop = $('thread').scrollHeight;
+  }
+  if (st.listening) $('dockTop').innerHTML = `<div class="sk-msg sk-msg--pilgrim" style="align-self:stretch;max-width:100%"><div class="sk-bubble" id="live" style="background:#FFF8EE;border:2px dashed #4F6366">${t.listening}</div></div>`;
+  else if (conv && conv.asking) $('dockTop').innerHTML = `<div class="sk-answers" style="gap:10px"><button class="sk-answer sk-answer--yes" style="min-height:68px;font-size:21px" data-ans="yes">${SK.icon('hand')}${t.yes}</button><button class="sk-answer sk-answer--no" style="min-height:68px;font-size:21px" data-ans="no">${SK.icon('okcircle')}${t.no}</button></div>`;
+  else $('dockTop').innerHTML = `<div class="sk-chips">${['q1', 'q2', 'q3'].map((k) => `<button class="sk-chip" style="font-size:16px;min-height:44px" data-q="${k}">${t[k]}</button>`).join('')}</div>`;
+  $('talk').classList.toggle('is-listening', st.listening);
+  $('insp').innerHTML = inspector();
+  if (st.animate) {
+    st.animate = false;
+    requestAnimationFrame(() => requestAnimationFrame(() => document.querySelectorAll('#insp .bf').forEach((b) => { b.style.width = b.dataset.w + '%'; })));
+  }
+  $('kpis').innerHTML = `<div class="sk-stat${nOpen ? ' sk-stat--alert' : ''}"><div class="n">${SK.icon('hand')}${num(nOpen)}</div><div class="l">${t.k1}</div></div>
+    <div class="sk-stat${nWait ? ' sk-stat--waiting' : ''}"><div class="n">${SK.icon('clock')}${num(nWait)}</div><div class="l">${t.k2}</div></div>
+    <div class="sk-stat"><div class="n">${SK.icon('users')}${num(46)}</div><div class="l">${t.k3}</div></div>`;
+  if (!st.alerts.length) $('alerts').innerHTML = `<div class="empty"><span class="ic">${SK.icon('check', 30)}</span><h3 class="ttl" style="font-size:20px">${t.empty_t}</h3><p class="muted" style="font-size:16px">${t.empty_p}</p></div>`;
+  else $('alerts').innerHTML = st.alerts.map((a) => {
+    const pill = { wait: 'sk-pill sk-pill--waiting', rec: 'sk-pill sk-pill--received', hand: 'sk-pill sk-pill--handled' }[a.status];
+    const cls = { wait: 'sk-req is-waiting', rec: 'sk-req is-open', hand: 'sk-req is-handled' }[a.status];
+    const status = { wait: t.st_wait, rec: t.st_rec, hand: t.st_hand }[a.status];
+    const sym = (SakeenahNLP.GROUPS[a.symptom] || SakeenahNLP.GROUPS.Other)[lang];
+    return `<div class="${cls}${a.fresh ? ' is-new' : ''}"><div class="who">${t.names.pilgrim} <span class="${pill}">${status}</span></div>
+      <div class="when">${SK.clock(a.created, lang)}, ${t.place}</div>
+      <p class="quote" lang="${a.lang}" dir="${a.lang === 'ar' ? 'rtl' : 'ltr'}">${SK.esc(a.quote)}</p>
+      <div class="foot"><div class="tags"><span class="sk-pill sk-pill--symptom">${sym}</span></div>
+      ${a.status === 'rec' ? `<button class="sk-btn sk-btn--primary sk-btn--sm" data-mark="${a.id}">${SK.icon('check')}${t.mark}</button>` : ''}
+      ${a.status === 'wait' ? `<span class="muted" style="font-size:14px;flex-basis:100%">${t.wait_note}</span>` : ''}</div></div>`;
+  }).join('');
+  st.alerts.forEach((a) => { a.fresh = false; });
+}
+function pulse(id) { const el = $(id); el.classList.remove('pulse'); void el.offsetWidth; el.classList.add('pulse'); }
+
+// ------------------------------------------------------------ actions
+async function send(text) {
+  if (!conv || conv.busy || !String(text || '').trim()) return;
+  const ctx = conv.asking ? 'help_q' : 'open', before = st.alerts.length, online = st.net, id = ++st.seq;
+  pulse('link1');
+  const r = await conv.send(text);
+  if (!r) return;
+  const lng = SakeenahNLP.isArabic(text) ? 'ar' : 'en';
+  const outcome = ctx === 'help_q' ? (r.label === 'no' ? 'fine' : (st.net ? 'alert' : 'saved')) : (conv.asking ? 'ask' : 'answer');
+  // Level 3: used when it decided; otherwise asked only to compare
+  let l3;
+  if (r.cloud) l3 = { state: 'done', res: r.cloud, used: true };
+  else if (r.unsure && online && SK.Live.cloud && ctx !== 'help_q') l3 = { state: 'error' };
+  else if (!SK.Live.cloud) l3 = { state: 'off' };
+  else if (!online) l3 = { state: 'nosignal' };
+  else l3 = st.compare ? { state: 'wait' } : { state: 'skipped' };
+  // Level 2: never decides; asked only to compare (works without internet)
+  const l2 = !SK.Live.level2ok ? { state: 'off' } : st.compare ? { state: 'wait' } : { state: 'skipped' };
+  st.last = { id, r, ctx, text, lng, online, outcome, l2, l3 }; st.animate = true;
+  if (st.alerts.length > before && st.net) pulse('link2');
+  render();
+  const ask = async (key, fn) => {
+    const res = await fn(text, ctx);
+    if (!st.last || st.last.id !== id) return;
+    st.last[key] = res ? { state: 'done', res, used: false } : { state: 'error' };
+    render();
+  };
+  if (l2.state === 'wait') ask('l2', (x, c) => SK.Live.level2(x, c));
+  if (l3.state === 'wait') ask('l3', (x, c) => SK.Live.secondOpinion(x, c));
+}
+async function answer(yes) {
+  if (!conv || !conv.asking) return;
+  const lng = (conv.pend && conv.pend.lng) || lang, before = st.alerts.length;
+  await conv.answer(yes);
+  st.last = { button: true, text: SK.R[lng][yes ? 'yes' : 'no'](), lng, outcome: yes ? (st.net ? 'alert' : 'saved') : 'fine' };
+  if (st.alerts.length > before && st.net) pulse('link2');
+  render();
+}
+
+async function boot() {
+  document.querySelectorAll('[data-icon]').forEach((el) => { el.innerHTML = SK.icon(el.dataset.icon, el.dataset.size); });
+  document.querySelectorAll('[data-logo]').forEach((el) => { el.innerHTML = SK.logo(+el.dataset.logo); });
+  staticText(); render();
+  await SK.Live.init(); render();
+  brain = await SK.loadBrain();
+  conv = new SK.Conversation({
+    brain, uiLang: () => lang, names: () => ({ pilgrim: { en: EN.names.pilgrim, ar: AR.names.pilgrim }, leader: { en: EN.names.leader, ar: AR.names.leader } }),
+    online: () => st.net, cloud: (text, ctx) => (st.net ? SK.Live.secondOpinion(text, ctx) : null),
+    deliver: async (a) => { st.alerts.unshift(Object.assign({}, a, { status: st.net ? 'rec' : 'wait', fresh: true })); return st.net ? 'sent' : 'saved'; },
+    onChange: render,
+  });
+  render();
+  setInterval(async () => { await SK.Live.ping(); liveStatus(); }, 15000);
+}
+
+$('form').addEventListener('submit', (e) => { e.preventDefault(); const v = $('input').value; $('input').value = ''; send(v); });
+$('scenarios').addEventListener('click', (e) => { const b = e.target.closest('[data-scen]'); if (b) send(SCEN[+b.dataset.scen].text); });
+$('dockTop').addEventListener('click', (e) => {
+  const q = e.target.closest('[data-q]'), a = e.target.closest('[data-ans]');
+  if (q) send(t[q.dataset.q]);
+  if (a) answer(a.dataset.ans === 'yes');
+});
+$('alerts').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-mark]'); if (!b) return;
+  const a = st.alerts.find((x) => x.id === b.dataset.mark); if (!a) return;
+  a.status = 'hand'; conv.say('hand', a.lang, 'leader', ' · marked handled'); render();
+});
+$('netSeg').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-net]'); if (!b) return;
+  const net = b.dataset.net === '1'; if (net === st.net) return;
+  st.net = net;
+  if (net && st.alerts.some((a) => a.status === 'wait')) {
+    const w = st.alerts.filter((a) => a.status === 'wait'); w.forEach((a) => { a.status = 'rec'; a.fresh = true; });
+    conv.say('back', w[0].lang, 'alert', ' · queued alert sent'); pulse('link2');
+  }
+  render();
+});
+$('whySw').onclick = () => { st.why = !st.why; render(); };
+$('cmpSw').onclick = () => { st.compare = !st.compare; render(); };
+$('restart').onclick = () => { st.alerts = []; st.net = true; st.last = null; conv && conv.reset(); render(); };
+document.querySelectorAll('[data-lang]').forEach((a) => a.addEventListener('click', (e) => {
+  e.preventDefault(); lang = a.dataset.lang; SK.setLang(lang); staticText(); render(); history.replaceState(null, '', '?lang=' + lang);
+}));
+setInterval(() => { const d = new Date(); $('pclock').textContent = num(String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0')); }, 10000);
+
+const talk = $('talk');
+talk.addEventListener('pointerdown', (e) => {
+  e.preventDefault();
+  if (!SKSpeech.supported) { micFallback(); return; }
+  st.listening = true; render();
+  SKSpeech.start(lang, {
+    partial: (x) => { const l = document.getElementById('live'); if (l) l.textContent = x || t.listening; },
+    final: (x) => { st.listening = false; render(); if (x) send(x); },
+    error: () => { st.listening = false; render(); micFallback(); },
+  });
+});
+['pointerup', 'pointerleave', 'pointercancel'].forEach((ev) => talk.addEventListener(ev, () => { if (st.listening) SKSpeech.stop(false); }));
+function micFallback() { $('input').placeholder = t.mic_no; $('input').focus(); setTimeout(() => { $('input').placeholder = t.ph; }, 5000); }
+
+boot();
+</script>
+</body>
+</html>

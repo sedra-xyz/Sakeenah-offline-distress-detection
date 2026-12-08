@@ -1,0 +1,96 @@
+key,text,prompt,n_recordings,group,split,label,lang,context,pred,pred_symptom
+i cant stop coughing,i cant stop coughing,Cough,2,Breathing difficulty,test,distress,en,open,distress,Chest or heart pain
+i feel a tightness in my chest,i feel a tightness in my chest,Hard to breath,2,Breathing difficulty,test,distress,en,open,distress,Chest or heart pain
+i feel like ive always got something in my throat,i feel like ive always got something in my throat,Cough,2,Breathing difficulty,test,distress,en,open,distress,Breathing difficulty
+i feel that its hard to breath for me specially after running or making any effort,i feel that its hard to breath for me specially after running or making any effort,Hard to breath,2,Breathing difficulty,test,distress,en,open,distress,Breathing difficulty
+i have a cold and it makes me cough alot,i have a cold and it makes me cough alot,Cough,2,Breathing difficulty,test,distress,en,open,distress,Other
+i usually have a bad cough when i get flu,i usually have a bad cough when i get flu,Cough,6,Breathing difficulty,test,distress,en,open,distress,Chest or heart pain
+ive had this cough for two weeks,ive had this cough for two weeks,Cough,2,Breathing difficulty,test,distress,en,open,distress,Chest or heart pain
+when i walk its hard to breath,when i walk its hard to breath,Hard to breath,1,Breathing difficulty,test,distress,en,open,distress,Breathing difficulty
+i cannot bear this squeezing sensation i have in my chest,i cannot bear this squeezing sensation i have in my chest,Heart hurts,1,Chest or heart pain,test,distress,en,open,distress,Chest or heart pain
+i feel increased heart rate with prick,i feel increased heart rate with prick,Heart hurts,3,Chest or heart pain,test,distress,en,open,distress,Chest or heart pain
+it feels like my heart is going to leap out of my body it hurts,it feels like my heart is going to leap out of my body it hurts,Heart hurts,2,Chest or heart pain,test,distress,en,open,distress,Chest or heart pain
+my heart hurts while im sad why,my heart hurts while im sad why,Heart hurts,2,Chest or heart pain,test,distress,en,open,distress,Chest or heart pain
+i feel cold,i feel cold,Feeling cold,1,Dizziness or weakness,test,distress,en,open,normal,
+i feel cold when the night comes,i feel cold when the night comes,Feeling cold,2,Dizziness or weakness,test,distress,en,open,distress,Dizziness or weakness
+i feel dizzy after severe diarrhea,i feel dizzy after severe diarrhea,Feeling dizzy,1,Dizziness or weakness,test,distress,en,open,distress,Dizziness or weakness
+i was travelling by ship and i feel dizzy,i was travelling by ship and i feel dizzy,Feeling dizzy,5,Dizziness or weakness,test,distress,en,open,distress,Dizziness or weakness
+my body feels weak although i eat a lot why,my body feels weak although i eat a lot why,Body feels weak,2,Dizziness or weakness,test,distress,en,open,distress,Dizziness or weakness
+my head gets dizzy when i try to get up,my head gets dizzy when i try to get up,Feeling dizzy,3,Dizziness or weakness,test,distress,en,open,distress,Dizziness or weakness
+when i go to sleep i am feeling cold,when i go to sleep i am feeling cold,Feeling cold,1,Dizziness or weakness,test,distress,en,open,distress,Dizziness or weakness
+when i go to stand my head starts swirling,when i go to stand my head starts swirling,Feeling dizzy,2,Dizziness or weakness,test,distress,en,open,distress,Breathing difficulty
+when i tried to be warm and wear more clothes i found that i was still cold,when i tried to be warm and wear more clothes i found that i was still cold,Feeling cold,2,Dizziness or weakness,test,distress,en,open,distress,Breathing difficulty
+when im awake in the morning i feel strange and have vertigo,when im awake in the morning i feel strange and have vertigo,Feeling dizzy,1,Dizziness or weakness,test,distress,en,open,distress,Dizziness or weakness
+i feel a sharp pain in my head when i think too hard,i feel a sharp pain in my head when i think too hard,Head ache,1,Headache,test,distress,en,open,distress,Headache
+i feel head ache,i feel head ache,Head ache,2,Headache,test,distress,en,open,distress,Headache
+my head hurts in the back and the pain lasts all day,my head hurts in the back and the pain lasts all day,Head ache,2,Headache,test,distress,en,open,distress,Headache
+my head hurts when im doing this,my head hurts when im doing this,Head ache,3,Headache,test,distress,en,open,distress,Headache
+chronic disease of hair follicles and sebaceous glands,chronic disease of hair follicles and sebaceous glands,Acne,3,Other,test,distress,en,open,distress,Other
+i cant ride my car at night because i have blurry vision,i cant ride my car at night because i have blurry vision,Blurry vision,2,Other,test,distress,en,open,distress,Headache
+i feel sad like hurt or pain,i feel sad like hurt or pain,Emotional pain,1,Other,test,distress,en,open,distress,Pain or injury
+i have a rash on my skin,i have a rash on my skin,Skin issue,1,Other,test,distress,en,open,distress,Other
+i have a scab on the back of my hand that just wont go away,i have a scab on the back of my hand that just wont go away,Skin issue,1,Other,test,distress,en,open,distress,Pain or injury
+i have a very rash sensation close to my arms,i have a very rash sensation close to my arms,Skin issue,1,Other,test,distress,en,open,distress,Pain or injury
+i have acne in my face and other problema in my derma like itching,i have acne in my face and other problema in my derma like itching,Skin issue,4,Other,test,distress,en,open,distress,Other
+i have blurred vision,i have blurred vision,Blurry vision,3,Other,test,distress,en,open,distress,Headache
+i used to have acne when i was years old,i used to have acne when i was years old,Acne,2,Other,test,distress,en,open,distress,Breathing difficulty
+im disappointed,im disappointed,Emotional pain,5,Other,test,distress,en,open,distress,Headache
+im very worried that ill go bald soon am i very sick,im very worried that ill go bald soon am i very sick,Hair falling out,2,Other,test,distress,en,open,distress,Breathing difficulty
+it itches inside my ears,it itches inside my ears,Ear ache,2,Other,test,distress,en,open,distress,Pain or injury
+ive tried reading books but nothing can cheer me up,ive tried reading books but nothing can cheer me up,Emotional pain,1,Other,test,distress,en,open,distress,Stomach pain
+my ear ache when im listening to music,my ear ache when im listening to music,Ear ache,2,Other,test,distress,en,open,distress,Headache
+my ear hurts me badly,my ear hurts me badly,Ear ache,2,Other,test,distress,en,open,distress,Pain or injury
+my face break out badly every month around my cycle,my face break out badly every month around my cycle,Acne,2,Other,test,distress,en,open,distress,Breathing difficulty
+my hair isnt well,my hair isnt well,Hair falling out,3,Other,test,distress,en,open,distress,Headache
+my shower drain is full of hair every time,my shower drain is full of hair every time,Hair falling out,3,Other,test,distress,en,open,distress,Pain or injury
+my son has a lot of acne,my son has a lot of acne,Acne,1,Other,test,distress,en,open,distress,Other
+my television and computer seem out of focus even though i have new glasses,my television and computer seem out of focus even though i have new glasses,Blurry vision,1,Other,test,distress,en,open,distress,Headache
+severe pain in the ear,severe pain in the ear,Ear ache,1,Other,test,distress,en,open,distress,Pain or injury
+there is a red stain in my skin,there is a red stain in my skin,Skin issue,1,Other,test,distress,en,open,distress,Stomach pain
+when i force my eyes to view i have blurry vision,when i force my eyes to view i have blurry vision,Blurry vision,6,Other,test,distress,en,open,distress,Headache
+i can hardly move my neck it hurts,i can hardly move my neck it hurts,Neck pain,2,Pain or injury,test,distress,en,open,distress,Pain or injury
+i cant carry anything i have a pain in my shoulder,i cant carry anything i have a pain in my shoulder,Shoulder pain,3,Pain or injury,test,distress,en,open,distress,Pain or injury
+i cant turn my neck to the left without feeling a stabbing pain,i cant turn my neck to the left without feeling a stabbing pain,Neck pain,1,Pain or injury,test,distress,en,open,distress,Pain or injury
+i cant walk well i have an ache in my foot,i cant walk well i have an ache in my foot,Foot ache,2,Pain or injury,test,distress,en,open,distress,Pain or injury
+i carried a heavy bag yesterday and when i get up today i felt a great shoulder pain,i carried a heavy bag yesterday and when i get up today i felt a great shoulder pain,Shoulder pain,2,Pain or injury,test,distress,en,open,distress,Pain or injury
+i cut my hand a couple of weeks ago and even though i keep using an antibiotic cream its not getting better,i cut my hand a couple of weeks ago and even though i keep using an antibiotic cream its not getting better,Infected wound,1,Pain or injury,test,distress,en,open,distress,Pain or injury
+i do not feel better in my muscles,i do not feel better in my muscles,Muscle pain,2,Pain or injury,test,distress,en,open,distress,Pain or injury
+i feel a great pain in my shoulder when i try to lift something heavy,i feel a great pain in my shoulder when i try to lift something heavy,Shoulder pain,5,Pain or injury,test,distress,en,open,distress,Pain or injury
+i feel a pain in my back when i sit on a chair for long,i feel a pain in my back when i sit on a chair for long,Back pain,2,Pain or injury,test,distress,en,open,distress,Pain or injury
+i feel a soreness in my knees when i walk,i feel a soreness in my knees when i walk,Joint pain,6,Pain or injury,test,distress,en,open,distress,Other
+i feel pain in my knee when i climb the stairs,i feel pain in my knee when i climb the stairs,Joint pain,3,Pain or injury,test,distress,en,open,distress,Pain or injury
+i have a great pain in my foot like thrombing pain with relaxing my pain releif,i have a great pain in my foot like thrombing pain with relaxing my pain releif,Foot ache,1,Pain or injury,test,distress,en,open,distress,Pain or injury
+i have a pain in my muscle,i have a pain in my muscle,Muscle pain,2,Pain or injury,test,distress,en,open,distress,Pain or injury
+i have a sharp pain and clicking sound in my ankle joint when i try to stand on it and walk,i have a sharp pain and clicking sound in my ankle joint when i try to stand on it and walk,Joint pain,1,Pain or injury,test,distress,en,open,distress,Pain or injury
+i have difficulty moving my neck,i have difficulty moving my neck,Neck pain,2,Pain or injury,test,distress,en,open,distress,Pain or injury
+i have pain like needles in my joints,i have pain like needles in my joints,Joint pain,2,Pain or injury,test,distress,en,open,distress,Pain or injury
+i have shooting pain in my kneecap after working out,i have shooting pain in my kneecap after working out,Knee pain,1,Pain or injury,test,distress,en,open,distress,Other
+i have shooting pains up and down my back,i have shooting pains up and down my back,Back pain,1,Pain or injury,test,distress,en,open,distress,Pain or injury
+i knocked my foot and it really hurts,i knocked my foot and it really hurts,Foot ache,2,Pain or injury,test,distress,en,open,distress,Pain or injury
+i love to garden but i get a terrible twinge in my lower back when i lean over,i love to garden but i get a terrible twinge in my lower back when i lean over,Back pain,5,Pain or injury,test,distress,en,open,distress,Pain or injury
+i may have overdone it with the weightlifting because i am afraid i may have torn a muscle on my back,i may have overdone it with the weightlifting because i am afraid i may have torn a muscle on my back,Injury from sports,2,Pain or injury,test,distress,en,open,distress,Other
+i think i sprained my ankle it really hurts,i think i sprained my ankle it really hurts,Injury from sports,1,Pain or injury,test,distress,en,open,distress,Pain or injury
+laceration rupture or opening in the skin,laceration rupture or opening in the skin,Open wound,1,Pain or injury,test,distress,en,open,distress,Pain or injury
+my arm hurts when i stretch,my arm hurts when i stretch,Muscle pain,3,Pain or injury,test,distress,en,open,distress,Pain or injury
+my back got injured while i was lifting at the gym,my back got injured while i was lifting at the gym,Injury from sports,1,Pain or injury,test,distress,en,open,distress,Pain or injury
+my foot had been aching since last tuesday,my foot had been aching since last tuesday,Foot ache,2,Pain or injury,test,distress,en,open,distress,Pain or injury
+my foot hurts me a lot of playing football,my foot hurts me a lot of playing football,Foot ache,2,Pain or injury,test,distress,en,open,distress,Pain or injury
+my hand open wound got infected,my hand open wound got infected,Infected wound,1,Pain or injury,test,distress,en,open,distress,Pain or injury
+my knee doesnt want to bend well,my knee doesnt want to bend well,Knee pain,2,Pain or injury,test,distress,en,open,distress,Pain or injury
+my lower back hurts but it improves if i stretch it,my lower back hurts but it improves if i stretch it,Muscle pain,4,Pain or injury,test,distress,en,open,distress,Pain or injury
+my son squeezed a pimple and it broke open only to scab over and now looks like it is infected,my son squeezed a pimple and it broke open only to scab over and now looks like it is infected,Infected wound,1,Pain or injury,test,distress,en,open,distress,Pain or injury
+my sore looks like its not healing well,my sore looks like its not healing well,Infected wound,2,Pain or injury,test,distress,en,open,distress,Pain or injury
+surgical wounds red firing pus painful and hot to the touch,surgical wounds red firing pus painful and hot to the touch,Infected wound,1,Pain or injury,test,distress,en,open,distress,Pain or injury
+the knee feels like it rusted and i suddenly cannot bend it anymore,the knee feels like it rusted and i suddenly cannot bend it anymore,Knee pain,2,Pain or injury,test,distress,en,open,distress,Pain or injury
+the last time i clipped my toenails i cut them too short and now i have an infected nail,the last time i clipped my toenails i cut them too short and now i have an infected nail,Infected wound,1,Pain or injury,test,distress,en,open,distress,Pain or injury
+the wound is still open,the wound is still open,Open wound,2,Pain or injury,test,distress,en,open,distress,Pain or injury
+there is a sharp pain in my calve,there is a sharp pain in my calve,Muscle pain,1,Pain or injury,test,distress,en,open,distress,Pain or injury
+there is pain in the muscles i do not know caused,there is pain in the muscles i do not know caused,Muscle pain,3,Pain or injury,test,distress,en,open,distress,Pain or injury
+when i play sports i have some burning sensation in my spine,when i play sports i have some burning sensation in my spine,Back pain,2,Pain or injury,test,distress,en,open,distress,Pain or injury
+i feel pain inside i do not know what it is,i feel pain inside i do not know what it is,Internal pain,3,Stomach pain,test,distress,en,open,distress,Pain or injury
+i have a dull ache in my stomach it gets worse after i eat,i have a dull ache in my stomach it gets worse after i eat,Internal pain,1,Stomach pain,test,distress,en,open,distress,Stomach pain
+i have a hard pain in my stomach,i have a hard pain in my stomach,Stomach ache,2,Stomach pain,test,distress,en,open,distress,Pain or injury
+i have a head pain every single day,i have a head pain every single day,Internal pain,1,Stomach pain,test,distress,en,open,distress,Headache
+i have a sharp pain in my lower stomach,i have a sharp pain in my lower stomach,Stomach ache,2,Stomach pain,test,distress,en,open,distress,Pain or injury
+my body aches on the inside between my hips and shoulders,my body aches on the inside between my hips and shoulders,Internal pain,2,Stomach pain,test,distress,en,open,distress,Pain or injury
+my stomach feels full and upset and bloating after big meals,my stomach feels full and upset and bloating after big meals,Stomach ache,2,Stomach pain,test,distress,en,open,distress,Stomach pain

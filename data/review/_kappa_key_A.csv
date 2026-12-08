@@ -1,0 +1,51 @@
+id,text,context,label
+213,وين الحمام الله يخليك؟,open,question
+99,طيب,help_q,yes
+232,كيف أرجع للمخيم؟,open,question
+242,I'm dying to see the kaaba,open,normal
+2,I feel dizzy,open,distress
+63,of course,help_q,yes
+292,ما شاء الله تبارك الله,open,normal
+183,can you help me find the bathroom,open,question
+3,I'm not okay,help_q,distress
+139,no I don't want anyone to come,help_q,no
+173,ما فيني شي,help_q,no
+62,yeah,help_q,yes
+39,قلبي يعورني وايد,help_q,distress
+219,كم شوط باقي؟,open,question
+221,وين المستوصف؟,open,question
+19,my chess hurts,open,distress
+104,إي ابعتولي حدا,help_q,yes
+199,what time is it,open,question
+79,yeah yeah,help_q,yes
+250,I am walking with my group,open,normal
+159,لا تتصل بأحد,help_q,no
+41,مالي حيل,open,distress
+284,أخذت دواي,open,normal
+70,yes please hurry,help_q,yes
+130,I'm good,help_q,no
+52,الدنيا عم تلف فيي,open,distress
+44,حاسس حالي مريض,open,distress
+190,is it time for my insulin,open,question
+259,it's crowded here,open,normal
+101,اي والله,help_q,yes
+93,نعم,help_q,yes
+112,إي بالله,help_q,yes
+281,رح إرتاح شوي بالخيمة,open,normal
+161,لا ما بدي شي,help_q,no
+10,my feet are bleeding from walking,open,distress
+113,نعم من فضلك,help_q,yes
+233,إيمتى منروح على مزدلفة؟,open,question
+53,أحس dizzy وتعبان,open,distress
+182,help me find my group,open,question
+243,my son called me this morning,open,normal
+293,لا إله إلا الله,open,normal
+123,I'm okay,help_q,no
+33,مو زين,help_q,distress
+224,ساعدني إتصل بابني,open,question
+122,I'm fine,help_q,no
+164,صرت أحسن,help_q,no
+153,أنا زين,help_q,no
+273,ولدي اتصل علي الصبح,open,normal
+172,لا الله يسلمك,help_q,no
+279,رفيقي قاعد جنبي,open,normal

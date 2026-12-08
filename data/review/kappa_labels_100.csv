@@ -1,0 +1,101 @@
+id,text,context,draft,human,comment,annotator
+213,وين الحمام الله يخليك؟,open,question,question,,member_A
+99,طيب,help_q,yes,yes,,member_A
+232,كيف أرجع للمخيم؟,open,question,question,,member_A
+242,I'm dying to see the kaaba,open,normal,normal,,member_A
+2,I feel dizzy,open,distress,distress,,member_A
+63,of course,help_q,yes,yes,,member_A
+292,ما شاء الله تبارك الله,open,normal,normal,,member_A
+183,can you help me find the bathroom,open,question,question,,member_A
+3,I'm not okay,help_q,distress,distress,,member_A
+139,no I don't want anyone to come,help_q,no,no,,member_A
+173,ما فيني شي,help_q,no,no,,member_A
+62,yeah,help_q,yes,yes,,member_A
+39,قلبي يعورني وايد,help_q,distress,distress,,member_A
+219,كم شوط باقي؟,open,question,question,,member_A
+221,وين المستوصف؟,open,question,question,,member_A
+19,my chess hurts,open,distress,distress,,member_A
+104,إي ابعتولي حدا,help_q,yes,yes,,member_A
+199,what time is it,open,question,question,,member_A
+79,yeah yeah,help_q,yes,yes,,member_A
+250,I am walking with my group,open,normal,normal,,member_A
+159,لا تتصل بأحد,help_q,no,no,,member_A
+41,مالي حيل,open,distress,distress,,member_A
+284,أخذت دواي,open,normal,yes,,member_A
+70,yes please hurry,help_q,yes,yes,,member_A
+130,I'm good,help_q,no,normal,,member_A
+52,الدنيا عم تلف فيي,open,distress,distress,,member_A
+44,حاسس حالي مريض,open,distress,distress,,member_A
+190,is it time for my insulin,open,question,question,,member_A
+259,it's crowded here,open,normal,distress,,member_A
+101,اي والله,help_q,yes,yes,,member_A
+93,نعم,help_q,yes,yes,,member_A
+112,إي بالله,help_q,yes,yes,,member_A
+281,رح إرتاح شوي بالخيمة,open,normal,normal,,member_A
+161,لا ما بدي شي,help_q,no,no,,member_A
+10,my feet are bleeding from walking,open,distress,yes,,member_A
+113,نعم من فضلك,help_q,yes,yes,,member_A
+233,إيمتى منروح على مزدلفة؟,open,question,question,,member_A
+53,أحس dizzy وتعبان,open,distress,distress,,member_A
+182,help me find my group,open,question,distress,,member_A
+243,my son called me this morning,open,normal,normal,,member_A
+293,لا إله إلا الله,open,normal,normal,,member_A
+123,I'm okay,help_q,no,no,,member_A
+33,مو زين,help_q,distress,yes,,member_A
+224,ساعدني إتصل بابني,open,question,question,,member_A
+122,I'm fine,help_q,no,no,,member_A
+164,صرت أحسن,help_q,no,no,,member_A
+153,أنا زين,help_q,no,no,,member_A
+273,ولدي اتصل علي الصبح,open,normal,normal,,member_A
+172,لا الله يسلمك,help_q,no,no,,member_A
+279,رفيقي قاعد جنبي,open,normal,normal,,member_A
+228,وين نحنا هلق؟,open,question,question,,member_B
+106,صح,help_q,yes,yes,,member_B
+215,كم باقي على الجمرات؟,open,question,question,,member_B
+280,ماشي مع الحملة,open,normal,normal,,member_B
+40,رجلي تنزف,open,distress,distress,,member_B
+110,اييه,help_q,yes,yes,,member_B
+275,صلينا جماعة,open,normal,normal,,member_B
+230,وصل الباص؟,open,question,question,,member_B
+50,استفرغت من الصبح,open,distress,distress,,member_B
+156,مو الحين,help_q,no,no,,member_B
+147,no worries,help_q,no,no,,member_B
+100,إيه بسرعة,help_q,yes,yes,,member_B
+46,لا والله مو زين,help_q,distress,yes,,member_B
+226,متى نطلع من عرفة؟,open,question,question,,member_B
+204,can you read me the dua,open,question,question,,member_B
+36,تعبااااان,help_q,distress,yes,,member_B
+81,that would be good,help_q,yes,yes,,member_B
+216,أي حبة آخذ الحين؟,open,question,question,,member_B
+96,اتصل على ولدي,help_q,yes,yes,,member_B
+266,thank you for reminding me,open,normal,normal,,member_B
+166,لا كنت أسولف بس,help_q,no,no,,member_B
+24,no I'm not alright I feel weak,help_q,distress,yes,,member_B
+261,I'm reading the quran,open,normal,normal,,member_B
+86,I need someone,help_q,yes,yes,,member_B
+146,not really,help_q,no,no,,member_B
+35,ما أقدر أمشي خلاص,open,distress,distress,,member_B
+21,someone stepped on my foot and it's swollen,help_q,distress,distress,,member_B
+206,what is the temperature now,open,question,question,,member_B
+276,أنا مبسوط إني هون,open,normal,normal,,member_B
+84,yes I am sure,help_q,yes,yes,,member_B
+108,الله يخليك نادهم,help_q,yes,yes,,member_B
+95,إي بدي مساعدة,help_q,yes,yes,,member_B
+264,I know the way to the tent,open,normal,normal,,member_B
+144,all good,help_q,no,no,,member_B
+26,I don't know what's happening to me,open,distress,distress,,member_B
+87,yes thank you,help_q,yes,yes,,member_B
+207,where can I sit,open,question,question,,member_B
+27,I feel like I'm going to pass out,help_q,distress,yes,,member_B
+220,إجا وقت الإبرة؟,open,question,question,,member_B
+290,سمعت الأذان,open,normal,normal,,member_B
+267,I feel blessed,open,normal,normal,,member_B
+170,أنا تمام بس تعبان شوي,help_q,no,no,,member_B
+48,ما اقدر اتنفث,help_q,distress,yes,اتنفس,member_B
+201,which gate do we use,open,question,question,,member_B
+160,الحمد لله بخير,help_q,no,no,,member_B
+141,no stop,help_q,no,no,,member_B
+168,مش هلق,help_q,no,no,,member_B
+288,اشتريت تمر,open,normal,normal,,member_B
+155,لا ما أحتاج,help_q,no,no,,member_B
+286,صوت الإمام حلو,open,normal,normal,,member_B

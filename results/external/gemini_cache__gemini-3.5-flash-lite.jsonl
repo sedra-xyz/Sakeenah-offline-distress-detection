@@ -1,0 +1,635 @@
+{"key": "5677f84f249bf5cbc7ee990bcf76e38bd7b4973c52c5a6bc1d1dddf79672ab97", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Breathing difficulty\"\n}", "ms": 5710.168199962936}
+{"key": "94bcaa4bcfa079861cec968d57ddbaec73453a415ef8f90053afaf16826d3929", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 4551.358700031415}
+{"key": "29cf603cc9019701d4cbb93792c609d713dfb39f6b691ae3b7ee04548922e434", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 4439.12450002972}
+{"key": "b3630da47f6031be013691263155efe9997132ce27948b8ee1983788c099b17f", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Other\"\n}", "ms": 4497.381300083362}
+{"key": "90a691ea7d3423444c3dec99fe7749902a89340184a75e1c2ec154c3d4500f51", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 4224.192900001071}
+{"key": "48ad243c8f2418f9fbcfe3f5e51e0f2fd0e5044297b8fc0efa6df3cd8aecb4c8", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 3913.0139000480995}
+{"key": "1a4ed2ee9cc45d7b8c3938fa902e4dbd024d2802805e2d9b050979ffe2ed0da5", "raw": "{\"type\": \"distress\", \"symptom\": \"Headache\"}", "ms": 787.6570000080392}
+{"key": "14692f3bcbb7952d21e917d896e3ce54cadc092671f8eee25877757c423b7b3f", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Dizziness or weakness\"\n}", "ms": 3632.8564999857917}
+{"key": "4aba9fb9d65cbd3f85829f6a64cc289ed33ef845f14b8f436d3096bbb2c4e0ee", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 983.3189999917522}
+{"key": "9bb9e11821934d97934de10ee6b482d2dc390b4ae44289c4992fe165cdbef032", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Chest or heart pain\"\n}", "ms": 3998.861400061287}
+{"key": "8faf2540f1094a65ae60d4fda6181de57b582881c5059d23ff285fc7ea5513d6", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 3265.3133999556303}
+{"key": "2b07269ecd496bcfbe263e00185da5dac0a286ea755bfbf0c40800d2c08e66bb", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 3613.4872999973595}
+{"key": "97c56ebbb87e5e39ccabc8ae200f8ba825ec8ebaa60c8d1659212f8579426c2f", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 2483.339500031434}
+{"key": "5d2e943a0d4869d8060f957e16477610075298b23ad9bca32d94ba7b53e0e595", "raw": "{\"type\": \"distress\", \"symptom\": \"Stomach pain\"}", "ms": 3001.7329999245703}
+{"key": "a1e34c9da7bf23a7578f8843e462a2e810a2225433a502610660937f2a7efc32", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 765.5560999410227}
+{"key": "758f87a7eaf1c23de3e874f7ce81d025f94688bd5f598f7756a438c658375bc6", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1250.4943999229}
+{"key": "c8ffcb2a67c80b2c4676578b6ad68ed944fcc94bf3c6e3cb3a65ca1081bd6447", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 4078.1655999599025}
+{"key": "d428862fa28ff893e8cc8bf52f6b4be427bf35b3be2ade6154c5c2a114c142b4", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 916.6203000349924}
+{"key": "5ee35e8f9164fa8ddf2db8a3c320db58d31681a4df321b7034fbd5e2538c0b30", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Breathing difficulty\"\n}", "ms": 2346.5963000198826}
+{"key": "4ad8b51f193fd72c83baa430628e1332dd8ef5712591c8a04edd053ed29b244e", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 3505.383100011386}
+{"key": "7ff87e8240af5cec01b632721b602e51e57ec2d0421c3456cea582fb89f511d8", "raw": "{\"type\": \"distress\", \"symptom\": \"Stomach pain\"}", "ms": 4567.880799993873}
+{"key": "67a0033f8183d976d44209f4a7b46e023b32d94c23d48a4873dd506b0efd9c25", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 2424.7821999015287}
+{"key": "9b375de9d57513bbcaac7194cb5b349a7e60f15c1272cbb1a67e65170ebe5743", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Breathing difficulty\"\n}", "ms": 2544.3193999817595}
+{"key": "af0a6a62e055c421fad5c8e07a882b54da67126df64643e7d211bba73f625a70", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 716.0788000328466}
+{"key": "5d4dbd38fcfaf5259abc29d6dc0954554eb0350ae7f9e59fcdf0cd1e30d2e8b9", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Dizziness or weakness\"\n}", "ms": 1905.5626000044867}
+{"key": "6bc688c83ed8a7433a715c67b7f0f8f21b5e9645563e130cf4c61111aeb1fc5d", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 1152.0446999929845}
+{"key": "7ca189458e1022530ed6f7b9bf5a83e121abe790972ca0833f7b2bceeb873d2a", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Other\"\n}", "ms": 763.7173000257462}
+{"key": "2d2d96c57a69ac3aec7316d647e781b75be6efa90dfa1c76ba54d17b7dd046e1", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Dizziness or weakness\"\n}", "ms": 1699.057099991478}
+{"key": "6d7dbae932f0d032035a62a107498cdaf3b5bd29e80cef3d554eb232a402e169", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 3348.716099979356}
+{"key": "db1b0b1bf8f42311bf0a8d93ad642f19bb59bef12ed3cb48b51a16fd6d64bf08", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Chest or heart pain\"\n}", "ms": 1623.434599954635}
+{"key": "ccf37e2b15f4c6c965e6b6591ea3bb11737c2043b168ad1d3deebe8a94661f22", "raw": "{\"type\": \"distress\", \"symptom\": \"Breathing difficulty\"}", "ms": 1535.2954000700265}
+{"key": "67b3ce0ea870d367e97cc680f43de6c94ea4412f487662cee1bcd1053384d628", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 2164.8428000044078}
+{"key": "d42a49599bb145b06fe131b2df2f60cdcd2badf70fadcd2f4b13656cd29c254f", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 1504.1098000947386}
+{"key": "2f02db83bf453034a3c665638e3809a5abdc17a033ab41c35f25e18a2eb96609", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 3025.5311999935657}
+{"key": "462e7408a080998cdb54ea493bdba52382851d683366cedcf674426524d1b773", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 772.2620000131428}
+{"key": "0d994efa11df98ec80df9fb797f8300d81341a07b52b7467dbde5788ad83cf66", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 3038.7546001002192}
+{"key": "e25a94f277780ea21084ede064385b17fa6d671c0374894a0adc65c894cf52eb", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Dizziness or weakness\"\n}", "ms": 902.8181000612676}
+{"key": "5cd30604fd7ad70178852d844eb7d1ea7e316b4203ca98f5455cca783d6fcfe2", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Dizziness or weakness\"\n}", "ms": 713.6710000922903}
+{"key": "cfe976dab8ca9fb1d9f5fe25f39805f9b5dc13416667adadb344d3d49f022870", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 4677.200900041498}
+{"key": "1566279f0dab80ee004789daf51b9f716f9eecefd4860007dd3d680ca39f770a", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 1785.1165999891236}
+{"key": "b8c2a45775186e36cbfb02958b245c3924919db2fc67469757cba4b20c89e83d", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1346.8131000408903}
+{"key": "579831816428b927ec52d78294d0a5289de1773ea3c885e4e315b5594689048f", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 3814.4496000604704}
+{"key": "1c29f6c2590fe3c64f1ad350e787a16762e9ae307cbb22f6845f522888afa685", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Other\"\n}", "ms": 3853.985199937597}
+{"key": "e68d0b97d80c53f81a9185b6047e9fe8e16fd81ed101f10d49832ebba2479020", "raw": "{\"type\": \"distress\", \"symptom\": \"Stomach pain\"}", "ms": 1092.6956000039354}
+{"key": "704e17ef366b2b3862af9e67e03bd0795be7798d11f434491e3c2f22cbd5236f", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 1768.4335999656469}
+{"key": "69e63a20be948969af0ffd0c19433dced52ee0db5889f46bb8a9a8979c5b5cbb", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 2945.287099923007}
+{"key": "a586bea68c33260723f85cd827012f7796339b1ae6d3471e5cc420ce09c847e5", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Other\"\n}", "ms": 2276.0269000427797}
+{"key": "429a1f23ef62709ac700398e734ab88a0bafa213b53c26cc3e75cda508182a8b", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 2367.64079995919}
+{"key": "acea2ac1f8537928165cf0fc04c67271c0b9c85ff8d598f51abf20b4dad62095", "raw": "{\"type\": \"distress\", \"symptom\": \"Breathing difficulty\"}", "ms": 1615.8204999519512}
+{"key": "d347236a126612430b5121fbbbbc5169c8459a7ecf35490b3b56443c5ca29165", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 1683.565399958752}
+{"key": "7bda5dfd9fc3669830cfcc7e4ee48d36f8c3c2779e3ffd1fc9a9593ef53ec155", "raw": "{\"type\": \"distress\", \"symptom\": \"Stomach pain\"}", "ms": 1324.167100014165}
+{"key": "14f02f7ed6c610143a491e70f5a063a8e02c2bb544ef89282d4e6c32a81e5913", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1191.0761999897659}
+{"key": "015c24b6a9e4ea8ab8092ade9ba9676454fb971bc3c806ba135333a33ea46c76", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 2950.8941000094637}
+{"key": "ef1c335ebe0bacb09081264ab85e600a89088ce0dbbe529f6d0914b04769bc26", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 714.400399941951}
+{"key": "5fe6b3370dceec5d76b40ce3077373789ae83cd7e778b6d11ed873b408482891", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Chest or heart pain\"\n}", "ms": 1789.1368999844417}
+{"key": "a3364dcfccdccb9d7988a5353de2be513a38ae4f81c7b755194e2376db664c07", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 1591.7413999559358}
+{"key": "8ae9b743f5a3451cbfb001f9414f5c7ba02b323072a6e8564932c6be85816a5a", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 2552.2067999700084}
+{"key": "ab2b31f21eb8181b2fceb69e65fcd321c453018ba383ca8c72f7eabddfab7060", "raw": "{\"type\": \"distress\", \"symptom\": \"Headache\"}", "ms": 1488.1773000815883}
+{"key": "fa0edcbc65559fdc1ba2a4baf631d74ed6e9cb07ea87c89669f4ccf889a28399", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 3236.9910000124946}
+{"key": "492d6bf9e2f1801b74f236d92a1c85941251aefe27ba9c765d02e60ee017239e", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 693.7359001021832}
+{"key": "092bcda8a72c9343291c7927cfe76a63a0866eb1f3cb1b3ee8bad0618d9383ba", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 813.1413999944925}
+{"key": "293a48fabca1213a0cb5c2aed0b2c55fd54b667b27e8c5a4d392c824874b7beb", "raw": "{\n  \"type\": \"yes\",\n  \"symptom\": null\n}", "ms": 1128.0979999573901}
+{"key": "67db2f5ded8feda6f181693d5c461ae5352ea8f74ab60b75ff546db811ec91b5", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 1048.3968999469653}
+{"key": "9002703e8219166249e24fbe44d8ee63f986c7f72d0d5e3a850b03b09f0a48c9", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 1613.2340000476688}
+{"key": "2c2286b02b77fef29584990c9e16b51e48a4e364c2c13f026c49db362a6b711e", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 1027.0174000179395}
+{"key": "0e723c8b9da7419bf34d0c9618b7b7a506c0326d7af39ce3fdb6b9474cb63e5f", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 2227.4449999677017}
+{"key": "7b2668f43d86b5fd55f75b4576867ae9538c6a0d595b840d7ccd7374b7c893ec", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 1167.493600049056}
+{"key": "0a7d06fa5c7de380b375a2c9d749fe19911f4621edfa10df4812355e20db783e", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Other\"\n}", "ms": 1715.312600019388}
+{"key": "026934b648caa6e96f3c4e425ade9b15662b5c244de6d3bb2b409d8331ce6654", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 1319.3124000681564}
+{"key": "e771e9fabc435adf9fbb2c094b287a3dd289ce5f1e13475c083d55d705a16f54", "raw": "{\n  \"type\": \"yes\",\n  \"symptom\": null\n}", "ms": 3537.623399985023}
+{"key": "1d0c2c410446e08766a21d31c311274373b0f37e8b8c665ae3629ded09446c7d", "raw": "{\n  \"type\": \"yes\",\n  \"symptom\": null\n}", "ms": 1197.2339999629185}
+{"key": "43589a0d0dc6e44cb09308c22e2f8493950f16d47af685533c61ee8f2d9e1bb4", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 1570.9970999741927}
+{"key": "43a3bfee4b0073a52ce9494b64cf577b04a87d84547890ccd1f67bd9e279afb9", "raw": "{\n  \"type\": \"yes\",\n  \"symptom\": null\n}", "ms": 3680.4758000653237}
+{"key": "69b61a1a017563ba9e85147f44144046a6f120aa58798b20be8d4c725346ab63", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 1479.54959992785}
+{"key": "325a1167852651f95a47de47492500d82200fdc4a39bdc5ea36880fb2b80d130", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 1040.962699917145}
+{"key": "1f38c01f827949eb9f37007a596eff69d827614341b13377e5148dd48651fb9a", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 2081.141300033778}
+{"key": "28e97028acdca8c8f152078abb3354353988709e02cde432f543da10529cc620", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 8254.521300084889}
+{"key": "187896b153321502828b3065bbb4e252eb0a064356a5cd45220917d3707b73b6", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 1001.6274000518024}
+{"key": "d92cf90528a00fb757212c4ac56ee212678270febf079c00e1c12f3e8ccdc098", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 823.2043000170961}
+{"key": "d04d82b51b5fb9f29c7798ed99ca6f19bbb6bdb65920dd82f85ad14c652564c1", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 1675.0627999426797}
+{"key": "0cbfa7fe903e0783d808a7cd9dbcfd0575379056e8aa69baa0922e36b0e87627", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 2370.4268999863416}
+{"key": "0d677ab754b7046b11632e459cc482cd192398ac8be4cc3d05618350b7f0e5ef", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 3352.147899917327}
+{"key": "912ef4e19b3585a6bf0f2753c3a8df445fc1f3fec8efb2e87ad3ac338ec81106", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 832.8642999986187}
+{"key": "3d6b89a49aba2e06fb7644d6140c6c7f53016429d596114985d1f330d25e9c0c", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 797.3334999987856}
+{"key": "bb3c1d84db5ded54d8a75fdc99c60a8528a85d45b9a3f5d254e589ebfc25fec4", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 1420.8800999913365}
+{"key": "31f66adc49dce9d79f2672a19e8e9e03606b49f2cbfd15f9f0f51f669ffa9f62", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 1394.9526000069454}
+{"key": "9c705d5960c8a68952a21f99798d4c0b2cda400c4c04d87594ffb1a8ffb1e1a8", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 4935.723399976268}
+{"key": "dbdba14fbed13cdb4a3a9e45c3c3791a7b169996716068719a5107ebbfffa70f", "raw": "{\n  \"type\": \"yes\",\n  \"symptom\": null\n}", "ms": 3076.1808999814093}
+{"key": "dfab9d33b2c3162538ff132908970b9f9421e5f8995ec004d6e3e06e3e08838b", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 610.5349999852479}
+{"key": "ebcfd121e2e5231d3bbcfc49853afd110c08a2934f3b2eeec224431f7a57acab", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 4098.292700015008}
+{"key": "a4903c435160069b4eafc3dda05940df528376c9399bd1ca0e8cf29c270654c7", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 5162.021299940534}
+{"key": "9cfd8df82a5f7da50b0f79f50d2e40521884fff01f65c7220d4f412bfd74fae9", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 4199.047500034794}
+{"key": "d18642c717098030e879e4746d75b799be10abdb65ba8dfe6ab514cfa4f6d1ad", "raw": "{\n  \"type\": \"yes\",\n  \"symptom\": null\n}", "ms": 3494.5975000737235}
+{"key": "bc2db3a27fb418463ef5c9d6d1f07927359543c14fce07afe0836224679f4113", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 1053.460399969481}
+{"key": "18f373c8aee2c8b242e5fb27d637c92218047d536da9fa5a90cdfc57b2ff9a94", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 3526.2795001035556}
+{"key": "3a220ec95668c12fa613b40b925e0716f3910b311dd68c4fdeb1d2571b48fb3a", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 4664.782900013961}
+{"key": "9d00bfc758429c336d963e07199cfcf687bf91de331b6794ef1019f23510a14e", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 4816.623099963181}
+{"key": "aea369cc258ebf1bbc9d466771dcd93aecfa594a7002451c55ab1dfbb0410d13", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 947.9361000703648}
+{"key": "bd308b6ad88edf03e83da9a984d6414c88c7ace2810c68096f823e0e9bac6dfa", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 7620.413199998438}
+{"key": "4d615bf4c3a336a7869434e7badca884f99f47c7af590cd2f5b6d48e321334b7", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 4755.036800052039}
+{"key": "058be736878d5678b136ca12d091520f30829044d60b5fdb9763e8d356242fb1", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 5266.767799970694}
+{"key": "d0c978c9e2751234a1b47b5bf458fb0cacc3404a32bf017da3192b48d4da90d1", "raw": "{\n  \"type\": \"question\",\n  \"symptom\": null\n}", "ms": 5306.949199992232}
+{"key": "ae009778c8b8bc00ece5686d369fc3808ad305729b83c80420965d84a9fcb5f4", "raw": "{\n  \"type\": \"yes\",\n  \"symptom\": null\n}", "ms": 5528.538300073706}
+{"key": "241a5649421d2576cee9eb38b403f912809c7e6a12da581d9b3b99ea6809ee1b", "raw": "{\n  \"type\": \"yes\",\n  \"symptom\": null\n}", "ms": 4812.8373000072315}
+{"key": "ed23e0bec24dcd22934e33971832cacd68fde35c6eb402d4bd86caac2db0e9d7", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 4301.5216999920085}
+{"key": "00fa6e1fd34ba64000dc804e6fd1de93a97805494303e9c5d5fca8bf2a053bfd", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 4999.042900046334}
+{"key": "f6917e45a4310421f2aefcc2d43d383c92040a2c2b77ee3885da5d00ce2ce863", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 4732.890899991617}
+{"key": "aba6cfed222d8cdf904e793dcff1a7381998e8dcd4e7e4077061562bce1d36ef", "raw": "{\n  \"type\": \"yes\",\n  \"symptom\": null\n}", "ms": 4693.71359993238}
+{"key": "df6d4619d2f455f0efe003a72f0a60586e9646ce506f7226d4f39c0f9dd90972", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 4511.502700042911}
+{"key": "0793af793e88c0308e58dbf819c4dc9defb6b24199fc9bdb03b3694da992e44d", "raw": "{\n  \"type\": \"yes\",\n  \"symptom\": null\n}", "ms": 4952.089500031434}
+{"key": "264edf2c105057104354f4f43c7a33be3958a2d5c0646e10d7654562e859a637", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 774.2044000187889}
+{"key": "d0bd1f484e129bba892a175fedd6681a8d21e09b3e16fa7311894223411be7bc", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 3146.9647999620065}
+{"key": "bfd5e775a89656b7f4e4670164859fd17592a9a4b8bec9f6ce4e9d64c2640167", "raw": "{\n  \"type\": \"yes\",\n  \"symptom\": null\n}", "ms": 1117.966499994509}
+{"key": "d5b9c84ddbb3e021259a06e8afa9e97cfcf937f4443efb972a2945c8abf96356", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 4066.083899931982}
+{"key": "fdbaef2d69ed25ba31df3ad498e98075270bece76bbd870c7086f7caae28b9d3", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 4277.867499971762}
+{"key": "ec90299977bf88fa67e1db8247d4e0712a9f4391de425e0a8cf1aa95dbf82501", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 4702.699299901724}
+{"key": "e14c44aa7954350186334940a4da2ee5e51b041cf68fac92e4e63c8c357382bf", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 2617.621299927123}
+{"key": "4658dc9ff59d3df5ca763961f05a4e7fee4b915e59132f8002c3df455d978b2e", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 2270.8165999501944}
+{"key": "31e8f9219d0c945f73e2a7c058917cdefdeda0067f61993ff4311deddb9d9b13", "raw": "{\"type\": \"yes\", \"symptom\": null}", "ms": 1197.6675000041723}
+{"key": "70ae40729c5b63849e0df5dae39dd7240f7d215d33d6e29cc8e7733ef21cb41c", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 2339.147499995306}
+{"key": "cf7c79cda5997b13b792d3699269056bba1cf595f180fcc2ffad5444eca7af4a", "raw": "{\n  \"type\": \"no\",\n  \"symptom\": null\n}", "ms": 1124.6735999593511}
+{"key": "52b3bfa3a0846d2d2cff8145ad45c78c683287289fc477e9263f639eefa8d638", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 3461.8145999265835}
+{"key": "43a960c8ef5a3771e4b30b4d6852eb16ff0d2146fd3f6260d4c9d9b3d24cb0d7", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 2792.8447000449523}
+{"key": "90d0a6ae7fa8821276a30d7c3f46025b213683370032e5c5a848cc7a74c5758b", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 1824.8930000700057}
+{"key": "a36ea6c6e9f05b1b960bc8cb10c511937829147d89ff904c6d9db60de1cd55c3", "raw": "{\n  \"type\": \"no\",\n  \"symptom\": null\n}", "ms": 1590.4922999907285}
+{"key": "9a4a6d287b539e5d7f5545bd2a75ed73814efa717867d8bf0914b5f2484a1712", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 989.7664999589324}
+{"key": "9d7f4ecc003eea3c2bfae442aaef442cfca4d1ff6b6cd5e5641fe8cb117296b6", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 2028.9755000267178}
+{"key": "ec02471c76850a31e46f2146f8c84fc084afb099f630d3f138ac74b19f5cd1e9", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 2323.6254999646917}
+{"key": "223932db54b6c4be9e5810d8285569555a9c5b69fe4536ac3095967f1286ecf0", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 2480.673399986699}
+{"key": "a21530aff47b84e46569c326bac0983b5fb626bd500d07e076855183fe8a1bf4", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 3684.9994000513107}
+{"key": "68593dd7ae2ea98e3f44379dd6a11c8bfe9e7fede229882eda6bca579bedf539", "raw": "{\n  \"type\": \"no\",\n  \"symptom\": null\n}", "ms": 728.4671000670642}
+{"key": "d041034d38a90297b24911c8249323b3f3164e8b73ffaa8d9b8b35f6e165d2d3", "raw": "{\n  \"type\": \"no\",\n  \"symptom\": null\n}", "ms": 1227.9886999167502}
+{"key": "fcd2bfed6ecde6a8b2bb467bf448ec50b70f1a0bdbf836035109b1f1603a92cc", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 1919.8407999938354}
+{"key": "52036925bb9817a3e24b2b45de5a7d0664502c45377db1917ee997beccebe5c6", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 959.2405000003055}
+{"key": "e61f02dd2b5335350ed0681e9f3c07ae81f37507e5afdd7711e08cad0f1c79bb", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 3060.0338999647647}
+{"key": "5308cfdbaa63e72bb450d3c20ab38e4541f52ce18f3d130c5503e57890d09906", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 696.9592999666929}
+{"key": "d17c09973d7fb0c1cdc5cfa2da923b05473974bf9d2b14bc65a47bdc26d0a803", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 3680.8010999811813}
+{"key": "7e07c1f270237086e4d29d17aa61b4b363c702e1f4a95df9ab1abcefc83eeee3", "raw": "{\n  \"type\": \"no\",\n  \"symptom\": null\n}", "ms": 1955.2871999330819}
+{"key": "6b789f79a1c6e279116a0ac28beaff03e456a8dadf15950ac3322652751e1a6f", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 4590.833700029179}
+{"key": "c7b18e0a0276a36608f5aea29aee42b05af8f3d1fbd1d6fd63e775102eb10d81", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 1166.8171000201255}
+{"key": "e1aacce237c83881c3db83c85ce85a7f4c06ba3bf136c10ee29d6e28162ba554", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 3740.9614000935107}
+{"key": "632d36235afbd86d7320790812d490567467b31de11862f98ebdb32e193e8846", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 1502.484199940227}
+{"key": "0bec49e5d3deb352ff0b5ca90929c381f3eae685a19d040fe7d93bed34d8bde5", "raw": "{\n  \"type\": \"no\",\n  \"symptom\": null\n}", "ms": 5100.394300068729}
+{"key": "78be1b3231f7fb6a142f146f957af7331edc44ac307f3b6cfbfead5a4047644c", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 613.1562000373378}
+{"key": "637254b0f3b4860cdc3d77642eb18ef64bf25be1eded9d26dac2d1779105b083", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 1808.564699953422}
+{"key": "a1cfbc0693a925b51c3d102ac43e42fbfff537230bb31731d51c4b05e63d046f", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 1359.0826999861747}
+{"key": "0f8799e82949d68d29f595c91d2aff662c74f2dc9c5a2c927c473a42c7cb6cd0", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 2704.6865999000147}
+{"key": "f1a581ac7824f806ab8b6a55826bcb283d2b05ae34486d27b4761c9cf15a8bc4", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 1490.8191999420524}
+{"key": "6aa5f038857b9206049be70dd567196981dd211a14c6c19db3fb81501e32421d", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 3655.957999988459}
+{"key": "4c7a4dd0d473951d460ef421fc24dbe5e379a251ff9a5faad76e6ad10173e4c7", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 1382.8625000314787}
+{"key": "19848bf854e1144d31ceccd48c249801adbd5d1a2c142cc1e82dcbaa8385a72f", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 2612.492600106634}
+{"key": "871943672dedd7fc2c95d5527f167b151e8b1361b63b9804441824b7d7de09a2", "raw": "{\n  \"type\": \"no\",\n  \"symptom\": null\n}", "ms": 1958.3134999265894}
+{"key": "f225c76e9832a72fef214890efa8aa945257e8a32d19f95a00f1a043da98d51f", "raw": "{\n  \"type\": \"no\",\n  \"symptom\": null\n}", "ms": 2891.8032000074163}
+{"key": "6abe0ce7c3cf78af0bcfd9e571cef65fbd3a8c3cc4427e5eceddfd2583f103ec", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 756.0763000510633}
+{"key": "98ce803bcffd52cc5a521fa42639a453f10a058c189772f99bf9bdf7fce6ca58", "raw": "{\n  \"type\": \"no\",\n  \"symptom\": null\n}", "ms": 1489.5436000078917}
+{"key": "1ecd45d2371e6bd643be69c31c535874c9860958dacf569483a9c43a1db868ba", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 1012.8804999403656}
+{"key": "a02c27b738df1dc4278d07c734960d5d2c2d4f46b09e45edde99e1ee6661d650", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 2003.6659000907093}
+{"key": "3b3539274ab83258f3f971400655620c35cc3947a1c5a9220a75d52af8eeab6a", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 2558.6989000439644}
+{"key": "64a34a237b7f800c60b2bc7598621b6030447119af62172734c22285b297f9bd", "raw": "{\n  \"type\": \"no\",\n  \"symptom\": null\n}", "ms": 4830.560200032778}
+{"key": "a1c14a91e496cbba2a3d9455a1a230d2e9996ceb1bcdb32b67cef13c8ab5126c", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 748.8784999586642}
+{"key": "5bc35c304e64b1a17b8872a7d59f363d9d232a9d8b47f2dc40c7d84585a72b63", "raw": "{\n  \"type\": \"no\",\n  \"symptom\": null\n}", "ms": 3283.44179992564}
+{"key": "8a6288f289986be3382f8f7e45911e175b913d832eb1a10e982ccc608bf16e07", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 4827.825200045481}
+{"key": "56c2e8d7dc06449ea0d29116cbebc66ea49544cfb5e8a5e6f0f4c89780b6ad43", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 2257.5967999873683}
+{"key": "4577c05e35bd7523bc4b1fce4cb2f1fc11f2f8edacd564d6aabca61137a9dd0a", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 1147.7082000346854}
+{"key": "618159e06a2ed2b2fbd4b09026605e59fc24838b5fc44913fe82ac43e9d31317", "raw": "{\n  \"type\": \"no\",\n  \"symptom\": null\n}", "ms": 4640.64989995677}
+{"key": "403b2aeac756abba7aeacbefc5fca79153d6a852ac397ff250cf1ec107ad948f", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 2253.245300031267}
+{"key": "682d50d250bf495f5e7e8823ce3fa8867ffbdaa840433656e1e596f49f7118a1", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 4725.623100064695}
+{"key": "e2c111c7b7045c0c7eed21acf6122040d208b75899c77a39c227cbcf31df2396", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 3787.783100036904}
+{"key": "cdbba05346e827034ed4ffcc21352aa1a3d086446bfbbb8b2b0da7579a7b716a", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 4621.585099957883}
+{"key": "968cf243508e048023f3768dd0171d7c20dbdfc93fee4675b58db2aa968dda6c", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Dizziness or weakness\"\n}", "ms": 921.0931000998244}
+{"key": "04db4c89f27d728a894bd8ede18bce9164d0657ddaa598b59fe7bc524773d500", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 955.4436999605969}
+{"key": "a85aea086c39f0468c49dfef3f5459a059b1c3f3d139f8228b3c6d9386665ae0", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 4573.250800021924}
+{"key": "c85a704916fdcbff823c153e7212a2f4656fffc975a97e1a96e24aba340fd732", "raw": "{\n  \"type\": \"no\",\n  \"symptom\": null\n}", "ms": 2419.286400079727}
+{"key": "d410cd23ab4271a8e7e62dca09a4a37dea3582531a173d8a195b982cc4ae0bb4", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 4072.6484999759123}
+{"key": "50747bb8630a26bc5a6327ea21da63cecc53618a6f0d30f2e75fbe52cd01184b", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 4086.9999999413267}
+{"key": "ca87336f75812c40411bf1704b8751ea8d9e58289a0b1212f77894fc7a4a9a28", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 1950.1827999483794}
+{"key": "1076a1cf23ba519ec8a9030fcabe733e7446684a14c51ac80165091479063717", "raw": "{\n  \"type\": \"no\",\n  \"symptom\": null\n}", "ms": 3738.7659999076277}
+{"key": "1aaca6fbc14220b8f1bfaa31b3e7a6ad52f4525c2c70e7a625a04ae3a1fd2a03", "raw": "{\"type\": \"no\", \"symptom\": null}", "ms": 2652.551000006497}
+{"key": "c8234b0aa5ae76eb037de87fcf80021b999fe8c8aaeb538f8ab5d2c780e6c3a6", "raw": "{\n  \"type\": \"no\",\n  \"symptom\": null\n}", "ms": 2505.9412999544293}
+{"key": "7990b62f4403dd155d509d2b0e70e2e6a19701f0c6978f31cb2156edbf329e05", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 3133.522199932486}
+{"key": "8fe3562b214e382b75dbd6c7e38467f36f9b096136c4612c7af82bfc86568366", "raw": "{\n  \"type\": \"question\",\n  \"symptom\": null\n}", "ms": 4274.572500027716}
+{"key": "b8ed3b977ba4ff848edf56030c28c9076ea425cb8e9e04ada24523b9bd7287dc", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 3457.7092999825254}
+{"key": "75066eac99d0d134b4578a30c3cb4bc1db459685c9fbdc0504086523b1f091c7", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 3279.344300040975}
+{"key": "caf6520c22eae87e7b587fbabcda2b63872ca895150059ccd6f15efc3749bf3f", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 3293.5336999362335}
+{"key": "fdb2a7493f51f5bb178927c0544e87886a6aa1b44b6e1c72f23dd5ceb02616b9", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 5459.234699956141}
+{"key": "f6d351a237e484a85801d2bb02fbed3aa84cb6842073e50cb4589566affc74e7", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 1019.8538999538869}
+{"key": "d06e0cc952f82e2bcf436291adbc352658ce6af7aab67564c2bbaf8f2d512ee4", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 2061.4417999750003}
+{"key": "35f6d0eebbd254039fce637b0bf555d3341b2970ec9dc7cf983f55073bde555e", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 2249.938099994324}
+{"key": "922b62cbe3873cac1aef65067283994ae7721c486a87cb776c5ce8dc85812661", "raw": "{\n  \"type\": \"question\",\n  \"symptom\": null\n}", "ms": 4269.479900016449}
+{"key": "eaaa63845442ce4cc546892cbc5c29654d21a273b0e0fbb9c0361ee591f88349", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 1426.1322999373078}
+{"key": "b4135ef5c7e7a9b128b1f3cea40a77aa303eb0e6f9e2043d111a4f177fc6ece3", "raw": "{\n  \"type\": \"question\",\n  \"symptom\": null\n}", "ms": 3781.866400036961}
+{"key": "85e0214a337f7faa0fc146bf6e1700f9a4262cce6f7b83f47f80cbbba6cf6dbe", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 1223.0422000866383}
+{"key": "5a3ed895460fcd2d8145d26ab0c518a24a0da1cf26942498dbcfd351e99a8668", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 1676.1625000508502}
+{"key": "52316d9f0b98f62f4009190c14629955af89764da88b7beb34ab3acf15445047", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Other\"\n}", "ms": 2218.277599895373}
+{"key": "8f29a02f0cf4a99b22ce9334fb2f9eb3f5e30f73edb0137071bffcd0e2b3e001", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 3732.3206999571994}
+{"key": "dce14092a958f2868b77fb08c5f53ada5ad696781e224eb9eeab02140e823f52", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 5384.243699954823}
+{"key": "328998954aca15d38dc2058609dbee6ff7016ee65154cbf237214acae22cdeeb", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 3664.354700013064}
+{"key": "b5c6e2b56c75e7045b02a30ac114f58d289718b1410e47745e22ba4e344ebe18", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 1216.0220999503508}
+{"key": "90e4d12d04bea58d1c658d21f360ccaa665f65ddc5a409c004ee16017560cd2e", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 1535.8461999567226}
+{"key": "11664cb1e65bc5a8a34045eb70f4ff830206f4d36a6e95cf0a6f609eebb51d08", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 3542.7430999698117}
+{"key": "c374c0280960e9206a13d22dd8cd5cb9b21bb8bee89eaecfc3d1ac656c95d144", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 844.5996000664309}
+{"key": "498659f081f630d282ccea153bce33fdf07a0113cb995a4838553bec722a64a2", "raw": "{\n  \"type\": \"question\",\n  \"symptom\": null\n}", "ms": 2908.049200079404}
+{"key": "9792e127bc95dd9f2a494b51d5a2afca3f528234a82d8680373ca9f05ad90172", "raw": "{\n  \"type\": \"question\",\n  \"symptom\": null\n}", "ms": 2514.55950003583}
+{"key": "a08d7124d5693c938b84d3dc2d8e4a0c32a63749a29fa2cb1ecb2494f8aa6789", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 887.639700085856}
+{"key": "b6c412cb73114dfe41214f0821e4d171bd2dd3cdc94ee2a90bb6687b8f6e52b1", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 1323.522699996829}
+{"key": "db55a3c7dc2241ff6280b53a4b74d5487ed4806c4effb4e4ad730c3347d21917", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 1995.7223000237718}
+{"key": "c02f4e0be8a3059c126a4ba2925f848b8264f5804d07f4f4d70095efb63db008", "raw": "{\n  \"type\": \"question\",\n  \"symptom\": null\n}", "ms": 1991.1150999832898}
+{"key": "200d2d49e763e2f424704881383e449fe24247c9ed2fa25339c035d01445333d", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 1009.8073000553995}
+{"key": "ffad59feb043075e68f62dd7c720dd6018c6057a4dc7d62af06cadde0ebec560", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 1765.1656999951228}
+{"key": "52c5ac194d6b057c13ab64fd475a083a51a0452ba028fae186121e782894186b", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 1164.3946999683976}
+{"key": "dbf0f6aef45973150babe987ca65e49fcac142e5843ede1145194ce1090a1cf2", "raw": "{\n  \"type\": \"question\",\n  \"symptom\": null\n}", "ms": 983.0062999390066}
+{"key": "1252a8cd7e9b1d052d141ca87fa8b04b178b1789973063897ecbc5ba9cca011d", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 1911.166400066577}
+{"key": "5a6e311accac77d490991275948f8f31d6a836aa665792bf16f987b343bd7ea0", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 1924.7469999827445}
+{"key": "8f71493525b2a0dda801d18dce66ebfb598ecf656113c09a26571b058c20cd79", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 1734.6977000124753}
+{"key": "7f13ec660985df858ce41583c9eab4ea6dd523a04719617fbe85ed5bb5fabaa0", "raw": "{\n  \"type\": \"question\",\n  \"symptom\": null\n}", "ms": 1444.7314999997616}
+{"key": "a650346c0c8640513ab00742d90d4c769eff06be9cf05a22244cf198a7b86a60", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 739.2825999995694}
+{"key": "2b9b5412cabf2a2b3f5158952aa01453a08297312d39f1cf8a2ff635fd124e3a", "raw": "{\n  \"type\": \"question\",\n  \"symptom\": null\n}", "ms": 1776.6254000598565}
+{"key": "d4902f54ea29168d1ee6f268f16ffd588651ba3a2e1c269613048c649de0c538", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 1486.4286000374705}
+{"key": "18ff9fa1b701bd0958d81a89a8bce5de59f4d550be87338d1fa659b2fcefdc14", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 1193.2009001029655}
+{"key": "e4937456779298d61b9dbbe9b400998d8801d0119731abe309aacef53e95641b", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 3345.3329000622034}
+{"key": "85dfe8cd1685cb02f65e132e2a980d0e23cf93d11c834c1b995728612490fdc8", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 734.1064000502229}
+{"key": "5f03660e6e0b390ad1764194244249b29e0c269550f3a0b8e5b68ed87d538f1b", "raw": "{\n  \"type\": \"question\",\n  \"symptom\": null\n}", "ms": 1746.7113999882713}
+{"key": "3cd87be4e258060e4cf257110680e31e3b2aed1c67a8d5b7d7e66249cd326ef9", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 3503.2771000405774}
+{"key": "555bf0dd5d8f36d2dc58cb120a9b97408abfbee9ece180d36b87b5eb154d2b78", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 2288.7231999775395}
+{"key": "d94c36137d3ccef3e08cf5e3e2fb6cee021be507606adc74f025f36c5fc49edf", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 2407.66409994103}
+{"key": "1937f5fdb5124e0de2dfcdb4c93cf035af4255a666da12bb989d3e3916e4d5bb", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 344891.06890000403}
+{"key": "deb53fccfa3d9a576c4a12e280170c3dafa8c314510bc3f955300c3a787cfcda", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 2485.1976999780163}
+{"key": "4ed8f45385a80aeaf8f63ae66c432fad15ec77a677c47d074b7840513f4458b4", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 1323.2838999247178}
+{"key": "35ca58c17b4c0c4b2e97ce620fded6cdc2a28bdd76c4c9c563d33c1ee072b3e7", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 726.5884000808}
+{"key": "81ca8dc0d45ff1a38ba1afa08e63b0f8c33dd85a9dd15620e2a5f6cd84ef70dc", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 4118.224199977703}
+{"key": "392f443ac47ebf53fb1b26b61546f2943268679c214eebd68b6047368dabaf88", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 3620.151699986309}
+{"key": "a2846306f024b1862d65f9d2739d29f5d6e3fb4a748e19db83b57def6840087f", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 4942.028199904598}
+{"key": "9385c55a914940c1e22ccd5d4b1e7f1836edb821ff42fe87c82a47bf3c7d08a8", "raw": "{\n  \"type\": \"question\",\n  \"symptom\": null\n}", "ms": 4622.0229000318795}
+{"key": "68005082eed4b00adae2de3c3e44da503d6dc01331d0f1d31ccc3c32e8b97f16", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 5193.057400058024}
+{"key": "2958623d4b17f10feec86513375cc1661282ffa0f3ed013f6fa34576cc3ac769", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 4912.149199983105}
+{"key": "17deb263fd90ba10d356502c48df7a9d63a37db17051a86d60f450c1a81180f0", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 1624.794099945575}
+{"key": "e6e0b8e91f0b3f0160682e885d7ea8ef3aa25488b6a3c7b2b0d26ee9df7b9ad3", "raw": "{\n  \"type\": \"question\",\n  \"symptom\": null\n}", "ms": 3865.290299989283}
+{"key": "635b516445b000e6380d620125180014ae0a209ff644e96dde8af7daa956b9da", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 4842.167599941604}
+{"key": "0ba3fa95d743416d16d5360e28b664294a09faad10ec4c0bfa781a0bb7b38e7b", "raw": "{\"type\": \"question\", \"symptom\": null}", "ms": 918.2130999397486}
+{"key": "0aec0a8a38c119b117206b8327597440cc80167453c21264feed95756d32b07d", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 831.3064000103623}
+{"key": "801bca8591d183f040b3ded339e3ebd941e41a05cbcf0f9fe84246015c69c56b", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 1510.3701000334695}
+{"key": "44ecba2647d9e6d7a48730e66351b8d92849858b303f6a6e67b7daad37f26fa6", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 4578.1681999797}
+{"key": "aa8eb93e94f04b6d37d6d41ab6f28ca781f607dd761ed552036e8e7934d7e43b", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 767.0178000116721}
+{"key": "2f8697c733e0b037dd49dd2a0a58043a0972c1b8ca9de6b95e791e10d28deed0", "raw": "{\n  \"type\": \"normal\",\n  \"symptom\": null\n}", "ms": 4409.731299965642}
+{"key": "05b5df301e4dd995b206802049852cc2f9dc1859e7da906111ee010bcfccc23a", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 1027.6430000085384}
+{"key": "4866832e192019d8e87b75633b71491c7a253ef867c81390c522ee9aff5d483d", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 734.2881000367925}
+{"key": "d66412ed2454a21ba85afe3efcceb78846b5d99683963c382b5c51679e84f7bc", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 759.8119999747723}
+{"key": "d39da965835d5e56eeb3b359b5d98f89f97c194ffd76b28cc5238bd4b6f65d1c", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 4216.114700073376}
+{"key": "1d83c3e7c967c5a90768f59f4aec7933a2cbd21740509a722b98190ddad3ae4b", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 752.0657000131905}
+{"key": "5d579a8705b219dc521033990607ceae23c852f86c4d454d6dfe0ac2cba0621d", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 1511.6614999715239}
+{"key": "3859f1ffd9aab28a6a42d810bd693dd218aced8a80c3c4969b513361b8b7c35c", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 5828.156200004742}
+{"key": "bcc4542777261619715b7f66c23fbf99a50f6ba275d54c0388f635ba571b89a4", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 1021.4942999882624}
+{"key": "843a8d03f535a85b081ce9421bb35f03a98c01cf3f5942cdf487dffd529a6b2c", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 725.8252999745309}
+{"key": "e5bca3313fc74a91cb7ed9cf4497609444a7e43ec65084cc5c2a7a314a2fa320", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 3507.257099961862}
+{"key": "9bf9ba3943ae77040e3bee61bedc74987d208675bd3b5fc52bc87ff1373ac1c4", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 4442.792900023051}
+{"key": "4a58f451e07486bb67c31ac668809aa5064e8c8eeea098aa2c216fc621201e1a", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 2066.05230004061}
+{"key": "97b74e0774626ac67ea9199ae042a8d4249a4bb19d269dd7e54e5f37b68f71fe", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 834.2013000510633}
+{"key": "054072a6d64c6bec205189b40d7efe08668e518e6cfd2e6de8328c0535b1eeeb", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 1971.4383999817073}
+{"key": "39936674e756f73d51e830d338a2a7f64857d7da52bc2a233809d8e5efc948d3", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 3316.7373000178486}
+{"key": "eef5f259fcaae0d0980df5d1d250e4b981af7077eca67e910758488d51431e42", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 2408.4182999795303}
+{"key": "d327f5814bf1915d61b2e5cca1fa12da5b95696ca463caced6ea0b8535992acf", "raw": "{\n  \"type\": \"normal\",\n  \"symptom\": null\n}", "ms": 1707.4415000388399}
+{"key": "d7c3dadb3c14373362bdf4885ac178154560b8125d99c9ac230393b9bd276228", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 4204.641000018455}
+{"key": "dad760d4b99c415ca0e5d68b2a76edecc826e41bd372ee94e6aac4c0038e666c", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 1120.1871999073774}
+{"key": "94f4044558111d8f32ea8a3f2ac5ae8e401648af1288d87e2066a166a013da50", "raw": "{\n  \"type\": \"normal\",\n  \"symptom\": null\n}", "ms": 1519.9185000965372}
+{"key": "481f889ae091e715739920e95af975b81424d30a42470bc3e6540c79debc5536", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 1021.5173999313265}
+{"key": "763fc401f8b8ab156a82faf0558c5994875e443a8acee254f37115dd86c4dc51", "raw": "{\n  \"type\": \"normal\",\n  \"symptom\": null\n}", "ms": 2163.459900068119}
+{"key": "d1e1a86888bb2862f42c1614db9e7dc19b0aed2873c44de22c0e56b47df174fb", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 3407.523400033824}
+{"key": "8b8cae10cf843ef5bfa423c64a33b7f622b9e5659b7daf886a293233873c2db1", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 2038.3273999905214}
+{"key": "0b269ac60d5cea50770f2e1ca026f31781aafda28ac7c0fed21c0e755db36c8a", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 977.4055000161752}
+{"key": "8a7654b6fc72b31fc230f80de4c6a048f2cf318f489c5e21234f53ee6b9aa129", "raw": "{\n  \"type\": \"normal\",\n  \"symptom\": null\n}", "ms": 893.906700075604}
+{"key": "87b9e1b2e91fe3f85fa3ffc27e89a8c5d2b549a1235c258746fe0d480519dd04", "raw": "{\n  \"type\": \"normal\",\n  \"symptom\": null\n}", "ms": 1108.4743000101298}
+{"key": "fba25cfd6706f0bc9bebf10f6a9694fd8b252b2a1d6e242984e98de45af93564", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 2688.299800036475}
+{"key": "50fbcc150400b3f50d5c1ae1665d9ca5cbbc3003c1b9432f5889f780ca0e9e4b", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 831.1902999412268}
+{"key": "a8aca4784d1abb3e5202f1fb5f787f65cdc8f281217c70f3853cb5dd0491e2a5", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 2759.8214999306947}
+{"key": "03a66ca0ae3c89b90d93c0035493c89f072a44713b6ab13da0e7b94a8d874e90", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 756.1464000027627}
+{"key": "5cd4ab35eb52425e24baa5e09c501698c653c653d299a9238b3ad75cc0d19ecb", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 4047.760699992068}
+{"key": "34e0416700592d82ef9d7455b466195c4aab6bc104fbc81fa733bbfc9b8fc60d", "raw": "{\n  \"type\": \"normal\",\n  \"symptom\": null\n}", "ms": 2015.4933999292552}
+{"key": "e60b1d8fbe0ab32ad2f61870bb59a9b21c7d55371a3216f708735c3b7a9caff6", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 6228.403799934313}
+{"key": "48933f3963b1fc2d4d98c14f03cc133fba494b332353433bd06b1f963b83f113", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 1434.6184999449179}
+{"key": "fc2d550224ef001b06d089f99079ea13a7ad16997fea9d61ec172e191e471136", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 2059.5669000176713}
+{"key": "8942a48743cb6938c895ed8b845fce62280c3f4a5f79e6e3cc53088f3e781dbe", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 742.3580000177026}
+{"key": "ead9d31df27a1b65b36dae0175e2b04edeb6df6b39bcb4c947985619242e0ac2", "raw": "{\n  \"type\": \"question\",\n  \"symptom\": null\n}", "ms": 1375.8347000693902}
+{"key": "9a06904eb81e2ef2da3986e5a0e0a8b4638db2e226a66b04d396c2de9d20b184", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 4664.761900086887}
+{"key": "8c56c7e2d415c381c18bbd2ec18ba0cebc5bcbd6139628838a5b5ac5b9261efd", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 3888.111999956891}
+{"key": "6116c9b4e31be34b6598b5697980151b1014444219401956715df74cc8f99d25", "raw": "{\n  \"type\": \"normal\",\n  \"symptom\": null\n}", "ms": 87899.15479999036}
+{"key": "5e7318c708e6a079a511f9626b9b5539ac84d6c84c8206312d04c147198aab4d", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 3073.9735000533983}
+{"key": "706d010e4e4b1ad62ee031ce2ebf3809ffc40d01b9795f8e5c39e5f868e7cca5", "raw": "{\n  \"type\": \"normal\",\n  \"symptom\": null\n}", "ms": 2642.388300038874}
+{"key": "53548fe456268ff446ef41ce60a8f07d8397f3874f1b5e8464f51021da56d70a", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 1867.3262000083923}
+{"key": "357bd229ce47bdfa0deebe8fc88030dadacea4fca610bd5fe57d491fabfabe8d", "raw": "{\n  \"type\": \"normal\",\n  \"symptom\": null\n}", "ms": 4191.72909995541}
+{"key": "b0b05c5a86293dfe1062fc953711437e173417e8ac2190ce2128acd62e3adba8", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 5156.347200041637}
+{"key": "b8b5cc9fddccbe060f49eff72b04624b7ac981f0630d05d241a7522c5aa238c4", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 1160.4525999864563}
+{"key": "0ce246f2fc1f88d2e60ff2e2957f8008bc04c7bade7790206e62135d02615972", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 4646.525799995288}
+{"key": "0862d4ec3df1a01d2cf58723302ec18b1acf3907d917770eaad601bf53a327d2", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 859.2355999862775}
+{"key": "5cc3d9ddf6fda63e1314a80abbe13a34822074b356c7f2814d062a29e2e0a6f5", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 732.4043000116944}
+{"key": "d5fc9dfbd8abf173f8826e27be49395273b2fe582e352d55a538495ced24d174", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 1552.1393000381067}
+{"key": "b7a43d1db532e91b08dc74eba008e33e82d14f2eebccd1379bf7a83ced959002", "raw": "{\n  \"type\": \"normal\",\n  \"symptom\": null\n}", "ms": 2096.723199938424}
+{"key": "6089881bc8dc58dca80985cd7fd49f5077250a898b5e0ceef141bd8b1d053966", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 4659.802100039087}
+{"key": "ce638ec7d08d239e15daa90d661be44c1d8b913db0429455862fd4200d056aae", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 2236.187499947846}
+{"key": "b0673385303cffc06de0636cb51518549b4356169f47449bc72cc7550bb58c4c", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 1129.1313000256196}
+{"key": "4ae251a5295c2ec0504b434c14e6f89c15c667e53642d5f77c19af2f72b0e867", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Breathing difficulty\"\n}", "ms": 1430.9795999433845}
+{"key": "21c0e71f08ada0066f7704836008f7dd27bd01d29f7354859db1207fc591f2f0", "raw": "{\"type\": \"distress\", \"symptom\": \"Breathing difficulty\"}", "ms": 1975.3149999305606}
+{"key": "d213c052dd532a834271c35fc73eff9b6fdfd630f74e9980b9d854634f151de4", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 4846.807299996726}
+{"key": "cd5ddcf97e925390504a4f5e49203e8291c8144eae05360a81f18d4b1ed6e821", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 2775.8106000255793}
+{"key": "ede18b61e68be27b568929f50b9746ca35132cfb08db7c2c9e0ae8d60ae2c7d3", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 1394.8834999464452}
+{"key": "c3c361e93ceaeabb829c94b19be1a62cb94c2af2c52d2324ffc8ed03f9a2b440", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 3269.86310002394}
+{"key": "d21247480cb0833a119d1a7da40fc3aff4a6506b4e4dc97b5614d5f8297217cf", "raw": "{\"type\": \"distress\", \"symptom\": \"Breathing difficulty\"}", "ms": 3227.6817000238225}
+{"key": "fc88763607d81eb4b69ae87fb042e652110e7e70bb9d51f2d2f7ff94a4b6b963", "raw": "{\"type\": \"distress\", \"symptom\": \"Breathing difficulty\"}", "ms": 1400.9654000401497}
+{"key": "f14fd7aa378f29929fe7b8bf0a4c7e977c87459c4e969f849d8d5768f1576753", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Breathing difficulty\"\n}", "ms": 1106.847499962896}
+{"key": "b6c867141acd5b899bf0cc18b4122296a05f414fa7c77a8b4f1ea5da11fc4d02", "raw": "{\"type\": \"distress\", \"symptom\": \"Breathing difficulty\"}", "ms": 1099.6072000125423}
+{"key": "408d902b9518ddec5b6e9003433045849eceef87bf6e7f5d66fb8061355047c2", "raw": "{\n  \"type\": \"normal\",\n  \"symptom\": null\n}", "ms": 2980.905000003986}
+{"key": "455db7d0957997c88e869f881438747463e1dc7f118b2a6c4e2370ac4c64a483", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 944.8697000043467}
+{"key": "8ad0bc9a5569fc9568a4f04f9304a48774e5ff1bcc2bc6405e53c571afc1d229", "raw": "{\"type\": \"distress\", \"symptom\": \"Breathing difficulty\"}", "ms": 2906.413199962117}
+{"key": "b9a3b36d6603c291ff235b0d6c3a67704f32eda7debe24e570ae890dd1191072", "raw": "{\"type\": \"distress\", \"symptom\": \"Breathing difficulty\"}", "ms": 4352.393900044262}
+{"key": "f06dc16a16ff8ac6340dd2e0311309928df4c757ee2ef0b56224016cd0ad4b3e", "raw": "{\"type\": \"distress\", \"symptom\": \"Breathing difficulty\"}", "ms": 4814.618099946529}
+{"key": "3fb84a5db12d1c7241d6e19aa69c82c44b4acede174620cbb25d1018fb20b8a6", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Breathing difficulty\"\n}", "ms": 2365.943400072865}
+{"key": "8f3ee2a951bf5409f602c2cfd65ac9f7ed6abc89dde54a767558b20a748584af", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 2731.848799972795}
+{"key": "fe4d1f1030e343bafaa1c5b5d192b922fcf7a7561e882efe9d7eb33f810b32b1", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 847.1908000065014}
+{"key": "239de9cf60392dfac400cdeac518f0e9cc6edc2f7acddf457ced3b1c1c59d57e", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 1677.9382000677288}
+{"key": "1cea8cba18d113f34c790a2a40adac71d447b8c55d0296990b427754ac15eef9", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Chest or heart pain\"\n}", "ms": 772.2739999881014}
+{"key": "1ce0fcef9401bc310a21ddd7fc7b07b1c65fa1c290c888fc98da06440a3c4f3f", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 1811.1786000663415}
+{"key": "ffe1bb1c3787fec0f251349e7c0dc8dd91a58964d41e6e0ad73c1aa1fd69549f", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 1209.6871000248939}
+{"key": "c37b62809130dd753f26a04cbde21f4cbdd8d99a12a357a4792e21d772a1a11f", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 6113.729599979706}
+{"key": "a83dae2423d2fe685c5578bc055a99488ae5a19afe3fb119b853f3b4b16203ba", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Chest or heart pain\"\n}", "ms": 3809.7054000245407}
+{"key": "58f14d6b6041bda999ccc745e366d53a02269d6e5c263314f556aae7cc79dc6a", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 1069.953600061126}
+{"key": "e6fd79078ec32501ab404cb4f1b3041e781d6ea2ded960390875d8a3a5c136ac", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 4956.166399992071}
+{"key": "f981fb73acb8250fca424c3702c5ecb6b0d172ad8f84a0a8864c6df71f5a933e", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 5574.8581000370905}
+{"key": "2a3fb730ba6797e4453396d6999119668bc27110842bde8fa1930e42f078df66", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 2997.903599985875}
+{"key": "135834cca0244e05077535426f8824f92ad7ef0079e6f849bd137dd77b5643d0", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 4622.433800017461}
+{"key": "29d49a420b3d21f0d38f97852bf7eac34533dec491f9d200c223b9b367fdf9c8", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 2281.0949999839067}
+{"key": "37cfb27d39a1df6c62f5258e0c69932d24eadf473a9d0d13cf92e4e731420fc4", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 4963.241199962795}
+{"key": "d8d8461389eec9d3a1e01714c6c2a3a1471388400a5a667c965030c3ead0e681", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 1119.2861000308767}
+{"key": "bd34202687b466445b548b6107f0ab973411ded8789888f7961de4428b75dd40", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Dizziness or weakness\"\n}", "ms": 628.022399963811}
+{"key": "d5ce02915d418c8839434c65c14bac2741cd654249c8869ae302546f947b0cf1", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 6679.067500052042}
+{"key": "c97c9f1c58b160f01077f6c5957a69e9b33b468ba657c1cc08ac198a5451ea11", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 4813.81009996403}
+{"key": "d602acaaecdcdae37abd590870d5e0ca63ce64ecc84e64ca3556ec9c5f35954d", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 4502.668800065294}
+{"key": "1c771182f31a0440f325cb2713c98b5220bb231929b5fba1b117feb97e5b5d98", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 4911.897200043313}
+{"key": "57c26a736286cf20333180a3d31ec25c7f013645cad33b9ef577039fc75b2fb7", "raw": "{\n  \"type\": \"normal\",\n  \"symptom\": null\n}", "ms": 4613.613099907525}
+{"key": "e1385e6e80516afa070f8aece28da0d6de223efd88081b248b96c506486e87d3", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 1232.0839000167325}
+{"key": "1ce04ced2245d985500b336508b275de4a15e9ca13ebb36a3d101e1da6da36ce", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 4226.977200014517}
+{"key": "aa83b605b7bdcc057727d9c922bf257d89b1c67326492560d11bae3d3347ea20", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 746.337299933657}
+{"key": "46d9cd858bb678a7431fce6a988da62568cb40f495513251d97385613dcd276c", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 3831.3449999550357}
+{"key": "1bd07b345fad86814e1f6f029fc552218a523a2975da33daa473a7a3ffe49be5", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 4126.514800009318}
+{"key": "ed43336733df53a1fd5d33324c39b31379a7bc219c852d8e27e7ff9e03597d74", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 1091.3493999978527}
+{"key": "22b47d69b8526d7381557b84d6ce2d8d2f0b0e0345e2f0da9c5827a64f5808bc", "raw": "{\"type\": \"distress\", \"symptom\": \"Headache\"}", "ms": 1208.0245000543073}
+{"key": "5bcb3ef661fddc0d947b62aba1e8a2b4fff3980f1e1d86c6271eed0121fa8921", "raw": "{\"type\": \"distress\", \"symptom\": \"Headache\"}", "ms": 5625.521100009792}
+{"key": "577731fc4f571f3de23bd30ffaf77fe6c310e5eb588e4f516c06d519d54480f0", "raw": "{\"type\": \"distress\", \"symptom\": \"Headache\"}", "ms": 5632.2013000026345}
+{"key": "acc2654595e40424453c25c7126c171616b7811ac43122ba084cbcc10bfb5069", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Headache\"\n}", "ms": 5220.934099983424}
+{"key": "98ec0299b3d9ef5267744f60b4dbb9399ce1d04a8c7201cae2586975e3bbfc88", "raw": "{\"type\": \"distress\", \"symptom\": \"Headache\"}", "ms": 818.4560000663623}
+{"key": "677bafe676dcf5b7a283add7193f2f7a7734b07df1011d9c525d1fad9249adc6", "raw": "{\"type\": \"distress\", \"symptom\": \"Headache\"}", "ms": 2931.7715000361204}
+{"key": "3a23797bd2e63483fc2909f92b877cb66bd65d15ee3dfd42ef85e489935b30f0", "raw": "{\"type\": \"distress\", \"symptom\": \"Headache\"}", "ms": 4276.571099995635}
+{"key": "57657d79d16ebdb0c990a443b6ea08a2feee5a0cac0f966943efda1fe21854e5", "raw": "{\"type\": \"distress\", \"symptom\": \"Headache\"}", "ms": 4495.739700039849}
+{"key": "f48206d6ad14753b07acc8c73e3b5c568fd6539230ba4681cd907f769ff457b7", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 5016.100900014862}
+{"key": "cdb1cc57d02c1903630289fbb4e0744ce4a5fcd00c1da258f6ff13f7b1ff4460", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 2265.7642000121996}
+{"key": "ca232b7afb4b55f2a9960ef4269e379d64eeb2600a7077e7dcd256abb9821706", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 4486.207399982959}
+{"key": "94ad59a86219b3d78bdde6734f0b6f6ceaf0299a5e7e812ec3ebe88449f5dafb", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Dizziness or weakness\"\n}", "ms": 4931.878999923356}
+{"key": "03e281127ff5e0650c8b35cc95ea4f9a00d08b96c4e18371926f45dffc9cc34f", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 2370.7408000482246}
+{"key": "080ba668282dbcaf0347377941a2a717f4ad58f8f64d6775add49bc9a5981ead", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Chest or heart pain\"\n}", "ms": 4229.091899935156}
+{"key": "733432ba3b6e454bdd9314a32714a3c1c2aead9c5de8c11c6760adf4aed74721", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 761.6882999427617}
+{"key": "408d3e7cadfa99a2542864a6cc20e8f2d3a77d513ed4ac5d4b49fcc59ae081ad", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 4973.731499980204}
+{"key": "c20427be0fe513fcfa0d41dff14bf318904c0ee816454f6eaccf39fc11df51db", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 5632.667100057006}
+{"key": "3a741e5a4836bf5e695ad768bd547fe64a128ff62c3e90834f66d908ef86fd86", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 4385.0244000786915}
+{"key": "a9b2444f879586ab76f27983ac99b90dc55a398fbc506eabafb8cee95fcf4fed", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 4829.4553000014275}
+{"key": "98e4dcd31902eecd16331d93fbf8c7bb4d01fd34c0a79f3f2f79681611588558", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 2559.154100017622}
+{"key": "9abce82639c04ae78173f0668f8f4be16907b92dda487bad9e8b8d88c1644c64", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 1650.398900033906}
+{"key": "c45aa671a439558c5b6db7d6df0ccebfc3a15aa0f494df2b9a2f5cb9502b7011", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 4430.117000010796}
+{"key": "b64474e43c7f9cb211826964036da1de7f44242b1bddd4b6eb71363080b94d9c", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Dizziness or weakness\"\n}", "ms": 1538.2679000031203}
+{"key": "02a0b75396ab385c9fe8d4133d5f6a9e52e99005972ea84876dca4e48a5cd43d", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 2274.4237000588328}
+{"key": "aa251136cd33b399896814fca93960eb86160db84201ea6f08a69aa682f0c8c9", "raw": "{\n  \"type\": \"normal\",\n  \"symptom\": null\n}", "ms": 1880.0352999242023}
+{"key": "41cb760748cf97c14e3a5ca5509244e20d45eaa16e6d9d4909d3add104ae0fca", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 760.2254999801517}
+{"key": "aaaf7bc70a48297dd53179b06800bf5388565f9188a7a469f548e5daf8d54dd1", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 5280.467600096017}
+{"key": "8b53357b51522c83896feddd1eb739477b3e4504eaee3ac9e4126720e96aaf4a", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 8293.444699957035}
+{"key": "47abd828a343a7d061e42b732c2c71e971fb942d1a305db8e49c3158bb67e3f4", "raw": "{\n  \"type\": \"question\",\n  \"symptom\": null\n}", "ms": 3790.364300017245}
+{"key": "14da17e05433eaa6c01e5ed2b2a6fd96fb45d55f1c5747d8a3ca30826db0769e", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 4211.608099984005}
+{"key": "391026ebf58ba58376590710860bebb763928f4cf0baa494aa13f6f32fb85c84", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 5047.369899926707}
+{"key": "f5cb9527943afb98f2ff7e9ae2ab3daac3593d0a3588c0c04027655b07fe35c3", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 4370.619399938732}
+{"key": "69ae5fcbc919a8608bce6c05bfbb816c74cb92876ebda47c51902b34aed0160f", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 4534.537200001068}
+{"key": "d186c8ca95447dbf7c563f380194b768291616e3b77e3b5cda64a605e7e00eb5", "raw": "{\n  \"type\": \"normal\",\n  \"symptom\": null\n}", "ms": 715.5582999112085}
+{"key": "77ee517f573f007fc5311f42bd6e41aa2ad3810be7232d2d3060a16a53089f68", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 5175.321399932727}
+{"key": "6af978b36e84b91e1dc3c40862cc01d9622078296bcfdf10a2554bd76fe6ca78", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1392.9427000693977}
+{"key": "9143db9e45ee4539e7374359cc49b7229cb95f13e0da0a5de5d0df74b4ea395e", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1098.706900025718}
+{"key": "c5086040162bcea7df9dc4b2242a2851f8a01be446aa08dd46308b93208db9f7", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 4825.496100005694}
+{"key": "b2209f018ced7a90f7d25ea2e85bf5fd8bd0c18065542f7b9a835b1b5fb7684d", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 4591.614700038917}
+{"key": "ad4a7d78a4bb5a4cdaedc4489346bd81071717b06194f0f4a2e2b4845eeeaa50", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 1217.2857000259683}
+{"key": "7638c4a86cc9eea56042afa9b1c88a945d7bf0741b600c1a9fdc48fae7c89ff0", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 4102.718899957836}
+{"key": "052ea8d287a2811252f9fd039c484cef27e1415e61743adaac6d35ba0e4c133c", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 4727.645300095901}
+{"key": "950664640eb767b1cb14f1fc089b3bb25050f201d6bd888bdf27823aecac650c", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 3482.123599969782}
+{"key": "8b67a748cdacebc8988d9143ddb06bade059ca3755971e0fd674175866ce50eb", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 4386.636400013231}
+{"key": "bcf6ba04c94d386cbc9f55f732f10b418a56fa544c4be797dde75c5cac1e0f6b", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 4025.0906000146642}
+{"key": "b74efb5fee46608afeb0c8e66c7f14a2aa41a1774d8c7e18557a6fd4ed4f4054", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 3842.729900032282}
+{"key": "276dcba86a1da31a78ca1da58a2605f1a9a211c9aed57c4f1c689e3f2eef0cd5", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 3341.1850000265986}
+{"key": "5b7296716e8e18827052a2c612a2cfd368bc9c179d86906ea9cac6d207d93f8b", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 4828.835800057277}
+{"key": "343ecde746f6bb27c75553cd9da65103e665dabce01d43b54bc1920184c316ec", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 1388.40179995168}
+{"key": "8a9bbd8b1ad82b618c33135be5ed313563d6623524cbf03e3f6735b761850ad2", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 806.0468999901786}
+{"key": "24a487a1a9d3addd6df46e4184fb8ceccef99648d4b35dc89cc5d1b089c1d201", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Other\"\n}", "ms": 3879.811100079678}
+{"key": "563cf7514d2c8818355cd9642c64c4ad5869f2cb45771507cfa5f7d325231475", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 4710.141399991699}
+{"key": "f0373faac3d7d427ec16c87b81dc0330953e88a88d1fdcb8b19b428c69603cf0", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 4503.747399896383}
+{"key": "b6cd7ed8d7d609ccab673dd332735cf9bbf6fddccf76ac11c6e52483eada6974", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 4811.173400026746}
+{"key": "624025cb6f27381c1c8473202805803f66e6b405ecd367602a9ee7f44fd80571", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1319.2311000311747}
+{"key": "5350d77c3637e3b01a8e2f3786012c7f29d7bb733f1866099d6f90fedc7b4229", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 732.0879000471905}
+{"key": "3315fb6e6841e7fc97b8b78cba143bbbbfd59dced3540b03053e182c36887c12", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 5032.649699947797}
+{"key": "3e05ea06992a875f340c1cae3473bbad9704c2fc9c4c8d2bb815892973eed0bf", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 1037.6950999489054}
+{"key": "459fec0e1d5b3b282d9a97179e87f246d5c5fd6d5c251e61a303a3068d2930b3", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 2203.1805999577045}
+{"key": "3be970771bdcb086a061ba4a61d86233a5635c0a4b942de3066e9aad7bc85305", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 3046.2665000231937}
+{"key": "be6dfdfecede449f70e7037e20a56feec1aac7fec5ed8b89d1552cc76756bef7", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 806.0206000227481}
+{"key": "985bdd2a63824734a740da7fee764925e4256e0ed907175c0f9bd00f846bb76a", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 4627.146200044081}
+{"key": "b30f4abe1f2416363bf5c38959fa2ae203076fccfd09f200e31219d9010824c7", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 1003.0001000268385}
+{"key": "d4521acee24628e8e192d4291efb8e332cd4ecd61bd6fd43b189a3cad8067562", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 847.3476000363007}
+{"key": "3103612063905bca4dddf2da02d125855188660d41ffa8bbaeddfbae316ce288", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 4412.780900020152}
+{"key": "717d26303f3651e56fabb73a6feb9400e3edff8f519aeada497de6dd5e1ccf7c", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 2251.1478000087664}
+{"key": "1c4eebf9a4a359d0956bee7c483fa02c2681ea716d976e8496810e960386802f", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 4313.336799968965}
+{"key": "69b01dfdb19e2134544134613c04feb53305ba89db347120b6fa7d162fc4dd8c", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 3788.980899960734}
+{"key": "dc6316e5d863ed6932683951778c2aee0d13b6dbaec4cc02068f7ba20535f710", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 3085.2155999746174}
+{"key": "73ead200f8e0705b22589d9a2894eecb77b6b4705041e1008f4a82a4e4265d0e", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 4020.0009000254795}
+{"key": "5f682bc9c2173b9853a571feb65649902293416006d4cbc1282e6899d4d0513d", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 4843.9055000199005}
+{"key": "1c96f6b7fd570379914f243d2da57f193aa474e4754c8954d75416f0f3253ab3", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1033.5532000754029}
+{"key": "a6c45034b39d3e234efe265583e8e78d9160a71ba607bc03c7a534e7ce13e247", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 2805.5059000616893}
+{"key": "11255f061b3dc9493e37d0ffb4a52a415fd85f90fea303d82542ab83c9ac57ed", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1584.2957000713795}
+{"key": "15b013c8737ea0a9f9fce7896e85099a0a57dbe789a5bd7940beca550a592b04", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1206.8180000642315}
+{"key": "2ee5c560adc932aade602b662b246ed1a3c5fab895ef9830dd08ee2cfb54b2a2", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1108.5147999692708}
+{"key": "8801ba24022a8d65e18a87bf6f933ba1a5454c2b4984224fbe533dcb476e06ba", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 5217.665100004524}
+{"key": "02573973b6d4f46ae965e92b0aea9ef8aacb253af28cc087fa70cccd33f8a2ad", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 3590.531500056386}
+{"key": "af9f02dec75da4b6d60a9df7e017ea0fb1241a84a79b963c13e5a5c8b2f94255", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 4390.299000078812}
+{"key": "48403e76a040230602604fc7cb4fd2111b6033420752dde605cb1530acccea29", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1076.0286999866366}
+{"key": "5e1e2306341f362531e3f8a752a7ff93686b6e005859ac88eb797d1b6b7a5bee", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 887.1704000048339}
+{"key": "e5058dbe4da11d65c7a15f2efcfd25111e2bf617cbe62a20daadd6b4a4f9c7e3", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 3056.647199904546}
+{"key": "62f0828fff4fe977e8aef2938fba8ca513e6810da30f9b8ecd1e8fa8896d82fc", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 3091.7353000259027}
+{"key": "941f68dca7b19a274aa9bbe503e16d9098e53b4770c02297dbcc88ba73dc8bfb", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 1151.7696999944746}
+{"key": "2c8b36311bb2dc66a4c6e97d95d0d83b657f10dc5d1ffe0ab3b1e15426f8c6e4", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 3897.765400004573}
+{"key": "80bff5d40f4aae2c1e89047f1d1d5475e567bf8b78f70cac961580db7d1da3d4", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 3397.1344999736175}
+{"key": "78b7f2c8f29c4ce9d62a97f15bf4967f1a76bd95625bb9d7601b5ea78d5d6d1f", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 4332.411999930628}
+{"key": "1c3dc008db38ca353f4af8c4d0bb6b3d22d7172cca5ab7934cf26afa8936f979", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 1229.1812000330538}
+{"key": "b9c1d4e0901411973c8315f9360aed555f9458687c87e96b094dc25181a89ec2", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 1019.9166000820696}
+{"key": "1df7a5b5d5c5367d8aa5188682153b24a67fe4f1d40a447be476ec941132b48a", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1360.4474000167102}
+{"key": "47812aaf39900c5ec97cbf1e992a69967fcb77ce501e46f39b9eabb593dc2185", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 2092.1459000092}
+{"key": "c638d743367633a554ce64e39f6ad855fa8856461be2118c7e2c74a211ed0a05", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1902.3087000241503}
+{"key": "0ef2ae60c2099c1903ee660ab2a04965d0e89d74d12464688d3ddfbd524276b7", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 2325.715299928561}
+{"key": "e7b39f773ac2fb390952e3fc82bdcddac00a00a80e72e0ab1429dac741214f02", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 2339.8248000303283}
+{"key": "ad32f5c75a3c6caf00882e828233704940ed546f65deeabaaa6248f708f072fd", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 716.0387999610975}
+{"key": "d915d56a327df0d0fad8d1507df4d352fbe83c8805b85daf4a28a7b291f9e051", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 3077.0793000701815}
+{"key": "9d6ba216027ea32613faf4318f6c06ff6aa13d2e50fd9940b963b591475a3e21", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 3816.447800025344}
+{"key": "993a0c5c6971249429bc4b23b4f7f875c726fe023cc6d96d1f324d8c89e2096b", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 2696.506300009787}
+{"key": "7e915bdba86e97ef5d1dce957f517e0d530c72b50bc11edb54fe0f34532b8e51", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1891.9241999974474}
+{"key": "461531b6a3096657aab081f0bb0b7cfc83f73eefbc86d012270fbd1c8d40c802", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 779.1557000018656}
+{"key": "5b355b1ab8b94364e3cd6d7a94f065f2ec998370d1b965f26dbc0ad83071cd55", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1762.651399942115}
+{"key": "714c1fe131610a6d042899c94397dbc72e30bb80232b8bab365e9d3afcf748a4", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 2517.9499000078067}
+{"key": "31b26bb2e8f714675eb5485aa20314c98865b2387b50feb21d4669b97ca3be7e", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 2815.9327000612393}
+{"key": "abee907b46874569977ac41b6d712959f9beaeb91b343072e80c8cbf8c622d87", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1205.0278999377042}
+{"key": "4eefc2d1ae1201d4ded634b461509ed129497657a15363c431e0ad369aeb4e9e", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 2555.3543000714853}
+{"key": "f9a205036a3f84d41a39b07a261cbff0156a48c5b4d40e17016fc8b8356b7cea", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 1980.1354999653995}
+{"key": "c303b4e8bb3cd7ca4f04f2d5edfc06e60277359862d53575ec15f7aab0b99a6d", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 2692.5692999502644}
+{"key": "d90f2da013e87afc24661cf1c5b9f6be71213cc495648b9a645e948a32d6505a", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 3623.5856000566855}
+{"key": "631b0aad2783b32c8c4d3f096f0357b6dd72c74b0882331b7f43fc0aeb150590", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1676.9850000273436}
+{"key": "306e43621506f3055122605fd5c0ef29b62e9bf2f18a305ccbc657b8592dfdda", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 2100.633999914862}
+{"key": "cf19998ab5435ea1a6bb9f6d032ad0b90766b8c8b54c904cbad33ab37c694f7c", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1409.6463000169024}
+{"key": "a6c1fcf024f89213599a6fd3fc122972073e4562e8b9d41060b0b7a814afc9e1", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 796.6763000003994}
+{"key": "6b9f3fc5ed97facab34a9452a50555abfbdfd74494d744c26e385c4ffdb6ec78", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 709.5176000148058}
+{"key": "7b5c24167786dfa59a7de00c9cd311322fd47e879ab17b8c1dceed2c97805c29", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 2601.9360000500455}
+{"key": "756d7b46e5ead4c3d8cf986b2e3d79a507de0909598d171c17f3e68da254e8ee", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 2098.9487000042573}
+{"key": "cd0e8e5413b6a5563a64d6690a71debc4b3d1a48a33a12225f542550ae6d77b8", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 2324.100899975747}
+{"key": "3d865f707a8e089638bec3f7beee14a8b30eb5663d4e1325377c623cf03e81ba", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 2757.5028999708593}
+{"key": "970a58a94d3db1d2f7ca25154e5d33eb106eb6d5f9ff3ec223bcb941afcc5341", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 2349.2891000350937}
+{"key": "a9735ef7d41bdbf8339eb8b739b2601ee373c07026025ca70cb2f49aaa612140", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1232.9975999891758}
+{"key": "a57bfd75928847cef7720cc40ee1b4ff6b2c6269df7435a9d54b1bfc9978d9cb", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1130.8055000845343}
+{"key": "c52e8462ada2e3a71eb6f5d08562b80f41b4e8aa66bafb5cf463f2bad093aee1", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1759.7592000383884}
+{"key": "88b54eba773c386e723c6d26b162bb0000735567aee53c0a0df98874c83f063d", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 2199.6768000535667}
+{"key": "f06ae80da74b9f85f0634c0388959203a44c01bdb2d6a7cdacc5f7f8be6ceb14", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 2030.0771000329405}
+{"key": "f8a1476ca0979af8c4e63834d215f014234138f449d2ee24c3598b473998db51", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1431.0035000089556}
+{"key": "91a95ed7cfe12ee98b947884b2619b4c5d2146a47af8622baed8d16d196de0b6", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 1870.4619000200182}
+{"key": "89060accc0ac84ba597cb052f25893e65119fd607184a71cdcc96a8e7b999420", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 4050.999699975364}
+{"key": "0d12b763d6dfc921c156c6017e0bf2755b2063d9a39e03f3a3a7393632029f39", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 1272.0539000001736}
+{"key": "8aa1d5f83afaf849d74799b0905ef4503b1bd8cacfb2f2da24e4fa92a779eee0", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 654.9455000058515}
+{"key": "3be26851264b4e932fa6257b9b13d635bee29c9d79ab0bd26d33902776a23737", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 582.3835000046529}
+{"key": "7a5babf5143de7e8eb0b5bf1dfa51ee40ef12c3d929d3bff0a0449b89cb28078", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 689.3284999969183}
+{"key": "3f84d7de5d4061adba5c7189556f5dda3200e4f0f08466b27c22aad075bd57c4", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 543.7486000009812}
+{"key": "6fc9102de072cbef0385bdadb7a39306ee7cdb7b247607972330be9f9fe5df72", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 719.951699997182}
+{"key": "3d7d0a7798670b7b9326c82dd0b5000dafbc0a0b0bcf7bdc000167f8c714b240", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 568.0780999973649}
+{"key": "79cde9910846ce55d73c759fe1a332afea9cde9bc142f5dfb1e43438c38d858c", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 772.3274000018137}
+{"key": "bd643de1cf64a8744aeb3a35c0c3c7319ba700542ea2ad70225c0849b3d884d4", "raw": "{\"type\": \"distress\", \"symptom\": \"Stomach pain\"}", "ms": 642.1605999930762}
+{"key": "203d389edf1ba977039b4f7966dd235d63277a4640aab45e047c9fa8932e1727", "raw": "{\"type\": \"distress\", \"symptom\": \"Stomach pain\"}", "ms": 565.6706000008853}
+{"key": "651c01ca084313e4fcb14f6e6b3f9cebe28c196a82d8bd37b7327f35501727a3", "raw": "{\"type\": \"distress\", \"symptom\": \"Stomach pain\"}", "ms": 548.6574999958975}
+{"key": "21ad49f7bbe586aaa3f3942380a9d10a1d8fd82ae84b0aff40bb80d12869618f", "raw": "{\"type\": \"distress\", \"symptom\": \"Stomach pain\"}", "ms": 565.2859999972861}
+{"key": "1d06d4b475b9788438a935ba6b9a0ed08cdb15bb4357112e00714abc8a8d90a0", "raw": "{\"type\": \"distress\", \"symptom\": \"Headache\"}", "ms": 625.7397000008496}
+{"key": "b022411105663cebe13770ed82cf2a241405c30fcc1743bd0696b900b51c9792", "raw": "{\"type\": \"distress\", \"symptom\": \"Headache\"}", "ms": 792.3868999932893}
+{"key": "53d2411216a8e76a8b9b3a9ebccfb980284c8f8dc5b0168425c03a7f50880c26", "raw": "{\"type\": \"distress\", \"symptom\": \"Stomach pain\"}", "ms": 588.5262000083458}
+{"key": "274d06ae980c105c3a91b39ad7e95210f25e06affdc3f304759cd0388a478786", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Stomach pain\"\n}", "ms": 618.842299998505}
+{"key": "477714ca4cc1efa558f45d6ac7925f2b2997e1df23a222647e1356b9d0550cef", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 835.0629000051413}
+{"key": "fde09816106cf4b2438bab9a505d5db1f0c7e73b5e6d88eb09e262ec5d662491", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 860.0429000071017}
+{"key": "ed9b8bdaca1ff264403a0742bd2324acf3355e6a5b8642198be33e77c1641d84", "raw": "{\"type\": \"distress\", \"symptom\": \"Stomach pain\"}", "ms": 665.2870999969309}
+{"key": "d3b0fa011213622cb4981de630f02304eccddc7e28278d76500142190c515501", "raw": "{\"type\": \"distress\", \"symptom\": \"Stomach pain\"}", "ms": 591.8093000072986}
+{"key": "ff6edbe89c64852612712c28161d7b4d77ebbb7a08016b97d4c8cc3b9dab0a3a", "raw": "{\"type\": \"distress\", \"symptom\": \"Breathing difficulty\"}", "ms": 750.5779999919469}
+{"key": "717ef4a8aac86509f2020ab69d3c2cfaba039e0431d73ee332ff8c25c03c1a58", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Chest or heart pain\"\n}", "ms": 569.6756000106689}
+{"key": "56797121a4df2c54cb8256c0ff5bb2fd2d686801663cb63d219f8d0ba473de25", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 669.0309999976307}
+{"key": "561d91a425ebf2254b907eae6a9701ad23630f078cf329c813f5927b8b56e244", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Breathing difficulty\"\n}", "ms": 657.6774999994086}
+{"key": "50eabc5bb36e4718ed6602fdd8618c028cfae23dda06c28e8fa9150e04166737", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Breathing difficulty\"\n}", "ms": 577.5080000021262}
+{"key": "06e4d36cda6f08c60f07553225ccda30213e5d48b54c287d08f8cf433e1c9653", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 1028.7193999974988}
+{"key": "f71b11cb320637a2cec6047395b0a62c5ea4a50cc0b5e86eed10e0446394ccc5", "raw": "{\"type\": \"distress\", \"symptom\": \"Breathing difficulty\"}", "ms": 599.452399997972}
+{"key": "3fd101575f6e8fb900a0120ecfbd734adf84f9b2eb10f3f7320aa10f33ad083e", "raw": "{\"type\": \"distress\", \"symptom\": \"Breathing difficulty\"}", "ms": 700.1739999977872}
+{"key": "c3264564321f3ddda71e276652c3132b9cfb57795875105413f8dc777b48bcdb", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 611.5516999998363}
+{"key": "9452bd06d5ca300fc341db8314035cb2f3844c6c6d1e02ef35fef510d4a38aa6", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 613.131300007808}
+{"key": "cd32571e9043d200a14584885a756241116f72dc6d1c7cfba53d1cc36139cc5c", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 551.3396000023931}
+{"key": "322dcaf573366c9a011c555af618ebb006dab5853170b1e5f8567ba22b02d34d", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Chest or heart pain\"\n}", "ms": 640.7768000062788}
+{"key": "52a2f58f90eb0d3433a5e5c265c2f5fc3589f4e5be7af5e6a1cfdcbf9f727c90", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Dizziness or weakness\"\n}", "ms": 668.1266999949003}
+{"key": "ed1ade9289ae9b87982e1655be18b364aa884690bdec103f1c00b262b2b14a84", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 711.2766000063857}
+{"key": "2d28c8810f60d38b10bb21726b620bc9567009b1387fe7ee555b3d13c353e01b", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 1096.2816999963252}
+{"key": "55280f49a0e871f5de0f072b8d0c9aea08815f29780dc9ed08685600f6211590", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Dizziness or weakness\"\n}", "ms": 757.8278000000864}
+{"key": "e6265b0222bb82927617a8f0b0b86005afe8b6f6505c57fcb666fa16d5f3b24e", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Dizziness or weakness\"\n}", "ms": 696.8888000119478}
+{"key": "3bbb9a4ca4585d7fcd635151b18b5ec870e557d060446b880c350c202c2e9f61", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 641.724000000977}
+{"key": "c6ccdacade7ee036f5912b2b8b6fe8342cba6f3faeaebbba6f7b8f3b6d27dbac", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 586.428499998874}
+{"key": "88d912b2454e9729be818e48a3151b4120ecf3a80f12694c7888c19f079b9ecc", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 620.4824000014924}
+{"key": "8af44f3da9b24bf72fefedcf30c3f303b71a85ac6da193a24e8a1bf3d54f5122", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 666.7262999981176}
+{"key": "3b2b0d6bd03dce0947fe0654862e47d51e37e875589a26078b433afef6469d08", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 528.7397999927634}
+{"key": "69554e6360accb07f881f2f7597399fdf0c98ef41574b6694fa838e20e48865a", "raw": "{\"type\": \"distress\", \"symptom\": \"Headache\"}", "ms": 628.0098999995971}
+{"key": "f9dfaa63cc43ee406e13aecd4bea109bb9e51cafc438034922e507638ccc2ff2", "raw": "{\"type\": \"distress\", \"symptom\": \"Headache\"}", "ms": 579.7802000015508}
+{"key": "65de658cedb750d01769d7dd6089782be19985a7403381cf8443c3c7995a00ba", "raw": "{\"type\": \"distress\", \"symptom\": \"Headache\"}", "ms": 570.4626000078861}
+{"key": "6a93e6c230264f47b36afaab2e1b3f9c1da33b9489637c25d807d76229ac2f79", "raw": "{\"type\": \"distress\", \"symptom\": \"Headache\"}", "ms": 507.5981999980286}
+{"key": "155e045629b4d47c8aa44479518a819b238b603284443113e0d224068b51f894", "raw": "{\n  \"type\": \"normal\",\n  \"symptom\": null\n}", "ms": 673.2079000066733}
+{"key": "22cdb59e43779e3b71bee902677f2a31a66721ccbe91bd4471905bc6672b7659", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 624.4026000058511}
+{"key": "354c444ff3beb5ff69809d26de4229885adef17e6056bedd35a13aa2a3b70940", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 793.0204000003869}
+{"key": "90d8f49d939db04549cc871f3625463a8960a5df244156f7daed97389a10eec5", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 803.0713999905856}
+{"key": "bc5317e35238196301746283439fff8939f35b950d97c7fac357bf5fd1deb61d", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 638.4250999981305}
+{"key": "76027ec3bec75aa262d9e056b030f642c6411d048cfd14d2433383fc99035442", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 561.7372999986401}
+{"key": "6f8e5444b2ddbb0ad9f94b7d990c6c5564d5aa5fd652e97b31d8a08694bbedf0", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 555.8923999924446}
+{"key": "a6e6eb1c6324731e4ed22324a060f6a6c5738321ded8bcaebec0582caea7e763", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 663.9923000038834}
+{"key": "5ac81057f243820e59f9223d1098b5730683569513154976824422c7a33c0e59", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 626.506700005848}
+{"key": "b24853a9afe56eb7b04b8cf7822870e24172a2bdbe5a48063140de5fbbb35c16", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 736.0588000010466}
+{"key": "d89afc19ae24a72ff43445d9914175f3a05cc3eff2eb72891b3e159a90e7de6b", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 700.6227000092622}
+{"key": "6210dc66c33845494b28d704c96b2dedf42cac03cc2226f67a1991311691c885", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 596.1844999983441}
+{"key": "25721bd4e894a155f6ecf02de8d335e909bd84070649a8e1346ef73e7221e746", "raw": "{\n  \"type\": \"normal\",\n  \"symptom\": null\n}", "ms": 681.3062000001082}
+{"key": "5c788b521aa06c935389b0e56efab55f3c3338c1233a7d0a173bac99e1bfd21a", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 632.0842999994056}
+{"key": "bdd132f4883e461bb9c10f097e5b8ec4939ce0238f4e7eef44e04ae07a98578a", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 732.2655999887502}
+{"key": "7d2b7ed064d1cced51cececd22c4de89196fa3029f06e77104e0493b09cd3b34", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 586.4220000075875}
+{"key": "d620071dfe951a5eebdc4e5bd1dbb10bda5dba2c547598300de5507d7d2a6a93", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 486.91959999268875}
+{"key": "8adaf1a57428d76f81d34b37e21f1fea263808badeb5cf0e4af2d965b6ea205f", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 653.6011999996845}
+{"key": "706f75d9904bbb5471e9e0d0d73d9bfad90e1ba1f3db0bdbab2aa103860e22b4", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 590.4769000044325}
+{"key": "6ac99360fdfb79235e556d2b4e9a2bb76096dc8dd52f39166ef787273079cc4d", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 629.0703999984544}
+{"key": "cf57ac5d22adc4068d564cb51bc144ece3e439339b1c1684c15cfed48c902c98", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 725.9630000044126}
+{"key": "6c3f5ce50590e09bb16ddf6971db7b851d2841bbd684eb4d25fade56a9836510", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 699.5196999923792}
+{"key": "bdeaf59cca8d23d02e482341318682e1434da87da1c1886011716d69126326e9", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 741.8611999892164}
+{"key": "e08573aaddc32a5a7350407d1c3e768ead2d485efb00d0b07bba8c040ab9cb11", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 664.9114000028931}
+{"key": "5819c6eaee2ccf7891390b12db24d88cf267a5419d98f28716ae2b5354ce2e72", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 648.1703000026755}
+{"key": "2eb6d4946b3db652620bb44a8d5fa8da0786b8c78bfdd7ef5041994c7c969dc7", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 563.3778000046732}
+{"key": "8de14b10eb03d0b075ef4fe30fc66818d87ae9619d5d9381a5a8f5bc7188cd52", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 689.8829999990994}
+{"key": "34f6d0037efa8c94fa3ff90dcd949a46b7922e206af5bbc4007c690bb0bab7be", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 654.5176000072388}
+{"key": "5ceb231cc0b151afb645519ad86cb9dc96c54aa6c8c23a2d27db4474ff5ce973", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 744.1974999965169}
+{"key": "17f086bd4afe5e182dde26079ef2f2a2ae6d3e4129e3b2f04c9a1c1d7d43c5ae", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 666.1793999955989}
+{"key": "60b06582bbbec02bee07b8fb8b8347b6472716ad35f0dd85a54548689ae0fbe6", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 597.5409999955446}
+{"key": "21355e70a6d58f8a0b95b052f457856bc964356f88d413211928571af7810483", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 644.2333000013605}
+{"key": "968a92d9bb631c721742c83f3984429b12414b554b885f130b4b57dfc2f6caa1", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 679.9217999941902}
+{"key": "76a45c9e53abfe0a0e90fe551d7bf47eda71af4b47a271c62aba5571a954e219", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 538.4327999927336}
+{"key": "a12ced00fe47e8012c51be70144f860d79a1b86ba9d820bf69c63439383ae02e", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 654.1839999990771}
+{"key": "b9c0074389636e476a3547c80c8a67ea179fe55f27d6ebef47bc729ee37844a1", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 933.2476999989012}
+{"key": "124b7c2dc26881b78846a68ac2156c9039366521b12bd844dd52123ed3afeb76", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 634.0424000081839}
+{"key": "2527e4c425118144dce1f518aa7a00e18de908d2293da4367c3db1769fc25c6a", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 709.6632999891881}
+{"key": "ee7e15a20f2f9d60c22bbbcb14e234eb1690e06a338312ccc1e3b3f7866ddbbb", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 650.826800003415}
+{"key": "492c219f7f80af213a70122b5ea246a7d89aa9bf53296746d0c609299d73bf49", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 643.5992000042461}
+{"key": "ebcaec18072a466eb0a02800ef36aab4cb4cd9431a8bc9aaef9d890a3c454e65", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 577.7544000011403}
+{"key": "dc4a20fef775017672bc77f014e2eda1e994a25983e0ef06505b3dbbe27eef9c", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 866.3524000003235}
+{"key": "90cdfaa2157ec35e96a1cf00782dfff93988a9effc5ebffabf235804f189d285", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 740.6895000021905}
+{"key": "ba92c6538e4f9c3ecae05c806ff1cb63bff7c753168e0a7fc7da97249701e7c3", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 765.3196000028402}
+{"key": "5aad3da07bf59f7b146c7ebe8667f94626c85614b0bda8f5b2a32da4819d7f19", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 604.943500002264}
+{"key": "01a049a2b59593f2366d06cc3ae96eeb7b4bbdf939a6f24dd1b78bf216c9406b", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 933.698100008769}
+{"key": "d58a4aa1da807f0a9e31cde95c83c741cb7c9a06585a079d0c26237716cab08e", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 644.3508999946062}
+{"key": "7224ae68d11409c6288885ae98b47bc139a5b84ab27baa887f833bb3fd538e4f", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 734.5137000083923}
+{"key": "46b0d7ada120770f228af901d41b143e415c928af99dc25551bdb9308c72df15", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 560.2407999977004}
+{"key": "a36d358639e2edf0dd59d6dea387c11dc5c337ddba7746ac97f1d7723576f2e2", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 778.676899994025}
+{"key": "06dbc40bf47bb59e29f678b782f0e41d165108b92fec6c4d572d2adbfad111ae", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 627.9459000070347}
+{"key": "e54a1d00a105cc742b67d24a36cb0ca47341b905a2a2c487bf9961cf7f1c68e4", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 618.5597000003327}
+{"key": "2bd79ba30f08b8a3c128e630c30d9a50ec7bc96ca895be9b38c5b6ae70164ff5", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 582.834399989224}
+{"key": "8d5967b96e4c25961d73ea068d42b422525eb736b80748374857097832d1a5d0", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 547.0405999949435}
+{"key": "23af736eeccb1de8d3da23097eb4a29fb5ae6775b0ed08da2a167b1b7e80873d", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 607.1408999996493}
+{"key": "5bfc1f467e5693b3f7fb1f581275875e3d8417394a32a475e632ad5f142eb2ef", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 623.651299989433}
+{"key": "1188dbe29a1040e99ce3efa516c86ae62c57d5b935e7ccfaf6a1a1fd08a4de38", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 676.2147000117693}
+{"key": "b609130a011636a485c8cf73acdc83c3751795fde622118aab54930e169c097f", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 660.2167000091868}
+{"key": "7b1c2171ae1962defe34da53d7e12ce72704aec28f16951bb405a73d3ad25ba0", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 602.4564999970607}
+{"key": "9665024e6f5bcaa6963068ccaaec0a64142804522f101975a7a6368e159fc32d", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 600.6899000058183}
+{"key": "b124246cbbc603922dc8ae5068b7a8e6e8a28655087eb6802ce519aff2c80462", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 1090.3667000093265}
+{"key": "3e563973e044814a7b6c060bf2d62d696b8be612a745de25cec012954cfca1fa", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 554.4967999885557}
+{"key": "f2d454348b8887d5e95842f943b6e3d9087e33b07b3e362a59042e3f74f643f2", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 628.3343999966746}
+{"key": "fa4ca93c638a2ac3640d4985dc88490c67645876425c1177ba2eb82d6f8aacdf", "raw": "{\"type\": \"distress\", \"symptom\": \"Stomach pain\"}", "ms": 693.9993999985745}
+{"key": "e13c4cfb8dc5ad7c3126bf8ea884f35ddf0c58df87267a5421d621bfa3e805d2", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Stomach pain\"\n}", "ms": 819.529300002614}
+{"key": "8108cee643b82423202f829e8eab8c714cc8d4356e6190bb350efdc3e8686595", "raw": "{\"type\": \"distress\", \"symptom\": \"Headache\"}", "ms": 622.9248999879928}
+{"key": "4aa24decd44d05800e37578fe3439f3d6297fcd90343c0730205f7aef2363e81", "raw": "{\"type\": \"distress\", \"symptom\": \"Stomach pain\"}", "ms": 659.4595000060508}
+{"key": "a9a8bb859ba85fc00c7dd632a8ebddb588faae68b39b60f8ff68d295da0b5fbb", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 655.1675999944564}
+{"key": "42c859fbec40036731871932ef47f88ed0b56e6c9ac415c07542be484b1e89c8", "raw": "{\"type\": \"distress\", \"symptom\": \"Stomach pain\"}", "ms": 596.4111999928718}
+{"key": "e9a79777ee8b62c2ae876a6d57427da48a7210462141db220ad86d5aa5fa6047", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 572.4640000116779}
+{"key": "7ffd6bf630d5aeb8a8eec893c7e84f3182946b33c3426914ee99f3eed618c437", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 763.7186999927508}
+{"key": "d27036d79859f3d62082e8e6f22be38ca395ddb61fbce2fa1110055584246830", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 751.1763999937102}
+{"key": "b99f3ac2889357f9f894444f23ebf90001111b653f5d3084c8db25a9b2570946", "raw": "{\"type\": \"distress\", \"symptom\": \"Breathing difficulty\"}", "ms": 708.8361000060104}
+{"key": "676f8f629d78938c42fd6ca0678921b82c4ace95143fb94e38eeb43a788ac860", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 650.7020999997621}
+{"key": "7209ace1155f2cd723b7d100c5ee0fe825c4ae4e7f0e0a41355bfb0c28b218bd", "raw": "{\"type\": \"distress\", \"symptom\": \"Breathing difficulty\"}", "ms": 593.0593999946723}
+{"key": "885e3b5370b8b491a7ce5d07d69c83687b7f66678d7689199807753aba69ee3c", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 650.3658000001451}
+{"key": "7cdf640427b6276bcb76ff9081413192305dd3cf5be5efdf3043884c57296e44", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Headache\"\n}", "ms": 581.1550999933388}
+{"key": "3013933f8e989f5d35469e1cb0cafd0343ad9a2121b1b6c030bc5135714df370", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Breathing difficulty\"\n}", "ms": 642.4996999994619}
+{"key": "b84545be0786b177e5a2bb3adf2d27a8a61b8e3cb12da1995ff9d8430860bb78", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 854.2436999996426}
+{"key": "490102eef14b275b8cfad9f0517c0a95a65aff084f6b980dea8d662871e5e0cb", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 601.6313000000082}
+{"key": "bebf11349906fe07c23ed964945b5ffc24176f66790cd5752f6300ed1866f9e8", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 632.2531000041636}
+{"key": "f136958d8a9197abea6ac9dec99a14d05014143c59798e55e200e294d693c8d6", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 705.6454999983544}
+{"key": "d9f388c5ddcb014c15593f6fff97e30be41b6189a8d651c6e80252307be8508f", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 530.4056000022683}
+{"key": "b2cac7b714dc23061228d95f7c8c6b7475564f28d8669173db71d01b88d6429f", "raw": "{\n  \"type\": \"normal\",\n  \"symptom\": null\n}", "ms": 579.5910000015283}
+{"key": "9b8415b3908483d9342793f905d776619f81272d9033f3344ba1218f969c87cc", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 621.6007999901194}
+{"key": "ac0ba644457a5ee7b50201b6758ce32e7cf10702dfded96b21d964d8bf610439", "raw": "{\"type\": \"distress\", \"symptom\": \"Dizziness or weakness\"}", "ms": 566.2362000002759}
+{"key": "d0aba34c20e3f2d4a8ab1594b38ec9ecf6121308f01b44a0a0c4d76da78da54c", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 695.1018000108888}
+{"key": "c6b111cf1ec894b0e10e2ed444b61358869a4434f85247a28546edb5b786000a", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 618.9057000010507}
+{"key": "508817369071f8c4128179d4a56175f7468e1134825b333470628859d61ccfea", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 614.8630999960005}
+{"key": "170b2d3a81e2063aa38ce6eaa4a237ca26bb213db5a7d673f900cccb2bc30600", "raw": "{\"type\": \"distress\", \"symptom\": \"Stomach pain\"}", "ms": 663.5253999993438}
+{"key": "1753709e4aa1a9d03e8a355f1d33fa70196173bca261d95eefb93bc41d4edd19", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 646.9041000091238}
+{"key": "70bf9650266961cb777a2f9755d46e40148f4155215aa032f8b7de7e727ce318", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 587.2838999930536}
+{"key": "0a22085a01ed45609397ef92cc2f4cb6ec996acc378ec532801e9bd20d04665d", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Other\"\n}", "ms": 627.6316000003135}
+{"key": "9ebbe7e657574bdb74472afc258988f967813c95e4cd27ffb871e0051c92a013", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 627.034499993897}
+{"key": "4ce36901578cd97abda5231e9094eb3c18f679174026aa32c87e2cb393c46fe9", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 646.8381000013324}
+{"key": "c5df4532338268059fcc2eec7de13bcd15645338033d10403fcc861fac32218c", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 569.8574999987613}
+{"key": "8e0bd03ee3d2e0ceb07b02f85b390f843fb1b747428b8f518ba4a02432b31a40", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 688.843200012343}
+{"key": "52bcdbe229b034c7bcc3d7b3838059dc343893faf6b11e5a710765d977a8f55f", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Breathing difficulty\"\n}", "ms": 735.9656000044197}
+{"key": "b4820906de95da8282e5fab2a866d8638511853244a5a3a7b519a1cbe58fb271", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 625.941900012549}
+{"key": "b3156ee5a80481cd28016f3f3ba0844f1edd34bed2104a07caf77dce335ae372", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 553.4947999985889}
+{"key": "6b6cd3cb8f11ff0be65e652f6830dd31b0dbb645434ca8837fbce481ef40bf9f", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Other\"\n}", "ms": 612.8985999966972}
+{"key": "8e79228348de1f652ad0da084e373e542f62cf41466d8104ea90180006f838cb", "raw": "{\"type\": \"distress\", \"symptom\": \"Stomach pain\"}", "ms": 1280.282099993201}
+{"key": "4f89db3f0c7e396851829291231a810a225cb5df7f3f9266371ffeaa760b0077", "raw": "{\"type\": \"normal\", \"symptom\": null}", "ms": 628.6739000061061}
+{"key": "7b56b7100d0b3dafb1ffd51ad769fec8f93a18697127507017f675d57f678cf4", "raw": "{\n  \"type\": \"normal\",\n  \"symptom\": null\n}", "ms": 637.0135999895865}
+{"key": "bf9bfb672299e7ab9b4fbfbb4aaa7faa63761738cbd5e57e590359ea999cd64a", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 661.9066999992356}
+{"key": "0ca1eacbef9dcc88b385a8990808971351d9195c62312eba21784e294b4b5d26", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 595.0924000062514}
+{"key": "7913fb3d2735439afee955624bf8283c3e0ab26d3d5517fbf372bb69de7f529e", "raw": "{\"type\": \"distress\", \"symptom\": \"Other\"}", "ms": 633.9144999947166}
+{"key": "6bed79e0838dc3806692a482a15e6004f197e106e2724f0019bc4a5ed89b0223", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 620.7585000083782}
+{"key": "85daf1af2c2a725420923418eea73bd420a91ecbf738d477a3190572483432f5", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 608.1953999964753}
+{"key": "a8acc2c48a4a7bb6196ac28e0a3048091119d6c1ab7b0c855d907ad4a4453b14", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 653.1564000033541}
+{"key": "4391c36f3e150efa42092e8c80d5625416dfe40314940ab6a9598de0abc078cb", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 606.6447000048356}
+{"key": "c39a97a9d76a27b0fbdbbcd1a5b09fec328a1bd03c650b2b1821f0a2a2d35bd6", "raw": "{\"type\": \"distress\", \"symptom\": \"Chest or heart pain\"}", "ms": 664.7227000066778}
+{"key": "b6394bf561a86e8d95f2a797ddad609db911f786572b133a164754be600395b7", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Stomach pain\"\n}", "ms": 837.2791000001598}
+{"key": "5c4379cac82d7bc9e8b348334d9ff1795d6e6c56445fa67e21843ed9389312e1", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 983.7795000057667}
+{"key": "8117942c3e82d7c9f34abf6587d630a2a8d1b2e681dcfd81e046b55439b75baa", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 680.5487999954494}
+{"key": "c1f647ccd847c4057323b206548c1039a798b39971c31a8fc7c78adc213764bf", "raw": "{\"type\": \"distress\", \"symptom\": \"Stomach pain\"}", "ms": 688.0540999991354}
+{"key": "1bdbe498b6a5da78b137ec82da4f682c98a289c805189ee126ba0f03dbdf6552", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 567.5396000006003}
+{"key": "e5465c66ead9fb5bbc383a93020006fbb5442011fecb2d38302cd0cdb0441a16", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 743.207599996822}
+{"key": "194bf32c0c05334fcc7da8b7392e0c9967ef7c238799107daf2bd41bac87a2d2", "raw": "{\n  \"type\": \"distress\",\n  \"symptom\": \"Pain or injury\"\n}", "ms": 655.5411000008462}
+{"key": "5d4356ff70dd51889d4c62a1bde309035ef46789d27bdb683e78ef4ea204ff0a", "raw": "{\"type\": \"distress\", \"symptom\": \"Pain or injury\"}", "ms": 575.0591999967583}

@@ -1,0 +1,632 @@
+key,phrase,prompt,n_recordings,group,split
+i cant stop coughing,i cant stop coughing,Cough,2,Breathing difficulty,test
+i feel a tightness in my chest,i feel a tightness in my chest,Hard to breath,2,Breathing difficulty,test
+i feel like ive always got something in my throat,i feel like ive always got something in my throat,Cough,2,Breathing difficulty,test
+i feel that its hard to breath for me specially after running or making any effort,i feel that its hard to breath for me specially after running or making any effort,Hard to breath,2,Breathing difficulty,test
+i have a cold and it makes me cough alot,i have a cold and it makes me cough alot,Cough,2,Breathing difficulty,test
+i usually have a bad cough when i get flu,i usually have a bad cough when i get flu,Cough,6,Breathing difficulty,test
+ive had this cough for two weeks,ive had this cough for two weeks,Cough,2,Breathing difficulty,test
+when i walk its hard to breath,when i walk its hard to breath,Hard to breath,1,Breathing difficulty,test
+i cannot bear this squeezing sensation i have in my chest,i cannot bear this squeezing sensation i have in my chest,Heart hurts,1,Chest or heart pain,test
+i feel increased heart rate with prick,i feel increased heart rate with prick,Heart hurts,3,Chest or heart pain,test
+it feels like my heart is going to leap out of my body it hurts,it feels like my heart is going to leap out of my body it hurts,Heart hurts,2,Chest or heart pain,test
+my heart hurts while im sad why,my heart hurts while im sad why,Heart hurts,2,Chest or heart pain,test
+i feel cold,i feel cold,Feeling cold,1,Dizziness or weakness,test
+i feel cold when the night comes,i feel cold when the night comes,Feeling cold,2,Dizziness or weakness,test
+i feel dizzy after severe diarrhea,i feel dizzy after severe diarrhea,Feeling dizzy,1,Dizziness or weakness,test
+i was travelling by ship and i feel dizzy,i was travelling by ship and i feel dizzy,Feeling dizzy,5,Dizziness or weakness,test
+my body feels weak although i eat a lot why,my body feels weak although i eat a lot why,Body feels weak,2,Dizziness or weakness,test
+my head gets dizzy when i try to get up,my head gets dizzy when i try to get up,Feeling dizzy,3,Dizziness or weakness,test
+when i go to sleep i am feeling cold,when i go to sleep i am feeling cold,Feeling cold,1,Dizziness or weakness,test
+when i go to stand my head starts swirling,when i go to stand my head starts swirling,Feeling dizzy,2,Dizziness or weakness,test
+when i tried to be warm and wear more clothes i found that i was still cold,when i tried to be warm and wear more clothes i found that i was still cold,Feeling cold,2,Dizziness or weakness,test
+when im awake in the morning i feel strange and have vertigo,when im awake in the morning i feel strange and have vertigo,Feeling dizzy,1,Dizziness or weakness,test
+i feel a sharp pain in my head when i think too hard,i feel a sharp pain in my head when i think too hard,Head ache,1,Headache,test
+i feel head ache,i feel head ache,Head ache,2,Headache,test
+my head hurts in the back and the pain lasts all day,my head hurts in the back and the pain lasts all day,Head ache,2,Headache,test
+my head hurts when im doing this,my head hurts when im doing this,Head ache,3,Headache,test
+chronic disease of hair follicles and sebaceous glands,chronic disease of hair follicles and sebaceous glands,Acne,3,Other,test
+i cant ride my car at night because i have blurry vision,i cant ride my car at night because i have blurry vision,Blurry vision,2,Other,test
+i feel sad like hurt or pain,i feel sad like hurt or pain,Emotional pain,1,Other,test
+i have a rash on my skin,i have a rash on my skin,Skin issue,1,Other,test
+i have a scab on the back of my hand that just wont go away,i have a scab on the back of my hand that just wont go away,Skin issue,1,Other,test
+i have a very rash sensation close to my arms,i have a very rash sensation close to my arms,Skin issue,1,Other,test
+i have acne in my face and other problema in my derma like itching,i have acne in my face and other problema in my derma like itching,Skin issue,4,Other,test
+i have blurred vision,i have blurred vision,Blurry vision,3,Other,test
+i used to have acne when i was years old,i used to have acne when i was years old,Acne,2,Other,test
+im disappointed,im disappointed,Emotional pain,5,Other,test
+im very worried that ill go bald soon am i very sick,im very worried that ill go bald soon am i very sick,Hair falling out,2,Other,test
+it itches inside my ears,it itches inside my ears,Ear ache,2,Other,test
+ive tried reading books but nothing can cheer me up,ive tried reading books but nothing can cheer me up,Emotional pain,1,Other,test
+my ear ache when im listening to music,my ear ache when im listening to music,Ear ache,2,Other,test
+my ear hurts me badly,my ear hurts me badly,Ear ache,2,Other,test
+my face break out badly every month around my cycle,my face break out badly every month around my cycle,Acne,2,Other,test
+my hair isnt well,my hair isnt well,Hair falling out,3,Other,test
+my shower drain is full of hair every time,my shower drain is full of hair every time,Hair falling out,3,Other,test
+my son has a lot of acne,my son has a lot of acne,Acne,1,Other,test
+my television and computer seem out of focus even though i have new glasses,my television and computer seem out of focus even though i have new glasses,Blurry vision,1,Other,test
+severe pain in the ear,severe pain in the ear,Ear ache,1,Other,test
+there is a red stain in my skin,there is a red stain in my skin,Skin issue,1,Other,test
+when i force my eyes to view i have blurry vision,when i force my eyes to view i have blurry vision,Blurry vision,6,Other,test
+i can hardly move my neck it hurts,i can hardly move my neck it hurts,Neck pain,2,Pain or injury,test
+i cant carry anything i have a pain in my shoulder,i cant carry anything i have a pain in my shoulder,Shoulder pain,3,Pain or injury,test
+i cant turn my neck to the left without feeling a stabbing pain,i cant turn my neck to the left without feeling a stabbing pain,Neck pain,1,Pain or injury,test
+i cant walk well i have an ache in my foot,i cant walk well i have an ache in my foot,Foot ache,2,Pain or injury,test
+i carried a heavy bag yesterday and when i get up today i felt a great shoulder pain,i carried a heavy bag yesterday and when i get up today i felt a great shoulder pain,Shoulder pain,2,Pain or injury,test
+i cut my hand a couple of weeks ago and even though i keep using an antibiotic cream its not getting better,i cut my hand a couple of weeks ago and even though i keep using an antibiotic cream its not getting better,Infected wound,1,Pain or injury,test
+i do not feel better in my muscles,i do not feel better in my muscles,Muscle pain,2,Pain or injury,test
+i feel a great pain in my shoulder when i try to lift something heavy,i feel a great pain in my shoulder when i try to lift something heavy,Shoulder pain,5,Pain or injury,test
+i feel a pain in my back when i sit on a chair for long,i feel a pain in my back when i sit on a chair for long,Back pain,2,Pain or injury,test
+i feel a soreness in my knees when i walk,i feel a soreness in my knees when i walk,Joint pain,6,Pain or injury,test
+i feel pain in my knee when i climb the stairs,i feel pain in my knee when i climb the stairs,Joint pain,3,Pain or injury,test
+i have a great pain in my foot like thrombing pain with relaxing my pain releif,i have a great pain in my foot like thrombing pain with relaxing my pain releif,Foot ache,1,Pain or injury,test
+i have a pain in my muscle,i have a pain in my muscle,Muscle pain,2,Pain or injury,test
+i have a sharp pain and clicking sound in my ankle joint when i try to stand on it and walk,i have a sharp pain and clicking sound in my ankle joint when i try to stand on it and walk,Joint pain,1,Pain or injury,test
+i have difficulty moving my neck,i have difficulty moving my neck,Neck pain,2,Pain or injury,test
+i have pain like needles in my joints,i have pain like needles in my joints,Joint pain,2,Pain or injury,test
+i have shooting pain in my kneecap after working out,i have shooting pain in my kneecap after working out,Knee pain,1,Pain or injury,test
+i have shooting pains up and down my back,i have shooting pains up and down my back,Back pain,1,Pain or injury,test
+i knocked my foot and it really hurts,i knocked my foot and it really hurts,Foot ache,2,Pain or injury,test
+i love to garden but i get a terrible twinge in my lower back when i lean over,i love to garden but i get a terrible twinge in my lower back when i lean over,Back pain,5,Pain or injury,test
+i may have overdone it with the weightlifting because i am afraid i may have torn a muscle on my back,i may have overdone it with the weightlifting because i am afraid i may have torn a muscle on my back,Injury from sports,2,Pain or injury,test
+i think i sprained my ankle it really hurts,i think i sprained my ankle it really hurts,Injury from sports,1,Pain or injury,test
+laceration rupture or opening in the skin,laceration rupture or opening in the skin,Open wound,1,Pain or injury,test
+my arm hurts when i stretch,my arm hurts when i stretch,Muscle pain,3,Pain or injury,test
+my back got injured while i was lifting at the gym,my back got injured while i was lifting at the gym,Injury from sports,1,Pain or injury,test
+my foot had been aching since last tuesday,my foot had been aching since last tuesday,Foot ache,2,Pain or injury,test
+my foot hurts me a lot of playing football,my foot hurts me a lot of playing football,Foot ache,2,Pain or injury,test
+my hand open wound got infected,my hand open wound got infected,Infected wound,1,Pain or injury,test
+my knee doesnt want to bend well,my knee doesnt want to bend well,Knee pain,2,Pain or injury,test
+my lower back hurts but it improves if i stretch it,my lower back hurts but it improves if i stretch it,Muscle pain,4,Pain or injury,test
+my son squeezed a pimple and it broke open only to scab over and now looks like it is infected,my son squeezed a pimple and it broke open only to scab over and now looks like it is infected,Infected wound,1,Pain or injury,test
+my sore looks like its not healing well,my sore looks like its not healing well,Infected wound,2,Pain or injury,test
+surgical wounds red firing pus painful and hot to the touch,surgical wounds red firing pus painful and hot to the touch,Infected wound,1,Pain or injury,test
+the knee feels like it rusted and i suddenly cannot bend it anymore,the knee feels like it rusted and i suddenly cannot bend it anymore,Knee pain,2,Pain or injury,test
+the last time i clipped my toenails i cut them too short and now i have an infected nail,the last time i clipped my toenails i cut them too short and now i have an infected nail,Infected wound,1,Pain or injury,test
+the wound is still open,the wound is still open,Open wound,2,Pain or injury,test
+there is a sharp pain in my calve,there is a sharp pain in my calve,Muscle pain,1,Pain or injury,test
+there is pain in the muscles i do not know caused,there is pain in the muscles i do not know caused,Muscle pain,3,Pain or injury,test
+when i play sports i have some burning sensation in my spine,when i play sports i have some burning sensation in my spine,Back pain,2,Pain or injury,test
+i feel pain inside i do not know what it is,i feel pain inside i do not know what it is,Internal pain,3,Stomach pain,test
+i have a dull ache in my stomach it gets worse after i eat,i have a dull ache in my stomach it gets worse after i eat,Internal pain,1,Stomach pain,test
+i have a hard pain in my stomach,i have a hard pain in my stomach,Stomach ache,2,Stomach pain,test
+i have a head pain every single day,i have a head pain every single day,Internal pain,1,Stomach pain,test
+i have a sharp pain in my lower stomach,i have a sharp pain in my lower stomach,Stomach ache,2,Stomach pain,test
+my body aches on the inside between my hips and shoulders,my body aches on the inside between my hips and shoulders,Internal pain,2,Stomach pain,test
+my stomach feels full and upset and bloating after big meals,my stomach feels full and upset and bloating after big meals,Stomach ache,2,Stomach pain,test
+every time i take a deep breath i start coughing,every time i take a deep breath i start coughing,Cough,1,Breathing difficulty,train
+have severe cold and cough,have severe cold and cough,Cough,2,Breathing difficulty,train
+i cant breath because of cough,i cant breath because of cough,Cough,1,Breathing difficulty,train
+i cant breathe,i cant breathe,Cough,2,Breathing difficulty,train
+i cant sleep because of cough,i cant sleep because of cough,Cough,1,Breathing difficulty,train
+i cant sleep i have a hard cough,i cant sleep i have a hard cough,Cough,2,Breathing difficulty,train
+i cough a lot when i smell perfume what is wrong with my lungs,i cough a lot when i smell perfume what is wrong with my lungs,Cough,1,Breathing difficulty,train
+i dont have problems taking in breath but out breath is so heavy,i dont have problems taking in breath but out breath is so heavy,Hard to breath,2,Breathing difficulty,train
+i feel congestion in my chest,i feel congestion in my chest,Cough,1,Breathing difficulty,train
+i feel great pressure in my chest,i feel great pressure in my chest,Hard to breath,1,Breathing difficulty,train
+i feel like i can hardly breathe unless i get whats in my lungs out,i feel like i can hardly breathe unless i get whats in my lungs out,Cough,2,Breathing difficulty,train
+i feel like something is squeezing my lungs,i feel like something is squeezing my lungs,Hard to breath,2,Breathing difficulty,train
+i feel pain in my throat,i feel pain in my throat,Cough,2,Breathing difficulty,train
+i feel something hurt me in taking breath and i cant take my breath,i feel something hurt me in taking breath and i cant take my breath,Hard to breath,4,Breathing difficulty,train
+i feel very hard to breathe,i feel very hard to breathe,Hard to breath,6,Breathing difficulty,train
+i have a dry throat,i have a dry throat,Cough,3,Breathing difficulty,train
+i have severe dry cough,i have severe dry cough,Cough,2,Breathing difficulty,train
+i have some terrible problems when im breathing during the night,i have some terrible problems when im breathing during the night,Cough,2,Breathing difficulty,train
+i have whooping cough with excess mucous need mucolytic,i have whooping cough with excess mucous need mucolytic,Cough,1,Breathing difficulty,train
+i used to be out of breath after going up a dozen of stairs but now i struggle to breath even when i sit down,i used to be out of breath after going up a dozen of stairs but now i struggle to breath even when i sit down,Hard to breath,1,Breathing difficulty,train
+i walk every day but now i get short of breath after going only a short way,i walk every day but now i get short of breath after going only a short way,Hard to breath,2,Breathing difficulty,train
+i was diagnosed with pneumonia i cant breath easily,i was diagnosed with pneumonia i cant breath easily,Hard to breath,2,Breathing difficulty,train
+im not feeling good i cant take my breath,im not feeling good i cant take my breath,Hard to breath,2,Breathing difficulty,train
+im suffering from sharp cough accompanied by phlegm,im suffering from sharp cough accompanied by phlegm,Cough,3,Breathing difficulty,train
+in the morning my respiration is loud,in the morning my respiration is loud,Hard to breath,2,Breathing difficulty,train
+it feels like i cant take a deep breath,it feels like i cant take a deep breath,Hard to breath,1,Breathing difficulty,train
+ive been over my cold for weeks but still cough every day,ive been over my cold for weeks but still cough every day,Cough,1,Breathing difficulty,train
+my cough is very heavy and i have mucus,my cough is very heavy and i have mucus,Cough,1,Breathing difficulty,train
+my grandmother last year went to hospital because she was having a hard time breathing,my grandmother last year went to hospital because she was having a hard time breathing,Hard to breath,1,Breathing difficulty,train
+my lungs feel heavy like they are filled with mucus,my lungs feel heavy like they are filled with mucus,Cough,2,Breathing difficulty,train
+my nose is congested all the time and theres this gluey secretion in my throat that makes it impossible for me to sleep i often have to nap sitting down,my nose is congested all the time and theres this gluey secretion in my throat that makes it impossible for me to sleep i often have to nap sitting down,Hard to breath,3,Breathing difficulty,train
+sometimes i cough because im a smoker,sometimes i cough because im a smoker,Cough,2,Breathing difficulty,train
+sometimes i feel like a claw on my chest that leaves me breathless,sometimes i feel like a claw on my chest that leaves me breathless,Hard to breath,3,Breathing difficulty,train
+there are times when i feel crushed under a huge weight and no air passing to my lungs it actually scares the hell out of me when it happens,there are times when i feel crushed under a huge weight and no air passing to my lungs it actually scares the hell out of me when it happens,Hard to breath,1,Breathing difficulty,train
+heart aches so much,heart aches so much,Heart hurts,1,Chest or heart pain,train
+i cannot breathe because of this dull ache below my left shoulder,i cannot breathe because of this dull ache below my left shoulder,Heart hurts,2,Chest or heart pain,train
+i feel a pain on the left side of my chest where my heart is,i feel a pain on the left side of my chest where my heart is,Heart hurts,2,Chest or heart pain,train
+i feel heart pain when i walk a lot,i feel heart pain when i walk a lot,Heart hurts,1,Chest or heart pain,train
+i feel hurts in my heart,i feel hurts in my heart,Heart hurts,2,Chest or heart pain,train
+i feel like my heart is on fire,i feel like my heart is on fire,Heart hurts,1,Chest or heart pain,train
+i felt my heart hurts when i ran for along distance,i felt my heart hurts when i ran for along distance,Heart hurts,5,Chest or heart pain,train
+i have a great pain in my thorax from heart injury,i have a great pain in my thorax from heart injury,Heart hurts,2,Chest or heart pain,train
+i have terrible pain in my heart,i have terrible pain in my heart,Heart hurts,5,Chest or heart pain,train
+i often get a sharp pain in my chest and i cant tell what im doing that might be triggering it,i often get a sharp pain in my chest and i cant tell what im doing that might be triggering it,Heart hurts,3,Chest or heart pain,train
+it is like i have a needle pushing through my heart,it is like i have a needle pushing through my heart,Heart hurts,7,Chest or heart pain,train
+my heart feels like its going to explode,my heart feels like its going to explode,Heart hurts,2,Chest or heart pain,train
+my heart hurts me,my heart hurts me,Heart hurts,2,Chest or heart pain,train
+my heart hurts when i exercise,my heart hurts when i exercise,Heart hurts,3,Chest or heart pain,train
+my husband left me for another woman my heart hurts so badly to the point i cant eat or sleep,my husband left me for another woman my heart hurts so badly to the point i cant eat or sleep,Heart hurts,2,Chest or heart pain,train
+oh my heart hurts me i tried to be calm and i cant,oh my heart hurts me i tried to be calm and i cant,Heart hurts,2,Chest or heart pain,train
+severe pain in the upper left side of chest and may have pain to back,severe pain in the upper left side of chest and may have pain to back,Heart hurts,2,Chest or heart pain,train
+the area around my heart doesnt feel good,the area around my heart doesnt feel good,Heart hurts,7,Chest or heart pain,train
+there is this pain that radiates from my chest up to my left arm,there is this pain that radiates from my chest up to my left arm,Heart hurts,2,Chest or heart pain,train
+all of a sudden i felt dizzy when i stood up,all of a sudden i felt dizzy when i stood up,Feeling dizzy,1,Dizziness or weakness,train
+cant do any exercise i feel weak,cant do any exercise i feel weak,Body feels weak,1,Dizziness or weakness,train
+even if the temperature is high in the house my body is always cold,even if the temperature is high in the house my body is always cold,Feeling cold,2,Dizziness or weakness,train
+every time i make an effort i felt dizzy,every time i make an effort i felt dizzy,Feeling dizzy,1,Dizziness or weakness,train
+i am always cold even when i am wearing layers,i am always cold even when i am wearing layers,Feeling cold,2,Dizziness or weakness,train
+i am feeling so dizzy body is so fragile,i am feeling so dizzy body is so fragile,Body feels weak,2,Dizziness or weakness,train
+i am having running nose,i am having running nose,Feeling cold,5,Dizziness or weakness,train
+i am worried how cold intolerant i am i am always shivering even out in the sun,i am worried how cold intolerant i am i am always shivering even out in the sun,Feeling cold,1,Dizziness or weakness,train
+i cannot get warm no matter how much i wrap up or how high i put the heating on,i cannot get warm no matter how much i wrap up or how high i put the heating on,Feeling cold,2,Dizziness or weakness,train
+i cant do anything i feel a weak in my body,i cant do anything i feel a weak in my body,Body feels weak,2,Dizziness or weakness,train
+i couldnt stop shaking or unclench my jaw thats how cold i was,i couldnt stop shaking or unclench my jaw thats how cold i was,Feeling cold,2,Dizziness or weakness,train
+i do not know why i feel cold,i do not know why i feel cold,Feeling cold,5,Dizziness or weakness,train
+i dont do anything at home and still i feel exhausted,i dont do anything at home and still i feel exhausted,Body feels weak,3,Dizziness or weakness,train
+i feel cold and chills even though my clothes are heavy,i feel cold and chills even though my clothes are heavy,Feeling cold,1,Dizziness or weakness,train
+i feel discomfort throughout the body in general,i feel discomfort throughout the body in general,Body feels weak,2,Dizziness or weakness,train
+i feel dizzy after doing a muscular effort,i feel dizzy after doing a muscular effort,Feeling dizzy,2,Dizziness or weakness,train
+i feel dizzy and out of sight,i feel dizzy and out of sight,Feeling dizzy,1,Dizziness or weakness,train
+i feel dizzy when i set infront of my laptop for an hour or two what possibly could be the reason,i feel dizzy when i set infront of my laptop for an hour or two what possibly could be the reason,Feeling dizzy,6,Dizziness or weakness,train
+i feel like the room is spinning,i feel like the room is spinning,Feeling dizzy,2,Dizziness or weakness,train
+i feel very weak in my body,i feel very weak in my body,Body feels weak,2,Dizziness or weakness,train
+i feel weak all over,i feel weak all over,Body feels weak,6,Dizziness or weakness,train
+i get chills and aches all over,i get chills and aches all over,Feeling cold,2,Dizziness or weakness,train
+i get tired too fast i can barely put on my clothes in the morning,i get tired too fast i can barely put on my clothes in the morning,Body feels weak,2,Dizziness or weakness,train
+i hardly have enough stength to get up,i hardly have enough stength to get up,Body feels weak,2,Dizziness or weakness,train
+i have tried to relief it but i cant,i have tried to relief it but i cant,Body feels weak,1,Dizziness or weakness,train
+i just cant seem to get warm even when everyone around me is warm i always feel cold,i just cant seem to get warm even when everyone around me is warm i always feel cold,Feeling cold,1,Dizziness or weakness,train
+i m feeling cold though the temperature is high,i m feeling cold though the temperature is high,Feeling cold,3,Dizziness or weakness,train
+i think my body temperature is very low,i think my body temperature is very low,Feeling cold,1,Dizziness or weakness,train
+i wake up at night feeling cold,i wake up at night feeling cold,Feeling cold,3,Dizziness or weakness,train
+im not good i feel dizzy,im not good i feel dizzy,Feeling dizzy,2,Dizziness or weakness,train
+im not good im feeling so cold,im not good im feeling so cold,Feeling cold,3,Dizziness or weakness,train
+my body feels like its in a refrigerator,my body feels like its in a refrigerator,Feeling cold,2,Dizziness or weakness,train
+my body feels weak although i take my vitamins regularly,my body feels weak although i take my vitamins regularly,Body feels weak,2,Dizziness or weakness,train
+my body feels weak and i think that my face is fade and i cant sleep well,my body feels weak and i think that my face is fade and i cant sleep well,Body feels weak,2,Dizziness or weakness,train
+my body feels weak and i tried to make it relax but it stills pain me,my body feels weak and i tried to make it relax but it stills pain me,Body feels weak,3,Dizziness or weakness,train
+my entire body is freezing,my entire body is freezing,Feeling cold,7,Dizziness or weakness,train
+my head is spinning when i get up,my head is spinning when i get up,Feeling dizzy,2,Dizziness or weakness,train
+sometimes my body feels week without reason,sometimes my body feels week without reason,Body feels weak,1,Dizziness or weakness,train
+the warming system of my house is broken and feel so cold,the warming system of my house is broken and feel so cold,Feeling cold,4,Dizziness or weakness,train
+there must be something wrong with my blood circulation i have to wear socks even on the hottest days my toes are frozen,there must be something wrong with my blood circulation i have to wear socks even on the hottest days my toes are frozen,Feeling cold,1,Dizziness or weakness,train
+when i eat too much sugar my body gets weak and dizzy,when i eat too much sugar my body gets weak and dizzy,Body feels weak,2,Dizziness or weakness,train
+when i get out of bed in the morning my body feels very weak,when i get out of bed in the morning my body feels very weak,Body feels weak,1,Dizziness or weakness,train
+when i get up i feel dizzy and fall down,when i get up i feel dizzy and fall down,Feeling dizzy,2,Dizziness or weakness,train
+when i stand up i feel like im going to fall down instantly,when i stand up i feel like im going to fall down instantly,Feeling dizzy,1,Dizziness or weakness,train
+when i stand up too quickly i feel as though im going to faint,when i stand up too quickly i feel as though im going to faint,Feeling dizzy,1,Dizziness or weakness,train
+when i stand up too quickly i start to feel dizzy and lightheaded,when i stand up too quickly i start to feel dizzy and lightheaded,Feeling dizzy,7,Dizziness or weakness,train
+when i wake up i am feeling cold,when i wake up i am feeling cold,Feeling cold,1,Dizziness or weakness,train
+when i wake up in the morning i feel dizzy,when i wake up in the morning i feel dizzy,Feeling dizzy,2,Dizziness or weakness,train
+when im too high i start to feel dizzy,when im too high i start to feel dizzy,Feeling dizzy,2,Dizziness or weakness,train
+whenever i stand up i feel dizzy,whenever i stand up i feel dizzy,Feeling dizzy,2,Dizziness or weakness,train
+cant keep focus,cant keep focus,Head ache,1,Headache,train
+fell skull is cracked like nuts,fell skull is cracked like nuts,Head ache,4,Headache,train
+i cant stand up i feel my brain is moving inside my skull,i cant stand up i feel my brain is moving inside my skull,Head ache,2,Headache,train
+i feel great pain in the head,i feel great pain in the head,Head ache,1,Headache,train
+i feel pain in my head with a vertigo,i feel pain in my head with a vertigo,Head ache,1,Headache,train
+i get terrible headaches every few months and when i get them my vision is affected,i get terrible headaches every few months and when i get them my vision is affected,Head ache,2,Headache,train
+i have a headache almost every day,i have a headache almost every day,Head ache,1,Headache,train
+i have a headache every time i eat ice cream,i have a headache every time i eat ice cream,Head ache,2,Headache,train
+i have a pain in my head,i have a pain in my head,Head ache,3,Headache,train
+i have front head pain and when i get it the light bothers me,i have front head pain and when i get it the light bothers me,Head ache,1,Headache,train
+i read a book for along time and when i finished reading i feel head ache,i read a book for along time and when i finished reading i feel head ache,Head ache,2,Headache,train
+my head hurts and i lose the sensation in my face then lose sight in my eye,my head hurts and i lose the sensation in my face then lose sight in my eye,Head ache,1,Headache,train
+my head hurts whenever i try to do something,my head hurts whenever i try to do something,Head ache,1,Headache,train
+my head is so heavy cant think normally,my head is so heavy cant think normally,Head ache,1,Headache,train
+the worst headache was during a hangover in my twenties i sincerely thought i was going to die from brain inflammation,the worst headache was during a hangover in my twenties i sincerely thought i was going to die from brain inflammation,Head ache,2,Headache,train
+when i drink a lot i get a headache,when i drink a lot i get a headache,Head ache,2,Headache,train
+when im tired i feel my head heavy,when im tired i feel my head heavy,Head ache,1,Headache,train
+after a breakup i feel something strange in me,after a breakup i feel something strange in me,Emotional pain,1,Other,train
+every time i comb my hair there are so many hair in my comb,every time i comb my hair there are so many hair in my comb,Hair falling out,5,Other,train
+everything looks like beeing in a smoky area,everything looks like beeing in a smoky area,Blurry vision,2,Other,train
+hearing any loud sounds makes my ear aches,hearing any loud sounds makes my ear aches,Ear ache,1,Other,train
+heavy breath with fatigue,heavy breath with fatigue,Emotional pain,3,Other,train
+i am having problems seeing things feel like a cloud on my eyes everything is blurry,i am having problems seeing things feel like a cloud on my eyes everything is blurry,Blurry vision,3,Other,train
+i break out on my face very frequently,i break out on my face very frequently,Acne,3,Other,train
+i cant get a girlfriend because of my acne,i cant get a girlfriend because of my acne,Acne,3,Other,train
+i cant hear out of my ear properly i feel like there is something in it causing irritation,i cant hear out of my ear properly i feel like there is something in it causing irritation,Ear ache,2,Other,train
+i cant see the sign i have a blurry vision,i cant see the sign i have a blurry vision,Blurry vision,2,Other,train
+i cant see well,i cant see well,Blurry vision,2,Other,train
+i complain alot with skin allergy,i complain alot with skin allergy,Skin issue,1,Other,train
+i dont know why im constantly sad,i dont know why im constantly sad,Emotional pain,2,Other,train
+i feel a huge emotional pain after i broke up with my girlfriend,i feel a huge emotional pain after i broke up with my girlfriend,Emotional pain,3,Other,train
+i feel deep tingling when i touch acne followed by bad sensation,i feel deep tingling when i touch acne followed by bad sensation,Acne,2,Other,train
+i feel depressed when i see my hair falling out,i feel depressed when i see my hair falling out,Hair falling out,3,Other,train
+i feel emotionally crushed,i feel emotionally crushed,Emotional pain,2,Other,train
+i feel hurt lot of pain in my heart,i feel hurt lot of pain in my heart,Emotional pain,3,Other,train
+i feel like i just cant cope anymore i feel overwhelmed and like i just cant get a break,i feel like i just cant cope anymore i feel overwhelmed and like i just cant get a break,Emotional pain,1,Other,train
+i feel like l fell in hot water,i feel like l fell in hot water,Skin issue,2,Other,train
+i feel pain in my ears with tinnitus,i feel pain in my ears with tinnitus,Ear ache,1,Other,train
+i feel pain in my eyes i can see fog,i feel pain in my eyes i can see fog,Blurry vision,2,Other,train
+i feel pain when i think of her,i feel pain when i think of her,Emotional pain,3,Other,train
+i feel sad,i feel sad,Emotional pain,2,Other,train
+i feel severe itching in the skin with redness,i feel severe itching in the skin with redness,Skin issue,2,Other,train
+i feel suicidal,i feel suicidal,Emotional pain,1,Other,train
+i get an ear ache when it is cold,i get an ear ache when it is cold,Ear ache,1,Other,train
+i get big patches of irritated pimples on my back and they hurt,i get big patches of irritated pimples on my back and they hurt,Acne,1,Other,train
+i get breakouts on my chest with red patches that get more intense when i get hot,i get breakouts on my chest with red patches that get more intense when i get hot,Acne,1,Other,train
+i get clusters of pimples on my face that never go away,i get clusters of pimples on my face that never go away,Acne,2,Other,train
+i get clusters of whiteheads and blackheads on my back,i get clusters of whiteheads and blackheads on my back,Acne,1,Other,train
+i got a divorce last year and i just cant stop dwelling on how to get revenge on my ex husband,i got a divorce last year and i just cant stop dwelling on how to get revenge on my ex husband,Emotional pain,3,Other,train
+i had a cold the last time i travelled by plane and i still have a discomfort in my ears,i had a cold the last time i travelled by plane and i still have a discomfort in my ears,Ear ache,3,Other,train
+i hate my acne,i hate my acne,Acne,1,Other,train
+i have a blurry vision after my head was hit yesterday,i have a blurry vision after my head was hit yesterday,Blurry vision,1,Other,train
+i have a blurry vision and i cant see in the darkness what is the reason doctor,i have a blurry vision and i cant see in the darkness what is the reason doctor,Blurry vision,5,Other,train
+i have a blurry vision since i woke up this morning what could be the reason,i have a blurry vision since i woke up this morning what could be the reason,Blurry vision,2,Other,train
+i have a dry skin,i have a dry skin,Skin issue,1,Other,train
+i have a ear ache when i go to the pool,i have a ear ache when i go to the pool,Ear ache,3,Other,train
+i have a hair shortage,i have a hair shortage,Hair falling out,3,Other,train
+i have a mental suffering,i have a mental suffering,Emotional pain,3,Other,train
+i have a problem in my middle ear made by infection,i have a problem in my middle ear made by infection,Ear ache,2,Other,train
+i have a red rash that is itchy on my skin,i have a red rash that is itchy on my skin,Skin issue,2,Other,train
+i have a sharp pain in my ear,i have a sharp pain in my ear,Ear ache,2,Other,train
+i have acne all over my face,i have acne all over my face,Acne,2,Other,train
+i have an ear ache that wont go away i dont have a cold or headache or any other symptoms just an earache,i have an ear ache that wont go away i dont have a cold or headache or any other symptoms just an earache,Ear ache,2,Other,train
+i have an ear ache when showering,i have an ear ache when showering,Ear ache,1,Other,train
+i have blurry vision after i used a wrong medicine,i have blurry vision after i used a wrong medicine,Blurry vision,2,Other,train
+i have cloudy eyes,i have cloudy eyes,Blurry vision,2,Other,train
+i have dark spots on my skin,i have dark spots on my skin,Skin issue,2,Other,train
+i have disterbance in my emotion,i have disterbance in my emotion,Emotional pain,1,Other,train
+i have eruptions on my face that come and go,i have eruptions on my face that come and go,Acne,7,Other,train
+i have found some issues in my skin and tried to use cream but it doesnt get better,i have found some issues in my skin and tried to use cream but it doesnt get better,Skin issue,1,Other,train
+i have issue with my skin,i have issue with my skin,Skin issue,2,Other,train
+i have pimples in patches along with a lot of redness on my face,i have pimples in patches along with a lot of redness on my face,Acne,2,Other,train
+i have pimples on my back,i have pimples on my back,Acne,1,Other,train
+i have this strange rash on my arm,i have this strange rash on my arm,Skin issue,1,Other,train
+i lose a lot of my hair,i lose a lot of my hair,Hair falling out,1,Other,train
+i never had any acne problem until my last pregnancy when all of a sudden my back got covered in zits,i never had any acne problem until my last pregnancy when all of a sudden my back got covered in zits,Acne,1,Other,train
+i noticed an important decrease in my vision when i try to look at things up close,i noticed an important decrease in my vision when i try to look at things up close,Blurry vision,2,Other,train
+i think theres fluid in my ears,i think theres fluid in my ears,Ear ache,2,Other,train
+i travelled by plane a few days ago and this time during landing my ears remained clogged and painful,i travelled by plane a few days ago and this time during landing my ears remained clogged and painful,Ear ache,2,Other,train
+i tried alot of cream but i still feel the same skin problem,i tried alot of cream but i still feel the same skin problem,Skin issue,1,Other,train
+i tried to put my glasses to see more clear but cant find any change,i tried to put my glasses to see more clear but cant find any change,Blurry vision,1,Other,train
+i was watching tv and suddenly have blurry vision,i was watching tv and suddenly have blurry vision,Blurry vision,4,Other,train
+i wish this excruciating feeling of loss could go away,i wish this excruciating feeling of loss could go away,Emotional pain,1,Other,train
+im having a hard time hearing,im having a hard time hearing,Ear ache,2,Other,train
+im having a hard time reading because the letters are all fuzzy,im having a hard time reading because the letters are all fuzzy,Blurry vision,3,Other,train
+in highschool i had a lot of acne,in highschool i had a lot of acne,Acne,1,Other,train
+is pimples a skin disease,is pimples a skin disease,Acne,1,Other,train
+is there a cure for acne,is there a cure for acne,Acne,2,Other,train
+it started as a tinnitus but today the pain is throbbing and unbearable,it started as a tinnitus but today the pain is throbbing and unbearable,Ear ache,2,Other,train
+itch at front and center of scalp,itch at front and center of scalp,Hair falling out,2,Other,train
+ive been feeling very sad lately,ive been feeling very sad lately,Emotional pain,1,Other,train
+mr hair is falling out just by combing it,mr hair is falling out just by combing it,Hair falling out,2,Other,train
+my acne gets worse when it is hot,my acne gets worse when it is hot,Acne,2,Other,train
+my acne is really embarassing its so read,my acne is really embarassing its so read,Acne,2,Other,train
+my acne itches and oozes,my acne itches and oozes,Acne,1,Other,train
+my chest break out with red pimples and whiteheads,my chest break out with red pimples and whiteheads,Acne,2,Other,train
+my ear hurts and its worse when i swallow my ear is very painful and tylenol hasnt helped,my ear hurts and its worse when i swallow my ear is very painful and tylenol hasnt helped,Ear ache,1,Other,train
+my ear hurts when i touch it,my ear hurts when i touch it,Ear ache,2,Other,train
+my ear is ringing,my ear is ringing,Ear ache,1,Other,train
+my face is all broken out with pimples,my face is all broken out with pimples,Acne,1,Other,train
+my hair falling out,my hair falling out,Hair falling out,1,Other,train
+my hair is coming out in chunks especially when i wash it,my hair is coming out in chunks especially when i wash it,Hair falling out,2,Other,train
+my hair is falling out in bunches,my hair is falling out in bunches,Hair falling out,2,Other,train
+my hair is falling out in huge amount,my hair is falling out in huge amount,Hair falling out,1,Other,train
+my hair is falling without a reason i can see a lot of hair on my working desk,my hair is falling without a reason i can see a lot of hair on my working desk,Hair falling out,3,Other,train
+my left ear is ok but the right one feels like its being stabbed with a nail,my left ear is ok but the right one feels like its being stabbed with a nail,Ear ache,2,Other,train
+my mind feels very sad as if it hurts the way i feel in my head is awful and when i think about my breakup i cry with sadness,my mind feels very sad as if it hurts the way i feel in my head is awful and when i think about my breakup i cry with sadness,Emotional pain,1,Other,train
+my skin is itching,my skin is itching,Skin issue,3,Other,train
+my skin is very dry and peeling,my skin is very dry and peeling,Skin issue,1,Other,train
+red flushes accompanied with itchy,red flushes accompanied with itchy,Skin issue,1,Other,train
+the acne was causing me to feel embarrassed,the acne was causing me to feel embarrassed,Acne,1,Other,train
+there is acne on my face,there is acne on my face,Acne,1,Other,train
+using hair tonic,using hair tonic,Hair falling out,2,Other,train
+when i eat sugar i notice my vision blurs,when i eat sugar i notice my vision blurs,Blurry vision,2,Other,train
+when i get up i see my skin vague,when i get up i see my skin vague,Skin issue,3,Other,train
+when i remember her i feel down,when i remember her i feel down,Emotional pain,1,Other,train
+when i sneeze very hard i feel ear ache,when i sneeze very hard i feel ear ache,Ear ache,1,Other,train
+when i stand up too quick my vision is blurry,when i stand up too quick my vision is blurry,Blurry vision,1,Other,train
+when i think of my parents i feel pain,when i think of my parents i feel pain,Emotional pain,2,Other,train
+when i tried to take care if my hair i found that it is falling out,when i tried to take care if my hair i found that it is falling out,Hair falling out,1,Other,train
+when i was washing my hair it was falling out heavily,when i was washing my hair it was falling out heavily,Hair falling out,1,Other,train
+when my grand father died i felt a hard emotional pain,when my grand father died i felt a hard emotional pain,Emotional pain,1,Other,train
+after an hard working day i have foot ache,after an hard working day i have foot ache,Foot ache,1,Pain or injury,train
+after playing football i have muscle pain with my both legs,after playing football i have muscle pain with my both legs,Muscle pain,1,Pain or injury,train
+after playing tennis i had a powerful sensation close to my neck,after playing tennis i had a powerful sensation close to my neck,Shoulder pain,2,Pain or injury,train
+anytime i play tennis i feel a shoulder pain,anytime i play tennis i feel a shoulder pain,Shoulder pain,1,Pain or injury,train
+dont cry,dont cry,Joint pain,1,Pain or injury,train
+feel like something is being jabbed into my joints,feel like something is being jabbed into my joints,Joint pain,1,Pain or injury,train
+feels like there are pins and needles sticking in my joints,feels like there are pins and needles sticking in my joints,Joint pain,2,Pain or injury,train
+glass broken and wound my leg badly the wound is so wide,glass broken and wound my leg badly the wound is so wide,Open wound,3,Pain or injury,train
+had i stepped on a needle it wouldnt have hurt so much like this damned spur in my heel,had i stepped on a needle it wouldnt have hurt so much like this damned spur in my heel,Foot ache,2,Pain or injury,train
+having difficulty moving my knee,having difficulty moving my knee,Knee pain,2,Pain or injury,train
+he was discovered to have an open wound,he was discovered to have an open wound,Open wound,3,Pain or injury,train
+his infected wound was beginning to rot,his infected wound was beginning to rot,Infected wound,3,Pain or injury,train
+i broke my ankle while doing rock climbing in the carpathians,i broke my ankle while doing rock climbing in the carpathians,Injury from sports,1,Pain or injury,train
+i cant move my head up and down,i cant move my head up and down,Neck pain,2,Pain or injury,train
+i cant move my leg there is pain in the joint,i cant move my leg there is pain in the joint,Joint pain,1,Pain or injury,train
+i cant stand up or sit down i have a pain in my back that annoys me,i cant stand up or sit down i have a pain in my back that annoys me,Back pain,2,Pain or injury,train
+i chopped off the tip of my finger while i was cutting some cardboard and i cannot stop the bleeding,i chopped off the tip of my finger while i was cutting some cardboard and i cannot stop the bleeding,Open wound,1,Pain or injury,train
+i could not exercise because of my knee pain,i could not exercise because of my knee pain,Knee pain,3,Pain or injury,train
+i cut my foot at the pool and it breaks open every day when i walk on it,i cut my foot at the pool and it breaks open every day when i walk on it,Open wound,2,Pain or injury,train
+i cut my hand a couple of days ago and although i didnt think i needed it stitches it hasnt closed up,i cut my hand a couple of days ago and although i didnt think i needed it stitches it hasnt closed up,Open wound,2,Pain or injury,train
+i cut myself and im bleeding,i cut myself and im bleeding,Open wound,1,Pain or injury,train
+i feel a clicking sensation in my knee each time i step,i feel a clicking sensation in my knee each time i step,Joint pain,2,Pain or injury,train
+i feel a great amount of pressure on the sides of my neck,i feel a great amount of pressure on the sides of my neck,Shoulder pain,1,Pain or injury,train
+i feel a great pain in my shoulder joint and it does not go away,i feel a great pain in my shoulder joint and it does not go away,Joint pain,1,Pain or injury,train
+i feel a lot of pain in the joints,i feel a lot of pain in the joints,Joint pain,2,Pain or injury,train
+i feel a pain in my back,i feel a pain in my back,Back pain,2,Pain or injury,train
+i feel a pain in my neck,i feel a pain in my neck,Neck pain,3,Pain or injury,train
+i feel great pain in my feet after playing one of the sports games,i feel great pain in my feet after playing one of the sports games,Injury from sports,1,Pain or injury,train
+i feel like i went to an acupunctures practice and had needles in my shoulder,i feel like i went to an acupunctures practice and had needles in my shoulder,Shoulder pain,3,Pain or injury,train
+i feel muscle pain every time i make an extra effort,i feel muscle pain every time i make an extra effort,Muscle pain,4,Pain or injury,train
+i feel pain in my foot,i feel pain in my foot,Foot ache,1,Pain or injury,train
+i feel pain in my joint after an injury in the last football match i played,i feel pain in my joint after an injury in the last football match i played,Joint pain,2,Pain or injury,train
+i feel pain in my knee,i feel pain in my knee,Knee pain,2,Pain or injury,train
+i feel pain in my legs muscles after i ran yesterday i took some pain killers but it doesnt help,i feel pain in my legs muscles after i ran yesterday i took some pain killers but it doesnt help,Muscle pain,1,Pain or injury,train
+i feel pain in my neck,i feel pain in my neck,Neck pain,2,Pain or injury,train
+i feel pain in my neck while im working,i feel pain in my neck while im working,Neck pain,2,Pain or injury,train
+i feel pain in my right shoulder after the tennis match,i feel pain in my right shoulder after the tennis match,Injury from sports,3,Pain or injury,train
+i feel pain in my shoulders when i write on the keyboard,i feel pain in my shoulders when i write on the keyboard,Shoulder pain,1,Pain or injury,train
+i feel pain in the knee,i feel pain in the knee,Knee pain,2,Pain or injury,train
+i feel pain in the knee when walking,i feel pain in the knee when walking,Knee pain,2,Pain or injury,train
+i feel shoulder pain at intervals of time,i feel shoulder pain at intervals of time,Shoulder pain,1,Pain or injury,train
+i feel strong pain in my knee after it was hit during the football match,i feel strong pain in my knee after it was hit during the football match,Injury from sports,1,Pain or injury,train
+i feel that is great pain in my left shoulder,i feel that is great pain in my left shoulder,Shoulder pain,2,Pain or injury,train
+i fell a stiffness in my elbows and shoulders,i fell a stiffness in my elbows and shoulders,Joint pain,3,Pain or injury,train
+i fell off my bike and since then i had hard knee pain,i fell off my bike and since then i had hard knee pain,Knee pain,1,Pain or injury,train
+i fell through a window while i was cleaning it and i have a shard of glass stuck in my left eye i think it is pretty serious please help,i fell through a window while i was cleaning it and i have a shard of glass stuck in my left eye i think it is pretty serious please help,Open wound,2,Pain or injury,train
+i get a knee pain when i walk a lot,i get a knee pain when i walk a lot,Knee pain,4,Pain or injury,train
+i get i joint pain when i try to bend my leg or my arm,i get i joint pain when i try to bend my leg or my arm,Joint pain,1,Pain or injury,train
+i got injured exercising,i got injured exercising,Injury from sports,7,Pain or injury,train
+i had a collision while playing soccer my knee buckled and now its unstable,i had a collision while playing soccer my knee buckled and now its unstable,Injury from sports,2,Pain or injury,train
+i had a cut that was stitched together but it is not healing it is oozing green puss and burns,i had a cut that was stitched together but it is not healing it is oozing green puss and burns,Infected wound,1,Pain or injury,train
+i had a pain in my knee when i was swimming,i had a pain in my knee when i was swimming,Knee pain,2,Pain or injury,train
+i had alot of exercise yesterday so i feel sharp muscle pains,i had alot of exercise yesterday so i feel sharp muscle pains,Muscle pain,2,Pain or injury,train
+i had an accident and my wound was open when i arrived to hospital,i had an accident and my wound was open when i arrived to hospital,Open wound,4,Pain or injury,train
+i have a back pain since i fell on the floor,i have a back pain since i fell on the floor,Back pain,1,Pain or injury,train
+i have a back pain since i turned years old,i have a back pain since i turned years old,Back pain,2,Pain or injury,train
+i have a break in the skin between my thumb and index finger and it will not close,i have a break in the skin between my thumb and index finger and it will not close,Open wound,1,Pain or injury,train
+i have a break in the skin inside one of my nostrils that has become infected and is now filled with pus,i have a break in the skin inside one of my nostrils that has become infected and is now filled with pus,Infected wound,1,Pain or injury,train
+i have a cut that has become red and oozes puss,i have a cut that has become red and oozes puss,Infected wound,1,Pain or injury,train
+i have a cut that is red and swollen,i have a cut that is red and swollen,Infected wound,2,Pain or injury,train
+i have a dull ache in my lower back which makes it difficult to move,i have a dull ache in my lower back which makes it difficult to move,Back pain,2,Pain or injury,train
+i have a feeling like my whole body is complaining,i have a feeling like my whole body is complaining,Joint pain,2,Pain or injury,train
+i have a foot ache although i dont walk a lot,i have a foot ache although i dont walk a lot,Foot ache,3,Pain or injury,train
+i have a foot ache in winter or when it feels cold why,i have a foot ache in winter or when it feels cold why,Foot ache,2,Pain or injury,train
+i have a hard muscle pain since i went to the gym,i have a hard muscle pain since i went to the gym,Muscle pain,6,Pain or injury,train
+i have a neck pain when i sit infront of my laptop,i have a neck pain when i sit infront of my laptop,Neck pain,3,Pain or injury,train
+i have a pain in my joint,i have a pain in my joint,Joint pain,1,Pain or injury,train
+i have a pain in my trapes,i have a pain in my trapes,Muscle pain,2,Pain or injury,train
+i have a painful cramp in my feet,i have a painful cramp in my feet,Foot ache,3,Pain or injury,train
+i have a powerful pain inside my neck,i have a powerful pain inside my neck,Neck pain,1,Pain or injury,train
+i have a problem in my back i cannot extend it,i have a problem in my back i cannot extend it,Back pain,2,Pain or injury,train
+i have a sharp pain in my neck,i have a sharp pain in my neck,Neck pain,3,Pain or injury,train
+i have a split on my thumb that will not heal,i have a split on my thumb that will not heal,Open wound,2,Pain or injury,train
+i have a strong shoulder pain,i have a strong shoulder pain,Shoulder pain,1,Pain or injury,train
+i have a throbbing in my joints,i have a throbbing in my joints,Joint pain,6,Pain or injury,train
+i have cut my finger because of playing football and i have to apply pain relief cream but it does not help,i have cut my finger because of playing football and i have to apply pain relief cream but it does not help,Injury from sports,1,Pain or injury,train
+i have injured myself during the soccer match,i have injured myself during the soccer match,Injury from sports,3,Pain or injury,train
+i have muscle pain at my left leg,i have muscle pain at my left leg,Muscle pain,2,Pain or injury,train
+i have severe shoulder pain,i have severe shoulder pain,Shoulder pain,2,Pain or injury,train
+i have shoulder pain after doing any home work,i have shoulder pain after doing any home work,Shoulder pain,1,Pain or injury,train
+i have shoulder pain when i try to carry my groceries,i have shoulder pain when i try to carry my groceries,Shoulder pain,3,Pain or injury,train
+i have some pain when im walking around my knees,i have some pain when im walking around my knees,Joint pain,1,Pain or injury,train
+i have throbing in my shoulder,i have throbing in my shoulder,Shoulder pain,3,Pain or injury,train
+i have tried to make massage on my foot but they still pain me,i have tried to make massage on my foot but they still pain me,Foot ache,2,Pain or injury,train
+i hit my head at the basketball game could i have a concussion,i hit my head at the basketball game could i have a concussion,Injury from sports,2,Pain or injury,train
+i hit the ground when trying to shoot a basketball,i hit the ground when trying to shoot a basketball,Injury from sports,1,Pain or injury,train
+i hve cut my finger because of playing football and i to apply pain relief cream but it does not help,i hve cut my finger because of playing football and i to apply pain relief cream but it does not help,Injury from sports,2,Pain or injury,train
+i love to walk and be outside but the bottoms of my feet get sore so quickly,i love to walk and be outside but the bottoms of my feet get sore so quickly,Foot ache,1,Pain or injury,train
+i need a kind of cream wich make my muscles more relaxed,i need a kind of cream wich make my muscles more relaxed,Muscle pain,1,Pain or injury,train
+i sliced myself deeply with a knife while i was cooking,i sliced myself deeply with a knife while i was cooking,Open wound,2,Pain or injury,train
+i started taking swimming lessons and i guess i swallowed too much water through my nose because this sinusitis is killing me now,i started taking swimming lessons and i guess i swallowed too much water through my nose because this sinusitis is killing me now,Injury from sports,6,Pain or injury,train
+i stopped sports because i get injury from sports,i stopped sports because i get injury from sports,Injury from sports,2,Pain or injury,train
+i suffered a deep wound in my hand and i can not stop the bleeding,i suffered a deep wound in my hand and i can not stop the bleeding,Infected wound,1,Pain or injury,train
+i think i overdid it when i carried all that lumber from the yard my lower back is killing me,i think i overdid it when i carried all that lumber from the yard my lower back is killing me,Back pain,1,Pain or injury,train
+i think my wound is infected,i think my wound is infected,Infected wound,1,Pain or injury,train
+i think theres something wrong with my wound it does not seem to heal like it should,i think theres something wrong with my wound it does not seem to heal like it should,Infected wound,1,Pain or injury,train
+i toppled over while jumping to catch the ball,i toppled over while jumping to catch the ball,Injury from sports,1,Pain or injury,train
+i used alot of pain killer to get better but i still feel the same back pain,i used alot of pain killer to get better but i still feel the same back pain,Back pain,2,Pain or injury,train
+i wake up with a stiff neck every morning massage helps but then a couple of days later its back again,i wake up with a stiff neck every morning massage helps but then a couple of days later its back again,Neck pain,1,Pain or injury,train
+i was injured during football match i was diagnosed with cruciate ligament,i was injured during football match i was diagnosed with cruciate ligament,Injury from sports,1,Pain or injury,train
+i was kicked in the head playing soccer last night,i was kicked in the head playing soccer last night,Injury from sports,2,Pain or injury,train
+i was playing basketball yesterday i have sprained ankle,i was playing basketball yesterday i have sprained ankle,Injury from sports,3,Pain or injury,train
+i was playing football and injuried with joint pain,i was playing football and injuried with joint pain,Joint pain,2,Pain or injury,train
+i was very active in sports but now my body is feeling pain,i was very active in sports but now my body is feeling pain,Injury from sports,1,Pain or injury,train
+im injured i cant play sports,im injured i cant play sports,Injury from sports,2,Pain or injury,train
+im not feeling good i get infection wound,im not feeling good i get infection wound,Infected wound,1,Pain or injury,train
+it feels like someone stuck a knife into my shoulder,it feels like someone stuck a knife into my shoulder,Shoulder pain,1,Pain or injury,train
+it hurts when i bent my arm,it hurts when i bent my arm,Joint pain,1,Pain or injury,train
+it hurts when i raise my arm up,it hurts when i raise my arm up,Shoulder pain,1,Pain or injury,train
+longitudinal burning line across back with hard respiratory movements,longitudinal burning line across back with hard respiratory movements,Back pain,2,Pain or injury,train
+my abdominal muscles have great pain since i was at gym,my abdominal muscles have great pain since i was at gym,Muscle pain,2,Pain or injury,train
+my ankle joint throbs when i put pressure on my foot,my ankle joint throbs when i put pressure on my foot,Joint pain,2,Pain or injury,train
+my back hurts a lot when i bend,my back hurts a lot when i bend,Back pain,2,Pain or injury,train
+my back hurts me a lot,my back hurts me a lot,Back pain,1,Pain or injury,train
+my back hurts me and i cant bend it or walk,my back hurts me and i cant bend it or walk,Back pain,2,Pain or injury,train
+my back hurts so much i cant bend down to tie my shoelaces,my back hurts so much i cant bend down to tie my shoelaces,Back pain,3,Pain or injury,train
+my back is hurting so much,my back is hurting so much,Back pain,1,Pain or injury,train
+my biceps started aching after i went to the gym,my biceps started aching after i went to the gym,Muscle pain,2,Pain or injury,train
+my calves feel like they are tight as knots and are throbbing,my calves feel like they are tight as knots and are throbbing,Muscle pain,2,Pain or injury,train
+my daughter had her eyebrows threaded and it pulled an opening of skin in one of her brows that is now puffy and oozing,my daughter had her eyebrows threaded and it pulled an opening of skin in one of her brows that is now puffy and oozing,Infected wound,6,Pain or injury,train
+my foot hurts and i cant turn it maybe its broken,my foot hurts and i cant turn it maybe its broken,Foot ache,2,Pain or injury,train
+my foot is hurting so much,my foot is hurting so much,Foot ache,1,Pain or injury,train
+my infected wound caused a fever,my infected wound caused a fever,Infected wound,1,Pain or injury,train
+my joints ache whenever it is cold,my joints ache whenever it is cold,Joint pain,1,Pain or injury,train
+my joints feel swollen,my joints feel swollen,Joint pain,1,Pain or injury,train
+my kee is swallowing which indicates i have an infected wound,my kee is swallowing which indicates i have an infected wound,Infected wound,1,Pain or injury,train
+my knee feels weak and it gave way the other day at the top of the stairs luckily there was a rail to hold on to,my knee feels weak and it gave way the other day at the top of the stairs luckily there was a rail to hold on to,Knee pain,2,Pain or injury,train
+my knee hurts when i play squash,my knee hurts when i play squash,Knee pain,1,Pain or injury,train
+my knee hurts when i walk,my knee hurts when i walk,Knee pain,1,Pain or injury,train
+my knee is hurting so badly,my knee is hurting so badly,Joint pain,3,Pain or injury,train
+my kneecap feels like it is grating bone on bone when i walk,my kneecap feels like it is grating bone on bone when i walk,Knee pain,3,Pain or injury,train
+my knees hurt so bad to walk that i stay sitting more than i should,my knees hurt so bad to walk that i stay sitting more than i should,Knee pain,3,Pain or injury,train
+my knees seem to grind as i go up or down stairs,my knees seem to grind as i go up or down stairs,Knee pain,1,Pain or injury,train
+my muscle in my shoulder burns when i move my arm,my muscle in my shoulder burns when i move my arm,Muscle pain,1,Pain or injury,train
+my neck feels stiff,my neck feels stiff,Neck pain,2,Pain or injury,train
+my neck has been sore since the accident,my neck has been sore since the accident,Neck pain,2,Pain or injury,train
+my neck hurts me and i cant stand with this pain,my neck hurts me and i cant stand with this pain,Neck pain,3,Pain or injury,train
+my neck is annoying me i cant sleep bacause of it,my neck is annoying me i cant sleep bacause of it,Neck pain,6,Pain or injury,train
+my right shoulder clicks when i move my arm,my right shoulder clicks when i move my arm,Shoulder pain,2,Pain or injury,train
+my shoulder aches when i try to lift five pounds,my shoulder aches when i try to lift five pounds,Shoulder pain,2,Pain or injury,train
+my shoulder has agreat pain,my shoulder has agreat pain,Shoulder pain,4,Pain or injury,train
+my shoulder hurts me so much,my shoulder hurts me so much,Shoulder pain,3,Pain or injury,train
+my shoulder is hurting me,my shoulder is hurting me,Shoulder pain,1,Pain or injury,train
+my shoulder muscle hurts when i try to reach up,my shoulder muscle hurts when i try to reach up,Muscle pain,1,Pain or injury,train
+my son got a tattoo several weeks ago and the skin around it is raised and hot and it looks infected,my son got a tattoo several weeks ago and the skin around it is raised and hot and it looks infected,Infected wound,1,Pain or injury,train
+my son had a root canal and the dentist accidentally cut the inside of his cheek and now it will not heal,my son had a root canal and the dentist accidentally cut the inside of his cheek and now it will not heal,Infected wound,2,Pain or injury,train
+my son had his lip pierced and it is swollen and the skin inside on his lip is grey and looks infected,my son had his lip pierced and it is swollen and the skin inside on his lip is grey and looks infected,Infected wound,3,Pain or injury,train
+my son nicked his neck with an old razor and that spot has become inflamed and looks like it is infected,my son nicked his neck with an old razor and that spot has become inflamed and looks like it is infected,Infected wound,1,Pain or injury,train
+my throught is so sore,my throught is so sore,Neck pain,2,Pain or injury,train
+my upper back has been sore for a week,my upper back has been sore for a week,Back pain,2,Pain or injury,train
+my wound opened up again,my wound opened up again,Open wound,2,Pain or injury,train
+my wound was infected when i was planting some flowers in my garden,my wound was infected when i was planting some flowers in my garden,Infected wound,2,Pain or injury,train
+redness swelling and difficulty walking,redness swelling and difficulty walking,Knee pain,2,Pain or injury,train
+surgical wound infections,surgical wound infections,Infected wound,3,Pain or injury,train
+the joints in my fingers are painful in the morning,the joints in my fingers are painful in the morning,Joint pain,2,Pain or injury,train
+the nerves were so damaged during the operation on my ankle that i cannot stand being touched on the scar,the nerves were so damaged during the operation on my ankle that i cannot stand being touched on the scar,Foot ache,2,Pain or injury,train
+the pain feels like its right below the skin,the pain feels like its right below the skin,Muscle pain,2,Pain or injury,train
+there feels like a swollen knot at my shoulderblade with pain shooting from that,there feels like a swollen knot at my shoulderblade with pain shooting from that,Shoulder pain,1,Pain or injury,train
+there is a sharp pain in my bicep,there is a sharp pain in my bicep,Muscle pain,2,Pain or injury,train
+there is a sharp pain in my bicep i have tried to apply pain relief cream but it does not help,there is a sharp pain in my bicep i have tried to apply pain relief cream but it does not help,Muscle pain,4,Pain or injury,train
+there is a tingling sensation in my neck,there is a tingling sensation in my neck,Neck pain,2,Pain or injury,train
+there is an injured person,there is an injured person,Infected wound,1,Pain or injury,train
+there is pain in my joints i can not bear pain,there is pain in my joints i can not bear pain,Joint pain,1,Pain or injury,train
+there is so much pain when i move my arm,there is so much pain when i move my arm,Shoulder pain,1,Pain or injury,train
+there pain in my foot,there pain in my foot,Foot ache,3,Pain or injury,train
+theres swelling in my neck and it hurts,theres swelling in my neck and it hurts,Neck pain,1,Pain or injury,train
+this long scar on my left buttock is from falling off my mountain bike,this long scar on my left buttock is from falling off my mountain bike,Injury from sports,3,Pain or injury,train
+when i bend over i get a shooting pain down my back,when i bend over i get a shooting pain down my back,Back pain,4,Pain or injury,train
+when i do hard exercises i feel great pain in my muscles,when i do hard exercises i feel great pain in my muscles,Muscle pain,2,Pain or injury,train
+when i extend my leg there is pain in knee joint,when i extend my leg there is pain in knee joint,Joint pain,2,Pain or injury,train
+when i lift my arms up i have a soreness in my shoulders,when i lift my arms up i have a soreness in my shoulders,Shoulder pain,1,Pain or injury,train
+when i move my shoulder its like lightning is being sent through my shoulder,when i move my shoulder its like lightning is being sent through my shoulder,Shoulder pain,2,Pain or injury,train
+when i move on my shoulder pain shoots down my arm,when i move on my shoulder pain shoots down my arm,Shoulder pain,2,Pain or injury,train
+when i play football i have muscle pain,when i play football i have muscle pain,Muscle pain,3,Pain or injury,train
+when i played football i dislocated my shoulder,when i played football i dislocated my shoulder,Injury from sports,2,Pain or injury,train
+when i raise my hand i feel pain in my shoulder,when i raise my hand i feel pain in my shoulder,Shoulder pain,6,Pain or injury,train
+when i wake up in the morning i feel a soreness in my body,when i wake up in the morning i feel a soreness in my body,Muscle pain,1,Pain or injury,train
+when i walk up a flight of stairs my right knee hurts,when i walk up a flight of stairs my right knee hurts,Knee pain,1,Pain or injury,train
+when i was young i had an injury from sports in my knee,when i was young i had an injury from sports in my knee,Injury from sports,2,Pain or injury,train
+when im doing sport i have pain under my skin,when im doing sport i have pain under my skin,Muscle pain,2,Pain or injury,train
+yesterday i had a shouder pain,yesterday i had a shouder pain,Shoulder pain,4,Pain or injury,train
+you wont believe me but this infected wound on my hand is from a paper cut i didnt take seriously,you wont believe me but this infected wound on my hand is from a paper cut i didnt take seriously,Infected wound,1,Pain or injury,train
+after eating i have burning sensation inside of me,after eating i have burning sensation inside of me,Stomach ache,1,Stomach pain,train
+chronic bowel pain,chronic bowel pain,Internal pain,1,Stomach pain,train
+discomfort or pain that is felt at some point along the front of the body between the neck and upper abdomen,discomfort or pain that is felt at some point along the front of the body between the neck and upper abdomen,Internal pain,2,Stomach pain,train
+i always feel like i have menstrual pains even if i dont have my period,i always feel like i have menstrual pains even if i dont have my period,Internal pain,1,Stomach pain,train
+i cant stand with this horrible feeling in my stomach,i cant stand with this horrible feeling in my stomach,Stomach ache,3,Stomach pain,train
+i feel a burning sensation in my guts about hours after each meal,i feel a burning sensation in my guts about hours after each meal,Stomach ache,5,Stomach pain,train
+i feel a sharp pain in the stomach after eating,i feel a sharp pain in the stomach after eating,Stomach ache,2,Stomach pain,train
+i feel pain in my body,i feel pain in my body,Internal pain,2,Stomach pain,train
+i feel pain in my stomach,i feel pain in my stomach,Stomach ache,3,Stomach pain,train
+i had a sharp pain in my stomach,i had a sharp pain in my stomach,Stomach ache,1,Stomach pain,train
+i had internal pain and gases when i ate indian spicy food yesterday,i had internal pain and gases when i ate indian spicy food yesterday,Internal pain,1,Stomach pain,train
+i have a great stomach ache and i cant eat any thing,i have a great stomach ache and i cant eat any thing,Stomach ache,7,Stomach pain,train
+i have a pain in my stomach,i have a pain in my stomach,Internal pain,6,Stomach pain,train
+i have a pain that radiates up from my right hip to my rib cage it is at its worst when i urinate,i have a pain that radiates up from my right hip to my rib cage it is at its worst when i urinate,Internal pain,2,Stomach pain,train
+i have a sharp pain in my abdomen,i have a sharp pain in my abdomen,Internal pain,2,Stomach pain,train
+i have an indigestion,i have an indigestion,Stomach ache,1,Stomach pain,train
+i have an internal pain i cannot describe,i have an internal pain i cannot describe,Internal pain,2,Stomach pain,train
+i have general discomfort in my torso,i have general discomfort in my torso,Internal pain,1,Stomach pain,train
+i have internal pain whenever i come down with a cold,i have internal pain whenever i come down with a cold,Internal pain,2,Stomach pain,train
+i have pain but i cant specify place,i have pain but i cant specify place,Internal pain,2,Stomach pain,train
+i have pain in my stomach,i have pain in my stomach,Stomach ache,1,Stomach pain,train
+i made lots and lots of analysis to know the main reason for my stomach ache,i made lots and lots of analysis to know the main reason for my stomach ache,Stomach ache,1,Stomach pain,train
+i often get a stomach ache after i eat i havent been able to pinpoint which foods might be the trigger,i often get a stomach ache after i eat i havent been able to pinpoint which foods might be the trigger,Stomach ache,2,Stomach pain,train
+im feeling nauseous,im feeling nauseous,Stomach ache,1,Stomach pain,train
+my chest hurts when i smoke,my chest hurts when i smoke,Internal pain,3,Stomach pain,train
+my left side aches much,my left side aches much,Internal pain,3,Stomach pain,train
+my stomach aches after i drink any soda drink why,my stomach aches after i drink any soda drink why,Stomach ache,2,Stomach pain,train
+my stomach aches when i eat hot food why,my stomach aches when i eat hot food why,Stomach ache,1,Stomach pain,train
+my stomach has been sore since yesterday,my stomach has been sore since yesterday,Stomach ache,1,Stomach pain,train
+the severe pain in the stomach i feel,the severe pain in the stomach i feel,Stomach ache,3,Stomach pain,train
+there is an extreme pressure below my belly button at the right which i feel every time i go out for a jog,there is an extreme pressure below my belly button at the right which i feel every time i go out for a jog,Internal pain,1,Stomach pain,train
+whats the symptoms of appendicitis,whats the symptoms of appendicitis,Internal pain,1,Stomach pain,train
+when get up i found that i have a stomach ache and i tried to take medecine but my stomach still hurting me,when get up i found that i have a stomach ache and i tried to take medecine but my stomach still hurting me,Stomach ache,1,Stomach pain,train
+when i eat i feel my stomach hurts,when i eat i feel my stomach hurts,Stomach ache,1,Stomach pain,train
+i can hardly breathe,i can hardly breathe,Hard to breath,2,Breathing difficulty,val
+i have a problem in the expiration because i have abronchial asthma,i have a problem in the expiration because i have abronchial asthma,Hard to breath,1,Breathing difficulty,val
+i have difficulty in breathing in crowded places,i have difficulty in breathing in crowded places,Hard to breath,3,Breathing difficulty,val
+it is hard to breath when i am in the underground metro station why,it is hard to breath when i am in the underground metro station why,Hard to breath,2,Breathing difficulty,val
+my chest hurts when i go to take a breath,my chest hurts when i go to take a breath,Hard to breath,2,Breathing difficulty,val
+my child has cough all night she cant sleep,my child has cough all night she cant sleep,Cough,2,Breathing difficulty,val
+my heart is pumping fast and im having a hard time to breath,my heart is pumping fast and im having a hard time to breath,Hard to breath,1,Breathing difficulty,val
+i feel pain in my heart when i wake up,i feel pain in my heart when i wake up,Heart hurts,3,Chest or heart pain,val
+i have pain in my chest that saddens me,i have pain in my chest that saddens me,Heart hurts,2,Chest or heart pain,val
+my heart is beating fast and it scares me,my heart is beating fast and it scares me,Heart hurts,1,Chest or heart pain,val
+the crushing sensation on my heart leaves me breathless,the crushing sensation on my heart leaves me breathless,Heart hurts,2,Chest or heart pain,val
+i dont have the energy to do the things that i used to,i dont have the energy to do the things that i used to,Body feels weak,2,Dizziness or weakness,val
+i feel cold although we are in summer,i feel cold although we are in summer,Feeling cold,3,Dizziness or weakness,val
+i feel dizzy whenever i stand up,i feel dizzy whenever i stand up,Feeling dizzy,1,Dizziness or weakness,val
+i feel lightheaded,i feel lightheaded,Feeling dizzy,1,Dizziness or weakness,val
+i feel lightheaded when i stand up,i feel lightheaded when i stand up,Feeling dizzy,2,Dizziness or weakness,val
+i feel weak,i feel weak,Body feels weak,2,Dizziness or weakness,val
+i have the impression of having no strength in my body,i have the impression of having no strength in my body,Body feels weak,1,Dizziness or weakness,val
+i was diagnosed with bdeficiency anemia which explains why i always felt cold,i was diagnosed with bdeficiency anemia which explains why i always felt cold,Feeling cold,2,Dizziness or weakness,val
+its hard to stand up and im moving very slowly,its hard to stand up and im moving very slowly,Body feels weak,1,Dizziness or weakness,val
+ive always been very active but now i just dont have the strength or energy to go for even a short walk,ive always been very active but now i just dont have the strength or energy to go for even a short walk,Body feels weak,2,Dizziness or weakness,val
+my body feels weak after my first day in the gym why,my body feels weak after my first day in the gym why,Body feels weak,1,Dizziness or weakness,val
+i feel a great amount of pressure of my head,i feel a great amount of pressure of my head,Head ache,1,Headache,val
+i have a dull ache in my head,i have a dull ache in my head,Head ache,3,Headache,val
+i have a migrain and i took panadol but it doesnt help,i have a migrain and i took panadol but it doesnt help,Head ache,2,Headache,val
+my head ache since i woke up this morning,my head ache since i woke up this morning,Head ache,1,Headache,val
+even though im an adult my face keeps breaking out in pimples,even though im an adult my face keeps breaking out in pimples,Acne,2,Other,val
+i feel pain when parting loved ones,i feel pain when parting loved ones,Emotional pain,1,Other,val
+i feel really sad all the time,i feel really sad all the time,Emotional pain,2,Other,val
+i got acne when i ate chili,i got acne when i ate chili,Acne,7,Other,val
+i have a blurry vision during my swimming training in the pool why,i have a blurry vision during my swimming training in the pool why,Blurry vision,2,Other,val
+i have a rash and it itches very bad,i have a rash and it itches very bad,Skin issue,2,Other,val
+i have acne in my face and other problems in my derma like itching,i have acne in my face and other problems in my derma like itching,Skin issue,1,Other,val
+i notice a lot more hair coming out than usual when i brush my hair,i notice a lot more hair coming out than usual when i brush my hair,Hair falling out,1,Other,val
+im not hearing well i have problem with my ear,im not hearing well i have problem with my ear,Ear ache,2,Other,val
+my chest acne breaks out and never clears up,my chest acne breaks out and never clears up,Acne,3,Other,val
+my hair always falls out and i have lost a lot of hair lately,my hair always falls out and i have lost a lot of hair lately,Hair falling out,2,Other,val
+my hair is falling out after i take a shower,my hair is falling out after i take a shower,Hair falling out,4,Other,val
+my hair is falling when i am combing it,my hair is falling when i am combing it,Hair falling out,1,Other,val
+my skin is itchy and inflamed,my skin is itchy and inflamed,Skin issue,1,Other,val
+something dark is there on my arm,something dark is there on my arm,Skin issue,2,Other,val
+sometimes when it is cold outside my face hurts especially around the pimples that are ready to pop,sometimes when it is cold outside my face hurts especially around the pimples that are ready to pop,Acne,5,Other,val
+sterilizer for the eye,sterilizer for the eye,Blurry vision,2,Other,val
+the pain in my ear is unbearable,the pain in my ear is unbearable,Ear ache,2,Other,val
+there are lots of hairs on my pillow in the morning,there are lots of hairs on my pillow in the morning,Hair falling out,2,Other,val
+there are some pimples on my face that bother me a lot,there are some pimples on my face that bother me a lot,Acne,3,Other,val
+when i brush my hair i notice big clumps of hair coming out in the brush,when i brush my hair i notice big clumps of hair coming out in the brush,Hair falling out,1,Other,val
+when im driving my eyes see in double,when im driving my eyes see in double,Blurry vision,2,Other,val
+annoyance starts suddenly often after an injury or exercise,annoyance starts suddenly often after an injury or exercise,Knee pain,2,Pain or injury,val
+chronic bone disease at the level of the doubles of the lower estremidades,chronic bone disease at the level of the doubles of the lower estremidades,Knee pain,3,Pain or injury,val
+every time i look to left i feel a sharp pain in my neck,every time i look to left i feel a sharp pain in my neck,Neck pain,2,Pain or injury,val
+i cant really jump on my left foot because my triple fracture of the ankle left me with neverending pains,i cant really jump on my left foot because my triple fracture of the ankle left me with neverending pains,Foot ache,1,Pain or injury,val
+i cant rotate my neck,i cant rotate my neck,Neck pain,2,Pain or injury,val
+i cant walk because i have a great foot ache,i cant walk because i have a great foot ache,Foot ache,1,Pain or injury,val
+i cant walk my knee hurts me,i cant walk my knee hurts me,Knee pain,2,Pain or injury,val
+i complain alot with my neck pain and i really need to be better,i complain alot with my neck pain and i really need to be better,Neck pain,1,Pain or injury,val
+i cut my finger opening a can it wont stop bleeding and the wound is gaping and open,i cut my finger opening a can it wont stop bleeding and the wound is gaping and open,Open wound,1,Pain or injury,val
+i dont have full range of motion with my arms,i dont have full range of motion with my arms,Shoulder pain,4,Pain or injury,val
+i feel a burning sensation in my shoulder muscle,i feel a burning sensation in my shoulder muscle,Muscle pain,3,Pain or injury,val
+i feel a sharp pain in my ankle joint when i stand,i feel a sharp pain in my ankle joint when i stand,Joint pain,1,Pain or injury,val
+i feel joint pain every time i move,i feel joint pain every time i move,Joint pain,2,Pain or injury,val
+i feel pain in my back,i feel pain in my back,Back pain,3,Pain or injury,val
+i feel pain in my neck after waking up,i feel pain in my neck after waking up,Neck pain,1,Pain or injury,val
+i feel pain in the lower back,i feel pain in the lower back,Back pain,3,Pain or injury,val
+i have a cut on my foot that became infected from using the showers at the gym,i have a cut on my foot that became infected from using the showers at the gym,Infected wound,2,Pain or injury,val
+i have a lot of knee pain whenever i go running,i have a lot of knee pain whenever i go running,Knee pain,1,Pain or injury,val
+i have a pain in my elbow joint,i have a pain in my elbow joint,Joint pain,2,Pain or injury,val
+i have an open wound in my arm,i have an open wound in my arm,Open wound,3,Pain or injury,val
+i hit myself and the would doesnt want to heal,i hit myself and the would doesnt want to heal,Open wound,1,Pain or injury,val
+i was playing soccer and i twisted my ankle,i was playing soccer and i twisted my ankle,Injury from sports,2,Pain or injury,val
+is my cut infected or just healing,is my cut infected or just healing,Infected wound,2,Pain or injury,val
+my ankle is hurting me,my ankle is hurting me,Joint pain,2,Pain or injury,val
+my grandson cut his foot on a seashell in the ocean and now the foot is turning gray and is puffy,my grandson cut his foot on a seashell in the ocean and now the foot is turning gray and is puffy,Infected wound,1,Pain or injury,val
+my husband has a spot on his lip that he though was cold sore but now it has broken open and leaks fluid all day,my husband has a spot on his lip that he though was cold sore but now it has broken open and leaks fluid all day,Infected wound,1,Pain or injury,val
+my knee catches and hurts when i first stand up after sitting,my knee catches and hurts when i first stand up after sitting,Knee pain,2,Pain or injury,val
+my knees ache on cold and rainy days,my knees ache on cold and rainy days,Knee pain,1,Pain or injury,val
+my knees swell right below the knee cap and hurt when i put weight on them,my knees swell right below the knee cap and hurt when i put weight on them,Knee pain,2,Pain or injury,val
+my muscles in my lower back are aching,my muscles in my lower back are aching,Muscle pain,1,Pain or injury,val
+my neck hurts me and i cant look down or up,my neck hurts me and i cant look down or up,Neck pain,3,Pain or injury,val
+my shoulder hurts when i try to reach something above my head,my shoulder hurts when i try to reach something above my head,Shoulder pain,1,Pain or injury,val
+my sore isnt healing well and its been like this for two weeks,my sore isnt healing well and its been like this for two weeks,Open wound,1,Pain or injury,val
+pain in the large neck,pain in the large neck,Neck pain,1,Pain or injury,val
+standing less than five minutes and my back start to ache,standing less than five minutes and my back start to ache,Back pain,1,Pain or injury,val
+stiffness inability to look right or left except by moving the whole body,stiffness inability to look right or left except by moving the whole body,Neck pain,3,Pain or injury,val
+the pain is intense especially when i go down the stairs it feels like something has snapped inside my knee,the pain is intense especially when i go down the stairs it feels like something has snapped inside my knee,Knee pain,1,Pain or injury,val
+when i carry heavy things i feel like breaking my back,when i carry heavy things i feel like breaking my back,Back pain,1,Pain or injury,val
+when i play football i have joint pain,when i play football i have joint pain,Joint pain,1,Pain or injury,val
+why is my shoulder aching when i try to pick up the laundry,why is my shoulder aching when i try to pick up the laundry,Shoulder pain,1,Pain or injury,val
+i feel a sharp pain in my stomach,i feel a sharp pain in my stomach,Internal pain,1,Stomach pain,val
+i feel aching on my insides,i feel aching on my insides,Internal pain,2,Stomach pain,val
+i feel pain inside and i can not identify it,i feel pain inside and i can not identify it,Internal pain,2,Stomach pain,val
+i feel so sore in my stomach area,i feel so sore in my stomach area,Stomach ache,1,Stomach pain,val
+i have a pain internal,i have a pain internal,Internal pain,1,Stomach pain,val
+i have constant stomach pain and bloating,i have constant stomach pain and bloating,Internal pain,2,Stomach pain,val
+sharp pain and heavy breathing,sharp pain and heavy breathing,Internal pain,1,Stomach pain,val

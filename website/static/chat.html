@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Talk to Sakeenah</title>
+<meta name="description" content="Talk to Sakeenah, a calm companion for elderly Hajj pilgrims, in Arabic or English. A university NLP prototype.">
+<meta name="theme-color" content="#0E2E36">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/sakeenah.css">
+<style>
+  /* full screen on a phone, a calm centred phone on a computer */
+  html, body { height: 100%; background: var(--cream); }
+  .chat-page { min-height: 100dvh; display: flex; justify-content: center; align-items: center; padding: 16px; box-sizing: border-box; }
+  .chat-page .frame { width: 100%; max-width: var(--app-max); height: min(900px, calc(100dvh - 32px)); border-radius: 28px; overflow: hidden; box-shadow: var(--shadow-lift); border: 1px solid var(--line); background: var(--cream); }
+  @media (max-width: 560px) { .chat-page { padding: 0; } .chat-page .frame { height: 100dvh; border-radius: 0; border: 0; box-shadow: none; } }
+  .app { height: 100%; padding-top: env(safe-area-inset-top); padding-bottom: env(safe-area-inset-bottom); box-sizing: border-box; }
+  .app-bar { gap: 10px; padding-inline: 14px; }
+  .app-bar > svg { flex: none; width: 40px; height: 40px; }
+  .app-bar .nm { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .app-bar .icon-btn { width: 44px; height: 44px; flex: none; }
+  .app-bar .icon-btn svg { width: 22px; height: 22px; }
+  .seg-mini button { min-width: 40px; }
+  @media (max-width: 360px) { .app-bar .nm { display: none; } }
+  .app-bar .tools { margin-inline-start: auto; display: flex; gap: 8px; align-items: center; }
+  .app-bar .icon-btn { margin: 0; }
+  .icon-btn[aria-pressed="false"] { opacity: .55; }
+  .seg-mini { display: inline-flex; border: 2px solid var(--line); border-radius: 999px; padding: 3px; background: var(--paper); }
+  .seg-mini button { border: 0; background: transparent; color: var(--ink); min-width: 44px; min-height: 36px; padding: 0 10px; border-radius: 999px; font: 600 15px/1 var(--font-body); cursor: pointer; }
+  .seg-mini button[aria-pressed="true"] { background: var(--teal); color: var(--on-teal); }
+  .chat-note { padding: 0 16px 6px; font: 400 15px/21px var(--font-body); color: var(--ink-muted); display: flex; gap: 8px; align-items: flex-start; }
+  .chat-note .sk-icon { width: 18px; height: 18px; flex: none; margin-top: 2px; color: var(--teal); }
+  #thread { flex: 1; overflow-y: auto; padding: 4px 16px 10px; }
+  .demo-alert { align-self: stretch; margin-inline-start: 52px; border: 2px dashed var(--line); border-radius: var(--radius-lg); padding: 12px 14px; background: var(--paper); font: 400 16px/24px var(--font-body); color: var(--ink); }
+  .demo-alert b { display: block; font: 600 15px/20px var(--font-heading); color: var(--teal-deep); margin-bottom: 4px; }
+  .demo-alert q { font-weight: 600; }
+  .demo-alert .sk-pill { margin-top: 8px; }
+  .listen-wrap { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .foot-note { text-align: center; font: 400 13px/18px var(--font-body); color: var(--ink-muted); padding: 2px 16px 10px; }
+  .foot-note a { color: inherit; }
+</style>
+</head>
+<body>
+<div class="chat-page"><div class="frame"><div class="app" id="app"></div></div></div>
+
+<script src="js/sakeenah-nlp.js"></script>
+<script src="js/common.js"></script>
+<script src="js/speech.js"></script>
+<script>
+{
+const EN = { brand: 'Sakeenah', note: 'A university prototype. It understands you right here on your phone.',
+  lang: 'Language', read: 'Read replies aloud', restart: 'Start again',
+  q1: "I'm tired", q2: "I'm lost", q3: "I can't breathe well",
+  talk: 'Hold to talk', ph: 'Or type here…', send: 'Send',
+  listening: "I'm listening…", release: 'Let go when you finish', tap_done: 'Press again when you finish', cancel: 'Cancel',
+  or_say: 'Or just say it', yes: 'Yes, I need help', no: "No, I'm fine",
+  alert_h: 'Demo only', alert_p: 'In the real app, your campaign leader would now see:', sym: 'Likely: {s}',
+  mic_none: "Voice doesn't work in this browser. Open this page in Chrome or Safari, or type instead.",
+  mic_blocked: 'The microphone is blocked. Allow it in your browser settings, or type instead.',
+  mic_net: 'Voice needs internet. You can type, and Sakeenah still understands you.', mic_nothing: "I didn't hear anything. Hold the button and talk.",
+  loading: 'Getting Sakeenah ready…', foot: 'Not a medical device. In an emergency call 997.' };
+const AR = { brand: 'سكينة', note: 'نموذج أولي جامعي. تفهمك سكينة هنا على هاتفك.',
+  lang: 'اللغة', read: 'قراءة الردود بصوت', restart: 'ابدأ من جديد',
+  q1: 'تعبان', q2: 'ضايع', q3: 'ما أقدر أتنفس زين',
+  talk: 'اضغط وتكلّم', ph: 'أو اكتب هنا…', send: 'إرسال',
+  listening: 'أسمعك…', release: 'اترك الزر لما تخلص', tap_done: 'اضغط مرة ثانية لما تخلص', cancel: 'إلغاء',
+  or_say: 'أو قلها بصوتك', yes: 'نعم، أحتاج مساعدة', no: 'لا، أنا بخير',
+  alert_h: 'للتجربة فقط', alert_p: 'في التطبيق الحقيقي، سيرى مشرف حملتك الآن:', sym: 'العَرَض المحتمل: {s}',
+  mic_none: 'الصوت لا يعمل في هذا المتصفح. افتح الصفحة في Chrome أو Safari، أو اكتب بدلاً من ذلك.',
+  mic_blocked: 'الميكروفون مقفل. اسمح به من إعدادات المتصفح، أو اكتب بدلاً من ذلك.',
+  mic_net: 'الصوت يحتاج إنترنت. تقدر تكتب، وسكينة تفهمك.', mic_nothing: 'ما سمعت شي. اضغط الزر وتكلّم.',
+  loading: 'نجهّز سكينة…', foot: 'ليست جهازاً طبياً. في الطوارئ اتصل على ٩٩٧.' };
+
+const $app = document.getElementById('app');
+const S = { lang: SK.getLang(), read: SK.store.get('chat_read', true), listening: false, tapMode: false,
+  mic: SKSpeech.supported ? 'ok' : 'none', toast: '', draft: '', dockKey: '', cards: [] };
+let conv = null, lastSpoken = 0, pressAt = 0;
+const T = () => (S.lang === 'ar' ? AR : EN);
+
+const avatar = () => `<span class="sk-avatar">${SK.logo(40)}</span>`;
+function bubbles() {
+  let out = '';
+  conv.msgs.forEach((m, i) => {
+    const l = m.lng || S.lang, d = l === 'ar' ? 'rtl' : 'ltr', x = SK.esc(conv.text(m));
+    if (conv.asking && i === conv.msgs.length - 1) return;               // the question sits in the dock
+    out += m.who === 'p'
+      ? `<div class="sk-msg sk-msg--pilgrim"><div class="sk-bubble" lang="${l}" dir="${d}">${x}</div></div>`
+      : `<div class="sk-msg sk-msg--sakeenah${m.alert ? ' sk-msg--alert' : ''}">${avatar()}<div class="sk-bubble" lang="${l}" dir="${d}">${x}</div></div>`;
+    S.cards.filter((c) => c.after === i).forEach((c) => {
+      const g = (SakeenahNLP.GROUPS[c.symptom] || SakeenahNLP.GROUPS.Other)[S.lang];
+      out += `<div class="demo-alert"><b>${T().alert_h}</b>${T().alert_p}<br><q lang="${c.lang}" dir="${c.lang === 'ar' ? 'rtl' : 'ltr'}">${SK.esc(c.quote)}</q><br><span class="sk-pill sk-pill--symptom">${SK.esc(T().sym.replace('{s}', g))}</span></div>`;
+    });
+  });
+  return out;
+}
+const thinking = () => `<div class="sk-msg sk-msg--sakeenah">${avatar()}<div class="sk-bubble"><span class="sk-wave" style="height:22px"><i style="height:8px"></i><i style="height:18px"></i><i style="height:12px"></i></span></div></div>`;
+const composer = () => `<form class="sk-composer" id="form"><input class="sk-input" id="input" placeholder="${T().ph}" aria-label="${T().ph}" autocomplete="off" enterkeyhint="send" value="${SK.esc(S.draft)}"><button class="sk-send" id="sendBtn" type="submit" aria-label="${T().send}" ${S.draft.trim() ? '' : 'disabled'}>${SK.icon('send')}</button></form>`;
+
+function shell() {
+  const t = T();
+  return `<div class="app-bar">${SK.logo(44)}<span class="nm">${t.brand}</span>
+      <div class="tools">
+        <div class="seg-mini" role="group" aria-label="${t.lang}"><button data-setlang="en" aria-pressed="${S.lang === 'en'}" lang="en">EN</button><button data-setlang="ar" aria-pressed="${S.lang === 'ar'}" lang="ar">ع</button></div>
+        <button class="icon-btn" id="readBtn" aria-pressed="${S.read}" aria-label="${t.read}" title="${t.read}">${SK.icon('speaker')}</button>
+        <button class="icon-btn" id="restart" aria-label="${t.restart}" title="${t.restart}">${SK.icon('restart')}</button>
+      </div></div>
+    <p class="chat-note">${SK.icon('device')}<span>${t.note}</span></p>
+    <div class="sk-thread" id="thread" aria-live="polite"></div>
+    <div class="app-dock" id="dock"></div>
+    <p class="foot-note">${t.foot}</p>
+    ${S.toast ? `<div class="toast" role="status">${SK.esc(S.toast)}</div>` : ''}`;
+}
+function dockHTML() {
+  const t = T();
+  if (!conv) return { key: 'loading', html: `<p class="app-p muted" style="text-align:center;font-size:18px">${t.loading}</p>` };
+  if (S.listening) return { key: 'listen' + S.tapMode, html: `
+    <div class="sk-msg sk-msg--pilgrim" style="align-self:stretch;max-width:100%"><div class="sk-bubble" id="live" style="background:#FFF8EE;border:2px dashed #4F6366;color:#152A2E">${t.listening}</div></div>
+    <div class="listen-wrap"><button class="sk-talk is-listening" id="talk" style="width:136px;height:136px" aria-label="${t.listening}">${SK.icon('mic')}</button>
+      <span class="sk-talk-hint">${S.tapMode ? t.tap_done : t.release}</span>
+      <button class="sk-btn sk-btn--secondary" id="cancel">${SK.icon('close')}${t.cancel}</button></div>` };
+  if (conv.asking) {
+    const ask = conv.msgs[conv.msgs.length - 1], al = ask.lng || S.lang;
+    return { key: 'ask' + conv.msgs.length + S.mic, html: `
+      <div class="sk-msg sk-msg--sakeenah sk-msg--alert" style="max-width:100%">${avatar()}<div class="sk-bubble" lang="${al}" dir="${al === 'ar' ? 'rtl' : 'ltr'}" style="font:600 26px/36px var(--font-heading)">${SK.esc(conv.text(ask))}</div></div>
+      <div class="sk-answers"><button class="sk-answer sk-answer--yes" data-ans="yes">${SK.icon('hand')}${t.yes}</button><button class="sk-answer sk-answer--no" data-ans="no">${SK.icon('okcircle')}${t.no}</button></div>
+      ${S.mic === 'ok' ? `<div style="display:flex;align-items:center;justify-content:center;gap:14px"><button class="sk-talk" id="talk" style="width:64px;height:64px" aria-label="${t.talk}">${SK.icon('mic')}</button><span class="sk-talk-label" style="font-size:20px">${t.or_say}</span></div>` : composer()}` };
+  }
+  const size = conv.msgs.length <= 1 ? 132 : 104, off = S.mic !== 'ok';
+  return { key: 'idle' + size + S.mic, html: `
+    <div class="sk-chips" style="justify-content:center">${['q1', 'q2', 'q3'].map((k) => `<button class="sk-chip" data-q="${k}">${t[k]}</button>`).join('')}</div>
+    ${off ? `<div class="sk-notice">${SK.icon('micoff')}<div>${S.mic === 'blocked' ? t.mic_blocked : t.mic_none}</div></div>`
+      : `<div class="sk-talk-wrap" style="gap:6px"><button class="sk-talk" id="talk" style="width:${size}px;height:${size}px" aria-label="${t.talk}">${SK.icon('mic')}</button><span class="sk-talk-label">${t.talk}</span></div>`}
+    ${composer()}` };
+}
+
+function render() {
+  document.documentElement.lang = S.lang; document.documentElement.dir = S.lang === 'ar' ? 'rtl' : 'ltr';
+  document.title = S.lang === 'ar' ? 'تحدّث مع سكينة' : 'Talk to Sakeenah';
+  $app.className = 'app'; $app.setAttribute('dir', S.lang === 'ar' ? 'rtl' : 'ltr'); $app.lang = S.lang;
+  $app.innerHTML = shell(); S.dockKey = ''; update(true);
+}
+function update(force) {
+  const th = document.getElementById('thread');
+  if (th && conv) { th.innerHTML = '<div style="flex:1"></div>' + bubbles() + (conv.busy ? thinking() : ''); th.style.opacity = S.listening ? .45 : 1; th.scrollTop = th.scrollHeight; }
+  const d = dockHTML(), dock = document.getElementById('dock');
+  if (dock && (force || d.key !== S.dockKey)) {
+    const keep = document.activeElement && document.activeElement.id === 'input';
+    S.dockKey = d.key; dock.innerHTML = d.html;
+    if (S.mic !== 'ok' && !conv?.asking) { const c = dock.querySelector('.sk-composer'); if (c) c.style.cssText = 'outline:3px solid #0E2E36;outline-offset:2px'; }
+    if (keep) { const i = document.getElementById('input'); if (i) i.focus(); }
+  }
+}
+function toast(msg, ms) { S.toast = msg; render(); clearTimeout(toast.t); toast.t = setTimeout(() => { S.toast = ''; render(); }, ms || 5000); }
+function speakLast() {
+  if (!S.read || !conv) return;
+  const i = conv.msgs.length - 1, m = conv.msgs[i];
+  if (i > lastSpoken && m && m.who === 's') { lastSpoken = i; SKSpeech.say(conv.text(m), m.lng || S.lang); }
+}
+function sendText(text) { if (!conv || conv.busy) return; S.draft = ''; conv.send(text); }
+
+// voice: hold to talk and let go, or press once and press again
+function startListening() {
+  if (!SKSpeech.supported) { S.mic = 'none'; update(); return; }
+  if ('speechSynthesis' in window) speechSynthesis.cancel();
+  S.listening = true; S.tapMode = false; pressAt = Date.now(); update();
+  SKSpeech.start(S.lang, {
+    partial: (x) => { const l = document.getElementById('live'); if (l) l.textContent = x || T().listening; },
+    final: (x) => { S.listening = false; update(); if (x) sendText(x); },
+    error: (k) => {
+      S.listening = false;
+      if (k === 'blocked') S.mic = 'blocked'; else if (k === 'unsupported') S.mic = 'none';
+      update();
+      if (k === 'network') toast(T().mic_net, 6000);
+      if (k === 'nothing') toast(T().mic_nothing);
+    },
+  });
+}
+$app.addEventListener('pointerdown', (e) => {
+  const talk = e.target.closest('#talk'); if (!talk || talk.disabled) return;
+  e.preventDefault();
+  if (S.listening) { if (S.tapMode) SKSpeech.stop(false); return; }
+  startListening();
+});
+window.addEventListener('pointerup', () => {
+  if (!S.listening || S.tapMode) return;
+  if (Date.now() - pressAt < 450) { S.tapMode = true; update(); return; }
+  SKSpeech.stop(false);
+});
+$app.addEventListener('click', (e) => {
+  const el = (s) => e.target.closest(s);
+  if (el('[data-setlang]')) { S.lang = el('[data-setlang]').dataset.setlang; SK.setLang(S.lang); render(); return; }
+  if (el('#readBtn')) { S.read = !S.read; SK.store.set('chat_read', S.read); if (!S.read && 'speechSynthesis' in window) speechSynthesis.cancel(); render(); return; }
+  if (el('#restart')) { conv && conv.reset(); S.cards = []; lastSpoken = 0; if ('speechSynthesis' in window) speechSynthesis.cancel(); render(); return; }
+  if (el('[data-q]')) { sendText(T()[el('[data-q]').dataset.q]); return; }
+  if (el('[data-ans]')) { conv.answer(el('[data-ans]').dataset.ans === 'yes'); return; }
+  if (el('#cancel')) { SKSpeech.stop(true); S.listening = false; update(); return; }
+});
+$app.addEventListener('input', (e) => {
+  if (e.target.id === 'input') { S.draft = e.target.value; const b = document.getElementById('sendBtn'); if (b) b.disabled = !S.draft.trim(); }
+});
+$app.addEventListener('submit', (e) => { if (e.target.id !== 'form') return; e.preventDefault(); if (S.draft.trim()) sendText(S.draft); });
+
+(async function boot() {
+  render();
+  if (SKSpeech.supported) { const m = await SKSpeech.micState(); if (m === 'denied') S.mic = 'blocked'; }
+  const brain = await SK.loadBrain();
+  conv = new SK.Conversation({
+    brain, uiLang: () => S.lang, names: () => ({ pilgrim: { en: '', ar: '' }, leader: { en: 'Abu Salem', ar: 'أبو سالم' } }),
+    online: () => false,                       // this page is Level 1 only: when unsure, Sakeenah asks the pilgrim
+    cloud: () => null,
+    deliver: async (a) => { S.cards.push({ after: conv.msgs.length, quote: a.quote, lang: a.lang, symptom: a.symptom }); return 'sent'; },
+    onChange: () => { update(); speakLast(); },
+  });
+  render();
+})();
+}
+</script>
+</body>
+</html>

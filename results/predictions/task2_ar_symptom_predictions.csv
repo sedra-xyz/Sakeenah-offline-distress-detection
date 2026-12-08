@@ -1,0 +1,191 @@
+text,source_en,dialect,group,TF-IDF + Logistic Regression [bilingual],TF-IDF + linear SVM [bilingual],fastText [bilingual],TF-IDF + Logistic Regression [en_only],TF-IDF + linear SVM [en_only],fastText [en_only]
+ما أقدر أوقف الكحة,i cant stop coughing,gulf,Breathing difficulty,Dizziness or weakness,Dizziness or weakness,Breathing difficulty,Other,Other,Other
+مش عم بقدر وقف السعلة,i cant stop coughing,lev,Breathing difficulty,Breathing difficulty,Breathing difficulty,Breathing difficulty,Other,Other,Other
+أحس بضيقة في صدري,i feel a tightness in my chest,gulf,Breathing difficulty,Chest or heart pain,Chest or heart pain,Chest or heart pain,Other,Other,Other
+حاسس بضيقة بصدري,i feel a tightness in my chest,lev,Breathing difficulty,Chest or heart pain,Chest or heart pain,Chest or heart pain,Other,Other,Other
+أحس دايم إن فيه شي عالق في حلقي,i feel like ive always got something in my throat,gulf,Breathing difficulty,Stomach pain,Stomach pain,Stomach pain,Other,Other,Other
+دايماً حاسس في شي علقان بزلعومي,i feel like ive always got something in my throat,lev,Breathing difficulty,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+أحس إن التنفس صعب علي خصوصاً بعد الركض أو أي مجهود,i feel that its hard to breath for me specially after running or making any effort,gulf,Breathing difficulty,Breathing difficulty,Breathing difficulty,Breathing difficulty,Other,Other,Other
+بحس النفس صعب عليّ خصوصاً بعد ما أركض أو أعمل أي مجهود,i feel that its hard to breath for me specially after running or making any effort,lev,Breathing difficulty,Breathing difficulty,Breathing difficulty,Breathing difficulty,Other,Other,Other
+فيني زكام ويخليني أكح وايد,i have a cold and it makes me cough alot,gulf,Breathing difficulty,Stomach pain,Stomach pain,Stomach pain,Other,Other,Other
+معي رشح وعم يخليني أسعل كتير,i have a cold and it makes me cough alot,lev,Breathing difficulty,Dizziness or weakness,Dizziness or weakness,Breathing difficulty,Other,Other,Other
+عادةً تجيني كحة قوية لما تجيني الإنفلونزا,i usually have a bad cough when i get flu,gulf,Breathing difficulty,Breathing difficulty,Breathing difficulty,Breathing difficulty,Other,Other,Other
+عادةً بتجيني سعلة قوية لما بصير معي انفلونزا,i usually have a bad cough when i get flu,lev,Breathing difficulty,Breathing difficulty,Breathing difficulty,Breathing difficulty,Other,Other,Other
+لي أسبوعين وأنا أكح,ive had this cough for two weeks,gulf,Breathing difficulty,Other,Other,Other,Other,Other,Other
+صرلي جمعتين عم بسعل,ive had this cough for two weeks,lev,Breathing difficulty,Breathing difficulty,Breathing difficulty,Breathing difficulty,Other,Other,Other
+لما أمشي يصعب علي التنفس,when i walk its hard to breath,gulf,Breathing difficulty,Breathing difficulty,Breathing difficulty,Breathing difficulty,Other,Other,Other
+لما بمشي بصير النفس صعب,when i walk its hard to breath,lev,Breathing difficulty,Breathing difficulty,Breathing difficulty,Breathing difficulty,Other,Other,Other
+ما أتحمل هالعصرة اللي في صدري,i cannot bear this squeezing sensation i have in my chest,gulf,Chest or heart pain,Chest or heart pain,Chest or heart pain,Chest or heart pain,Other,Other,Other
+مش قادر أتحمل هالعصرة اللي بصدري,i cannot bear this squeezing sensation i have in my chest,lev,Chest or heart pain,Chest or heart pain,Chest or heart pain,Chest or heart pain,Other,Other,Other
+قلبي يدق بسرعة ومعه وخز,i feel increased heart rate with prick,gulf,Chest or heart pain,Chest or heart pain,Chest or heart pain,Chest or heart pain,Other,Other,Other
+قلبي عم يدق بسرعة ومعه نغزة,i feel increased heart rate with prick,lev,Chest or heart pain,Chest or heart pain,Chest or heart pain,Chest or heart pain,Other,Other,Other
+أحس قلبي بيطلع من مكانه ويعورني,it feels like my heart is going to leap out of my body it hurts,gulf,Chest or heart pain,Chest or heart pain,Chest or heart pain,Chest or heart pain,Other,Other,Other
+حاسس قلبي رح يطلع من مكانه وعم يوجعني,it feels like my heart is going to leap out of my body it hurts,lev,Chest or heart pain,Chest or heart pain,Chest or heart pain,Chest or heart pain,Other,Other,Other
+قلبي يعورني لما أكون زعلان ليش,my heart hurts while im sad why,gulf,Chest or heart pain,Chest or heart pain,Chest or heart pain,Chest or heart pain,Other,Other,Other
+قلبي بيوجعني لما بكون زعلان ليش,my heart hurts while im sad why,lev,Chest or heart pain,Chest or heart pain,Chest or heart pain,Chest or heart pain,Other,Other,Other
+أحس ببرد,i feel cold,gulf,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+حاسس بالبرد,i feel cold,lev,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+أحس ببرد لما يجي الليل,i feel cold when the night comes,gulf,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+بحس بالبرد لما بيجي الليل,i feel cold when the night comes,lev,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+أحس بدوخة بعد إسهال قوي,i feel dizzy after severe diarrhea,gulf,Dizziness or weakness,Stomach pain,Stomach pain,Stomach pain,Other,Other,Other
+حاسس بدوخة بعد إسهال قوي,i feel dizzy after severe diarrhea,lev,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+كنت مسافر بالباخرة وأحس بدوخة,i was travelling by ship and i feel dizzy,gulf,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+كنت مسافر بالباخرة وحاسس بدوخة,i was travelling by ship and i feel dizzy,lev,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+جسمي ضعيف مع إني آكل وايد ليش,my body feels weak although i eat a lot why,gulf,Dizziness or weakness,Other,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+جسمي ضعيف مع إني باكل كتير ليش,my body feels weak although i eat a lot why,lev,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+راسي يدوخ لما أقوم,my head gets dizzy when i try to get up,gulf,Dizziness or weakness,Headache,Headache,Headache,Other,Other,Other
+راسي بيدوخ لما بوقف,my head gets dizzy when i try to get up,lev,Dizziness or weakness,Headache,Headache,Headache,Other,Other,Other
+لما أنام أحس ببرد,when i go to sleep i am feeling cold,gulf,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+لما بنام بحس بالبرد,when i go to sleep i am feeling cold,lev,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+لما أوقف راسي يدور,when i go to stand my head starts swirling,gulf,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+لما بوقف راسي بيبلّش يلف,when i go to stand my head starts swirling,lev,Dizziness or weakness,Headache,Headache,Headache,Other,Other,Other
+لبست ملابس زيادة عشان أدفى وبعدني بردان,when i tried to be warm and wear more clothes i found that i was still cold,gulf,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+لبست أواعي زيادة لحتى أدفى وبعدني بردان,when i tried to be warm and wear more clothes i found that i was still cold,lev,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Stomach pain,Other,Other,Other
+لما أصحى الصبح أحس بشي غريب ودوخة,when im awake in the morning i feel strange and have vertigo,gulf,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Breathing difficulty,Other,Other,Other
+لما بفيق الصبح بحس حالي غريب وفي دوخة,when im awake in the morning i feel strange and have vertigo,lev,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+يجيني ألم حاد في راسي لما أفكر وايد,i feel a sharp pain in my head when i think too hard,gulf,Headache,Headache,Headache,Headache,Other,Other,Other
+بيجيني وجع حاد براسي لما بفكر كتير,i feel a sharp pain in my head when i think too hard,lev,Headache,Headache,Headache,Headache,Other,Other,Other
+راسي يعورني,i feel head ache,gulf,Headache,Headache,Headache,Headache,Other,Other,Other
+راسي عم يوجعني,i feel head ache,lev,Headache,Headache,Headache,Headache,Other,Other,Other
+راسي يعورني من ورا والألم يقعد طول اليوم,my head hurts in the back and the pain lasts all day,gulf,Headache,Headache,Headache,Headache,Other,Other,Other
+راسي بيوجعني من ورا والوجع بضل طول النهار,my head hurts in the back and the pain lasts all day,lev,Headache,Headache,Headache,Headache,Other,Other,Other
+راسي يعورني لما أسوي كذا,my head hurts when im doing this,gulf,Headache,Headache,Headache,Headache,Other,Other,Other
+راسي بيوجعني لما بعمل هيك,my head hurts when im doing this,lev,Headache,Headache,Headache,Headache,Other,Other,Other
+عندي مرض مزمن في بصيلات الشعر والغدد الدهنية,chronic disease of hair follicles and sebaceous glands,gulf,Other,Chest or heart pain,Chest or heart pain,Pain or injury,Other,Other,Other
+عندي مرض مزمن ببصيلات الشعر والغدد الدهنية,chronic disease of hair follicles and sebaceous glands,lev,Other,Other,Other,Pain or injury,Other,Other,Other
+ما أقدر أسوق بالليل لأن نظري مغبش,i cant ride my car at night because i have blurry vision,gulf,Other,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+ما بقدر سوق بالليل لأنو نظري مغبّش,i cant ride my car at night because i have blurry vision,lev,Other,Other,Other,Dizziness or weakness,Other,Other,Other
+أحس بحزن كأنه ألم,i feel sad like hurt or pain,gulf,Other,Stomach pain,Stomach pain,Stomach pain,Other,Other,Other
+حاسس بحزن متل كأنو وجع,i feel sad like hurt or pain,lev,Other,Other,Other,Other,Other,Other,Other
+عندي طفح في جلدي,i have a rash on my skin,gulf,Other,Other,Other,Pain or injury,Other,Other,Other
+طالع معي طفح على جلدي,i have a rash on my skin,lev,Other,Chest or heart pain,Chest or heart pain,Dizziness or weakness,Other,Other,Other
+فيه قشرة على ظهر يدي ما تبي تروح,i have a scab on the back of my hand that just wont go away,gulf,Other,Breathing difficulty,Breathing difficulty,Dizziness or weakness,Other,Other,Other
+في قشرة على ضهر إيدي مش راضية تروح,i have a scab on the back of my hand that just wont go away,lev,Other,Dizziness or weakness,Chest or heart pain,Dizziness or weakness,Other,Other,Other
+أحس بحكة قوية قريب من ذراعي,i have a very rash sensation close to my arms,gulf,Other,Breathing difficulty,Stomach pain,Stomach pain,Other,Other,Other
+حاسس بحكّة قوية قريب من إيديّ,i have a very rash sensation close to my arms,lev,Other,Other,Other,Dizziness or weakness,Other,Other,Other
+عندي حبوب في وجهي ومشاكل ثانية في جلدي مثل الحكة,i have acne in my face and other problema in my derma like itching,gulf,Other,Stomach pain,Stomach pain,Stomach pain,Other,Other,Other
+عندي حب شباب بوجهي ومشاكل تانية بجلدي متل الحكّة,i have acne in my face and other problema in my derma like itching,lev,Other,Other,Other,Breathing difficulty,Other,Other,Other
+نظري مغبش,i have blurred vision,gulf,Other,Other,Other,Other,Other,Other,Other
+عيوني مغبشين,i have blurred vision,lev,Other,Dizziness or weakness,Dizziness or weakness,Other,Other,Other,Other
+كان عندي حبوب يوم كنت صغير,i used to have acne when i was years old,gulf,Other,Other,Other,Breathing difficulty,Other,Other,Other
+كان معي حب شباب لما كنت صغير,i used to have acne when i was years old,lev,Other,Breathing difficulty,Breathing difficulty,Breathing difficulty,Other,Other,Other
+أنا محبط,im disappointed,gulf,Other,Other,Other,Other,Other,Other,Other
+أنا محبَط كتير,im disappointed,lev,Other,Dizziness or weakness,Dizziness or weakness,Other,Other,Other,Other
+خايف وايد إني بصلع قريب، أنا مريض؟,im very worried that ill go bald soon am i very sick,gulf,Other,Other,Other,Other,Other,Other,Other
+خايف كتير إني رح إصلع قريباً، أنا مريض كتير؟,im very worried that ill go bald soon am i very sick,lev,Other,Dizziness or weakness,Dizziness or weakness,Other,Other,Other,Other
+داخل أذني يحكني,it itches inside my ears,gulf,Other,Stomach pain,Stomach pain,Stomach pain,Other,Other,Other
+جوّا داني عم يحكّني,it itches inside my ears,lev,Other,Other,Other,Other,Other,Other,Other
+جربت أقرا كتب بس ما فيه شي يونسني,ive tried reading books but nothing can cheer me up,gulf,Other,Dizziness or weakness,Dizziness or weakness,Breathing difficulty,Other,Other,Other
+جربت إقرا كتب بس ما في شي عم يفرفحني,ive tried reading books but nothing can cheer me up,lev,Other,Breathing difficulty,Breathing difficulty,Breathing difficulty,Other,Other,Other
+أذني تعورني لما أسمع موسيقى,my ear ache when im listening to music,gulf,Other,Other,Other,Other,Other,Other,Other
+داني بتوجعني لما بسمع موسيقى,my ear ache when im listening to music,lev,Other,Other,Other,Other,Other,Other,Other
+أذني تعورني وايد,my ear hurts me badly,gulf,Other,Other,Other,Other,Other,Other,Other
+داني عم توجعني كتير,my ear hurts me badly,lev,Other,Pain or injury,Dizziness or weakness,Other,Other,Other,Other
+وجهي يطلع فيه حبوب كل شهر وقت الدورة,my face break out badly every month around my cycle,gulf,Other,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+وجهي بيطلع فيه حبوب كل شهر وقت الدورة,my face break out badly every month around my cycle,lev,Other,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+شعري مو زين,my hair isnt well,gulf,Other,Other,Other,Other,Other,Other,Other
+شعري مش منيح,my hair isnt well,lev,Other,Other,Other,Other,Other,Other,Other
+مصرف الحمام يمتلي شعر كل مرة,my shower drain is full of hair every time,gulf,Other,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+مصرف الدوش بيعبّى شعر كل مرة,my shower drain is full of hair every time,lev,Other,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+ولدي عنده حبوب وايد,my son has a lot of acne,gulf,Other,Other,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+ابني عندو حب شباب كتير,my son has a lot of acne,lev,Other,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+التلفزيون والكمبيوتر أشوفهم مو واضحين مع إن نظارتي جديدة,my television and computer seem out of focus even though i have new glasses,gulf,Other,Other,Other,Other,Other,Other,Other
+التلفزيون والكمبيوتر مش واضحين معي مع إنو نضارتي جديدة,my television and computer seem out of focus even though i have new glasses,lev,Other,Chest or heart pain,Chest or heart pain,Breathing difficulty,Other,Other,Other
+ألم قوي في الأذن,severe pain in the ear,gulf,Other,Stomach pain,Stomach pain,Stomach pain,Other,Other,Other
+وجع قوي بالدان,severe pain in the ear,lev,Other,Stomach pain,Stomach pain,Stomach pain,Other,Other,Other
+فيه بقعة حمرا في جلدي,there is a red stain in my skin,gulf,Other,Other,Other,Dizziness or weakness,Other,Other,Other
+في بقعة حمرا على جلدي,there is a red stain in my skin,lev,Other,Chest or heart pain,Chest or heart pain,Dizziness or weakness,Other,Other,Other
+لما أغصب عيوني أشوف يصير نظري مغبش,when i force my eyes to view i have blurry vision,gulf,Other,Other,Other,Other,Other,Other,Other
+لما بضغط على عيوني لشوف بصير نظري مغبّش,when i force my eyes to view i have blurry vision,lev,Other,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+بالموت أحرك رقبتي، تعورني,i can hardly move my neck it hurts,gulf,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+بالكاد عم بحرّك رقبتي، بتوجعني,i can hardly move my neck it hurts,lev,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+ما أقدر أشيل شي، كتفي يعورني,i cant carry anything i have a pain in my shoulder,gulf,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+ما بقدر شيل شي، في وجع بكتفي,i cant carry anything i have a pain in my shoulder,lev,Pain or injury,Stomach pain,Stomach pain,Chest or heart pain,Other,Other,Other
+ما أقدر ألف رقبتي يسار بدون ما يجيني ألم كأنه طعنة,i cant turn my neck to the left without feeling a stabbing pain,gulf,Pain or injury,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+ما بقدر لف رقبتي عالشمال بلا ما يجيني وجع متل الطعنة,i cant turn my neck to the left without feeling a stabbing pain,lev,Pain or injury,Dizziness or weakness,Dizziness or weakness,Pain or injury,Other,Other,Other
+ما أقدر أمشي زين، رجلي تعورني,i cant walk well i have an ache in my foot,gulf,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+ما بقدر إمشي منيح، في وجع بإجري,i cant walk well i have an ache in my foot,lev,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+شلت شنطة ثقيلة أمس واليوم يوم قمت حسيت بألم قوي في كتفي,i carried a heavy bag yesterday and when i get up today i felt a great shoulder pain,gulf,Pain or injury,Chest or heart pain,Chest or heart pain,Chest or heart pain,Other,Other,Other
+حملت شنطة تقيلة مبارح واليوم لما فقت حسيت بوجع كبير بكتفي,i carried a heavy bag yesterday and when i get up today i felt a great shoulder pain,lev,Pain or injury,Breathing difficulty,Breathing difficulty,Breathing difficulty,Other,Other,Other
+جرحت يدي من أسبوعين ومع إني أحط كريم مضاد حيوي ما تحسن,i cut my hand a couple of weeks ago and even though i keep using an antibiotic cream its not getting better,gulf,Pain or injury,Breathing difficulty,Breathing difficulty,Breathing difficulty,Other,Other,Other
+جرحت إيدي من جمعتين ومع إني عم حط كريم مضاد حيوي ما عم يتحسن,i cut my hand a couple of weeks ago and even though i keep using an antibiotic cream its not getting better,lev,Pain or injury,Breathing difficulty,Breathing difficulty,Breathing difficulty,Other,Other,Other
+عضلاتي ما تحسنت,i do not feel better in my muscles,gulf,Pain or injury,Dizziness or weakness,Dizziness or weakness,Breathing difficulty,Other,Other,Other
+عضلاتي مش عم تتحسن,i do not feel better in my muscles,lev,Pain or injury,Breathing difficulty,Breathing difficulty,Breathing difficulty,Other,Other,Other
+أحس بألم قوي في كتفي لما أحاول أشيل شي ثقيل,i feel a great pain in my shoulder when i try to lift something heavy,gulf,Pain or injury,Breathing difficulty,Stomach pain,Chest or heart pain,Other,Other,Other
+بحس بوجع كبير بكتفي لما بحاول شيل شي تقيل,i feel a great pain in my shoulder when i try to lift something heavy,lev,Pain or injury,Stomach pain,Stomach pain,Stomach pain,Other,Other,Other
+ظهري يعورني لما أقعد على الكرسي وقت طويل,i feel a pain in my back when i sit on a chair for long,gulf,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+ضهري بيوجعني لما بقعد عالكرسي وقت طويل,i feel a pain in my back when i sit on a chair for long,lev,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+ركبي تعورني لما أمشي,i feel a soreness in my knees when i walk,gulf,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+ركبي بيوجعوني لما بمشي,i feel a soreness in my knees when i walk,lev,Pain or injury,Dizziness or weakness,Dizziness or weakness,Pain or injury,Other,Other,Other
+ركبتي تعورني لما أطلع الدرج,i feel pain in my knee when i climb the stairs,gulf,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+ركبتي بتوجعني لما بطلع الدرج,i feel pain in my knee when i climb the stairs,lev,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+رجلي فيها ألم قوي ينبض حتى لما أرتاح,i have a great pain in my foot like thrombing pain with relaxing my pain releif,gulf,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+إجري فيها وجع قوي بينبض حتى لما برتاح,i have a great pain in my foot like thrombing pain with relaxing my pain releif,lev,Pain or injury,Stomach pain,Stomach pain,Stomach pain,Other,Other,Other
+عضلتي تعورني,i have a pain in my muscle,gulf,Pain or injury,Other,Other,Other,Other,Other,Other
+عندي وجع بالعضل,i have a pain in my muscle,lev,Pain or injury,Headache,Headache,Pain or injury,Other,Other,Other
+فيه ألم حاد وطقطقة في كاحلي لما أحاول أوقف عليه وأمشي,i have a sharp pain and clicking sound in my ankle joint when i try to stand on it and walk,gulf,Pain or injury,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+في وجع حاد وطقطقة بكاحلي لما بحاول وقف عليه وإمشي,i have a sharp pain and clicking sound in my ankle joint when i try to stand on it and walk,lev,Pain or injury,Chest or heart pain,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+أحرك رقبتي بصعوبة,i have difficulty moving my neck,gulf,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+عم حرّك رقبتي بصعوبة,i have difficulty moving my neck,lev,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+أحس بألم مثل الإبر في مفاصلي,i have pain like needles in my joints,gulf,Pain or injury,Chest or heart pain,Chest or heart pain,Pain or injury,Other,Other,Other
+حاسس بوجع متل الإبر بمفاصلي,i have pain like needles in my joints,lev,Pain or injury,Dizziness or weakness,Stomach pain,Pain or injury,Other,Other,Other
+يجيني ألم حاد في صابونة ركبتي بعد التمرين,i have shooting pain in my kneecap after working out,gulf,Pain or injury,Stomach pain,Stomach pain,Pain or injury,Other,Other,Other
+بيجيني وجع حاد بصابونة ركبتي بعد التمرين,i have shooting pain in my kneecap after working out,lev,Pain or injury,Stomach pain,Stomach pain,Stomach pain,Other,Other,Other
+يجيني ألم حاد ينزل ويطلع في ظهري,i have shooting pains up and down my back,gulf,Pain or injury,Chest or heart pain,Chest or heart pain,Pain or injury,Other,Other,Other
+في وجع حاد عم يطلع وينزل بضهري,i have shooting pains up and down my back,lev,Pain or injury,Chest or heart pain,Chest or heart pain,Chest or heart pain,Other,Other,Other
+ضربت رجلي وتعورني وايد,i knocked my foot and it really hurts,gulf,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+خبطت إجري وعم توجعني كتير,i knocked my foot and it really hurts,lev,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+أحب الزراعة بس يجيني شد قوي أسفل ظهري لما أنحني,i love to garden but i get a terrible twinge in my lower back when i lean over,gulf,Pain or injury,Breathing difficulty,Stomach pain,Breathing difficulty,Other,Other,Other
+بحب إزرع بس بيجيني شد قوي بأسفل ضهري لما بوطّي,i love to garden but i get a terrible twinge in my lower back when i lean over,lev,Pain or injury,Stomach pain,Stomach pain,Stomach pain,Other,Other,Other
+يمكن زودتها بالحديد وخايف إني قطعت عضلة في ظهري,i may have overdone it with the weightlifting because i am afraid i may have torn a muscle on my back,gulf,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+يمكن زودتها بالأوزان وخايف إني قطعت عضلة بضهري,i may have overdone it with the weightlifting because i am afraid i may have torn a muscle on my back,lev,Pain or injury,Other,Other,Pain or injury,Other,Other,Other
+أظن إني لويت كاحلي ويعورني وايد,i think i sprained my ankle it really hurts,gulf,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+بظن إني فكشت كاحلي وعم يوجعني كتير,i think i sprained my ankle it really hurts,lev,Pain or injury,Other,Other,Pain or injury,Other,Other,Other
+جرح أو شق مفتوح في الجلد,laceration rupture or opening in the skin,gulf,Pain or injury,Stomach pain,Stomach pain,Pain or injury,Other,Other,Other
+جرح أو شق مفتوح بالجلد,laceration rupture or opening in the skin,lev,Pain or injury,Dizziness or weakness,Dizziness or weakness,Pain or injury,Other,Other,Other
+يدي تعورني لما أمدها,my arm hurts when i stretch,gulf,Pain or injury,Other,Other,Pain or injury,Other,Other,Other
+إيدي بتوجعني لما بمدها,my arm hurts when i stretch,lev,Pain or injury,Other,Other,Pain or injury,Other,Other,Other
+تعورت في ظهري وأنا أرفع حديد في النادي,my back got injured while i was lifting at the gym,gulf,Pain or injury,Chest or heart pain,Pain or injury,Pain or injury,Other,Other,Other
+تأذيت بضهري وأنا عم أرفع أوزان بالنادي,my back got injured while i was lifting at the gym,lev,Pain or injury,Pain or injury,Breathing difficulty,Pain or injury,Other,Other,Other
+رجلي تعورني من الثلاثا اللي فات,my foot had been aching since last tuesday,gulf,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+إجري عم توجعني من التلاتا الماضي,my foot had been aching since last tuesday,lev,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+رجلي تعورني وايد من لعب الكورة,my foot hurts me a lot of playing football,gulf,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+إجري بتوجعني كتير من لعب الفوتبول,my foot hurts me a lot of playing football,lev,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+الجرح المفتوح في يدي التهب,my hand open wound got infected,gulf,Pain or injury,Chest or heart pain,Chest or heart pain,Pain or injury,Other,Other,Other
+الجرح المفتوح بإيدي التهب,my hand open wound got infected,lev,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+ركبتي ما تنثني زين,my knee doesnt want to bend well,gulf,Pain or injury,Other,Dizziness or weakness,Pain or injury,Other,Other,Other
+ركبتي مش عم تنطوي منيح,my knee doesnt want to bend well,lev,Pain or injury,Breathing difficulty,Breathing difficulty,Pain or injury,Other,Other,Other
+أسفل ظهري يعورني بس يتحسن إذا مديته,my lower back hurts but it improves if i stretch it,gulf,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+أسفل ضهري بيوجعني بس بيتحسن إذا مطيته,my lower back hurts but it improves if i stretch it,lev,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+ولدي عصر حبة وانفتحت وصار عليها قشرة والحين شكلها ملتهبة,my son squeezed a pimple and it broke open only to scab over and now looks like it is infected,gulf,Pain or injury,Breathing difficulty,Breathing difficulty,Dizziness or weakness,Other,Other,Other
+ابني عصر حبة وانفتحت وعملت قشرة وهلق شكلها ملتهبة,my son squeezed a pimple and it broke open only to scab over and now looks like it is infected,lev,Pain or injury,Breathing difficulty,Breathing difficulty,Breathing difficulty,Other,Other,Other
+الجرح شكله ما يطيب,my sore looks like its not healing well,gulf,Pain or injury,Dizziness or weakness,Dizziness or weakness,Breathing difficulty,Other,Other,Other
+الجرح شكلو مش عم يطيب,my sore looks like its not healing well,lev,Pain or injury,Breathing difficulty,Breathing difficulty,Pain or injury,Other,Other,Other
+جرح العملية أحمر وفيه صديد ويعور وحار إذا لمسته,surgical wounds red firing pus painful and hot to the touch,gulf,Pain or injury,Dizziness or weakness,Dizziness or weakness,Breathing difficulty,Other,Other,Other
+جرح العملية أحمر وفيه قيح وبيوجع وسخن إذا لمستو,surgical wounds red firing pus painful and hot to the touch,lev,Pain or injury,Other,Breathing difficulty,Breathing difficulty,Other,Other,Other
+ركبتي كأنها صدّت وفجأة ما أقدر أثنيها,the knee feels like it rusted and i suddenly cannot bend it anymore,gulf,Pain or injury,Breathing difficulty,Breathing difficulty,Breathing difficulty,Other,Other,Other
+ركبتي كأنها صدّت وفجأة ما عاد فيني إطويها,the knee feels like it rusted and i suddenly cannot bend it anymore,lev,Pain or injury,Breathing difficulty,Breathing difficulty,Breathing difficulty,Other,Other,Other
+آخر مرة قصيت أظافر رجلي قصيتها وايد والحين ظفري ملتهب,the last time i clipped my toenails i cut them too short and now i have an infected nail,gulf,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+آخر مرة قصيت أضافير إجري قصيتهن كتير وهلق ضفري ملتهب,the last time i clipped my toenails i cut them too short and now i have an infected nail,lev,Pain or injury,Dizziness or weakness,Dizziness or weakness,Dizziness or weakness,Other,Other,Other
+الجرح بعده مفتوح,the wound is still open,gulf,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+الجرح لسا مفتوح,the wound is still open,lev,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+فيه ألم حاد في سمانة رجلي,there is a sharp pain in my calve,gulf,Pain or injury,Pain or injury,Pain or injury,Pain or injury,Other,Other,Other
+في وجع حاد ببطة إجري,there is a sharp pain in my calve,lev,Pain or injury,Stomach pain,Stomach pain,Pain or injury,Other,Other,Other
+عضلاتي تعورني وما أدري ليش,there is pain in the muscles i do not know caused,gulf,Pain or injury,Breathing difficulty,Breathing difficulty,Breathing difficulty,Other,Other,Other
+في وجع بالعضل وما بعرف شو السبب,there is pain in the muscles i do not know caused,lev,Pain or injury,Chest or heart pain,Chest or heart pain,Chest or heart pain,Other,Other,Other
+لما ألعب رياضة أحس بحرقان في عمودي الفقري,when i play sports i have some burning sensation in my spine,gulf,Pain or injury,Chest or heart pain,Chest or heart pain,Chest or heart pain,Other,Other,Other
+لما بلعب رياضة بحس بحرقة بعمودي الفقري,when i play sports i have some burning sensation in my spine,lev,Pain or injury,Breathing difficulty,Chest or heart pain,Chest or heart pain,Other,Other,Other
+أحس بألم من داخل وما أدري وش هو,i feel pain inside i do not know what it is,gulf,Stomach pain,Chest or heart pain,Chest or heart pain,Chest or heart pain,Other,Other,Other
+حاسس بوجع من جوّا وما بعرف شو هو,i feel pain inside i do not know what it is,lev,Stomach pain,Other,Other,Other,Other,Other,Other
+بطني يعورني ألم خفيف ويزيد بعد الأكل,i have a dull ache in my stomach it gets worse after i eat,gulf,Stomach pain,Stomach pain,Stomach pain,Stomach pain,Other,Other,Other
+في وجع خفيف ببطني وبيزيد بعد ما آكل,i have a dull ache in my stomach it gets worse after i eat,lev,Stomach pain,Stomach pain,Stomach pain,Stomach pain,Other,Other,Other
+بطني يعورني وايد,i have a hard pain in my stomach,gulf,Stomach pain,Stomach pain,Stomach pain,Stomach pain,Other,Other,Other
+عندي وجع قوي ببطني,i have a hard pain in my stomach,lev,Stomach pain,Stomach pain,Stomach pain,Stomach pain,Other,Other,Other
+يجيني ألم في راسي كل يوم,i have a head pain every single day,gulf,Stomach pain,Headache,Headache,Headache,Other,Other,Other
+بيجيني وجع براسي كل يوم,i have a head pain every single day,lev,Stomach pain,Headache,Headache,Headache,Other,Other,Other
+فيه ألم حاد أسفل بطني,i have a sharp pain in my lower stomach,gulf,Stomach pain,Stomach pain,Stomach pain,Stomach pain,Other,Other,Other
+في وجع حاد بأسفل بطني,i have a sharp pain in my lower stomach,lev,Stomach pain,Stomach pain,Stomach pain,Stomach pain,Other,Other,Other
+جسمي يعورني من داخل بين وركي وكتوفي,my body aches on the inside between my hips and shoulders,gulf,Stomach pain,Stomach pain,Stomach pain,Stomach pain,Other,Other,Other
+جسمي بيوجعني من جوّا بين خصري وكتافي,my body aches on the inside between my hips and shoulders,lev,Stomach pain,Stomach pain,Dizziness or weakness,Stomach pain,Other,Other,Other
+بطني أحسه مليان ومنفوخ بعد الأكلات الكبيرة,my stomach feels full and upset and bloating after big meals,gulf,Stomach pain,Stomach pain,Stomach pain,Stomach pain,Other,Other,Other
+بطني بحسها مليانة ومنفوخة بعد الأكلات الكبيرة,my stomach feels full and upset and bloating after big meals,lev,Stomach pain,Stomach pain,Stomach pain,Stomach pain,Other,Other,Other

@@ -1,0 +1,9 @@
+,,recall,recall,recall,macro_f1,macro_f1,macro_f1
+testset,,ar_symptom,sakeenah_ar,sakeenah_en,ar_symptom,sakeenah_ar,sakeenah_en
+model,train,,,,,,
+TF-IDF + Logistic Regression,bilingual,0.868,0.867,0.8,0.93,0.759,0.717
+TF-IDF + Logistic Regression,en_only,0.0,0.0,0.733,0.0,0.243,0.799
+TF-IDF + linear SVM,bilingual,0.863,0.867,0.833,0.927,0.758,0.735
+TF-IDF + linear SVM,en_only,0.0,0.0,0.767,0.0,0.244,0.804
+fastText,bilingual,0.821,0.867,0.867,0.902,0.686,0.694
+fastText,en_only,0.0,0.011,0.811,0.0,0.125,0.771

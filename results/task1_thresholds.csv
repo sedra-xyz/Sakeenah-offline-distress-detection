@@ -1,0 +1,19 @@
+model,train,seed,threshold
+TF-IDF + Logistic Regression,bilingual,0,0.1893
+TF-IDF + Logistic Regression,bilingual,1,0.1893
+TF-IDF + Logistic Regression,bilingual,2,0.1893
+TF-IDF + linear SVM,bilingual,0,0.2409
+TF-IDF + linear SVM,bilingual,1,0.2409
+TF-IDF + linear SVM,bilingual,2,0.2409
+fastText,bilingual,0,0.14
+fastText,bilingual,1,0.14
+fastText,bilingual,2,0.1192
+TF-IDF + Logistic Regression,en_only,0,0.6068
+TF-IDF + Logistic Regression,en_only,1,0.6068
+TF-IDF + Logistic Regression,en_only,2,0.6068
+TF-IDF + linear SVM,en_only,0,0.3604
+TF-IDF + linear SVM,en_only,1,0.3604
+TF-IDF + linear SVM,en_only,2,0.3604
+fastText,en_only,0,0.7139
+fastText,en_only,1,0.7139
+fastText,en_only,2,0.5834

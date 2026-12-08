@@ -1,0 +1,56 @@
+testset,condition,model,distress_recall,macro_f1
+pool_test,clean,"Keywords, substring (A)",0.495,0.536
+pool_test,clean,"Keywords, whole-word + negation (B)",0.505,0.584
+pool_test,clean,TF-IDF + Logistic Regression,1.0,0.862
+pool_test,clean,TF-IDF + linear SVM,1.0,0.865
+pool_test,clean,fastText,1.0,0.846
+pool_test,noise10,"Keywords, substring (A)",0.474,0.53
+pool_test,noise10,"Keywords, whole-word + negation (B)",0.484,0.57
+pool_test,noise10,TF-IDF + Logistic Regression,1.0,0.855
+pool_test,noise10,TF-IDF + linear SVM,1.0,0.865
+pool_test,noise10,fastText,1.0,0.834
+pool_test,noise20,"Keywords, substring (A)",0.421,0.502
+pool_test,noise20,"Keywords, whole-word + negation (B)",0.4,0.522
+pool_test,noise20,TF-IDF + Logistic Regression,1.0,0.841
+pool_test,noise20,TF-IDF + linear SVM,1.0,0.841
+pool_test,noise20,fastText,1.0,0.83
+sakeenah,clean,"Keywords, substring (A)",0.467,0.655
+sakeenah,clean,"Keywords, whole-word + negation (B)",0.467,0.703
+sakeenah,clean,TF-IDF + Logistic Regression,0.833,0.737
+sakeenah,clean,TF-IDF + linear SVM,0.85,0.745
+sakeenah,clean,fastText,0.867,0.688
+sakeenah,noise10,"Keywords, substring (A)",0.383,0.604
+sakeenah,noise10,"Keywords, whole-word + negation (B)",0.417,0.651
+sakeenah,noise10,TF-IDF + Logistic Regression,0.817,0.728
+sakeenah,noise10,TF-IDF + linear SVM,0.833,0.733
+sakeenah,noise10,fastText,0.85,0.68
+sakeenah,noise20,"Keywords, substring (A)",0.35,0.595
+sakeenah,noise20,"Keywords, whole-word + negation (B)",0.35,0.634
+sakeenah,noise20,TF-IDF + Logistic Regression,0.833,0.721
+sakeenah,noise20,TF-IDF + linear SVM,0.833,0.724
+sakeenah,noise20,fastText,0.85,0.669
+kaggle_asr,clean,"Keywords, substring (A)",0.47,0.639
+kaggle_asr,clean,"Keywords, whole-word + negation (B)",0.49,0.658
+kaggle_asr,clean,TF-IDF + Logistic Regression,1.0,1.0
+kaggle_asr,clean,TF-IDF + linear SVM,1.0,1.0
+kaggle_asr,clean,fastText,1.0,1.0
+kaggle_asr,whisper,"Keywords, substring (A)",0.419,0.591
+kaggle_asr,whisper,"Keywords, whole-word + negation (B)",0.414,0.586
+kaggle_asr,whisper,TF-IDF + Logistic Regression,0.96,0.979
+kaggle_asr,whisper,TF-IDF + linear SVM,0.96,0.979
+kaggle_asr,whisper,fastText,0.96,0.979
+ar_symptom,clean,"Keywords, substring (A)",0.447,0.618
+ar_symptom,clean,"Keywords, whole-word + negation (B)",0.189,0.319
+ar_symptom,clean,TF-IDF + Logistic Regression,0.868,0.93
+ar_symptom,clean,TF-IDF + linear SVM,0.863,0.927
+ar_symptom,clean,fastText,0.821,0.902
+ar_symptom,noise10,"Keywords, substring (A)",0.389,0.561
+ar_symptom,noise10,"Keywords, whole-word + negation (B)",0.153,0.265
+ar_symptom,noise10,TF-IDF + Logistic Regression,0.853,0.92
+ar_symptom,noise10,TF-IDF + linear SVM,0.832,0.908
+ar_symptom,noise10,fastText,0.775,0.874
+ar_symptom,noise20,"Keywords, substring (A)",0.353,0.521
+ar_symptom,noise20,"Keywords, whole-word + negation (B)",0.132,0.233
+ar_symptom,noise20,TF-IDF + Logistic Regression,0.837,0.911
+ar_symptom,noise20,TF-IDF + linear SVM,0.811,0.895
+ar_symptom,noise20,fastText,0.735,0.847

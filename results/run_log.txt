@@ -1,0 +1,55 @@
+Task 1 ...
+  task1 bilingual TF-IDF + Logistic Regression   seed 0 threshold 0.207
+  task1 bilingual TF-IDF + Logistic Regression   seed 1 threshold 0.207
+  task1 bilingual TF-IDF + Logistic Regression   seed 2 threshold 0.207
+  task1 bilingual TF-IDF + linear SVM            seed 0 threshold 0.236
+  task1 bilingual TF-IDF + linear SVM            seed 1 threshold 0.236
+  task1 bilingual TF-IDF + linear SVM            seed 2 threshold 0.236
+  task1 bilingual fastText                       seed 0 threshold 0.152
+  task1 bilingual fastText                       seed 1 threshold 0.152
+  task1 bilingual fastText                       seed 2 threshold 0.142
+  task1 en_only   TF-IDF + Logistic Regression   seed 0 threshold 0.606
+  task1 en_only   TF-IDF + Logistic Regression   seed 1 threshold 0.606
+  task1 en_only   TF-IDF + Logistic Regression   seed 2 threshold 0.606
+  task1 en_only   TF-IDF + linear SVM            seed 0 threshold 0.360
+  task1 en_only   TF-IDF + linear SVM            seed 1 threshold 0.360
+  task1 en_only   TF-IDF + linear SVM            seed 2 threshold 0.360
+  task1 en_only   fastText                       seed 0 threshold 0.758
+  task1 en_only   fastText                       seed 1 threshold 0.758
+  task1 en_only   fastText                       seed 2 threshold 0.608
+Task 2 ...
+  task2 bilingual TF-IDF + Logistic Regression   seed 0
+  task2 bilingual TF-IDF + Logistic Regression   seed 1
+  task2 bilingual TF-IDF + Logistic Regression   seed 2
+  task2 bilingual TF-IDF + linear SVM            seed 0
+  task2 bilingual TF-IDF + linear SVM            seed 1
+  task2 bilingual TF-IDF + linear SVM            seed 2
+  task2 bilingual fastText                       seed 0
+  task2 bilingual fastText                       seed 1
+  task2 bilingual fastText                       seed 2
+  task2 en_only   TF-IDF + Logistic Regression   seed 0
+  task2 en_only   TF-IDF + Logistic Regression   seed 1
+  task2 en_only   TF-IDF + Logistic Regression   seed 2
+  task2 en_only   TF-IDF + linear SVM            seed 0
+  task2 en_only   TF-IDF + linear SVM            seed 1
+  task2 en_only   TF-IDF + linear SVM            seed 2
+  task2 en_only   fastText                       seed 0
+  task2 en_only   fastText                       seed 1
+  task2 en_only   fastText                       seed 2
+Deployment ...
+Traceback (most recent call last):
+  File "/mnt/attach/project-files/phase2/src/run_experiments.py", line 347, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/attach/project-files/phase2/src/run_experiments.py", line 342, in main
+    run_deployment(trained1, t1, sak).to_csv(RES / "deployment.csv", index=False)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/mnt/attach/project-files/phase2/src/run_experiments.py", line 276, in run_deployment
+    out = subprocess.run([sys.executable, str(snip), str(ROOT / "src"), kind, str(path), str(tf)],
+          ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         capture_output=True, text=True, check=True).stdout
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/usr/local/bin/python3', '/mnt/attach/project-files/phase2/results/models/_latency.py', '/mnt/attach/project-files/phase2/src', 'fasttext', '/mnt/attach/project-files/phase2/results/models/task1_fasttext.ftz', '/mnt/attach/project-files/phase2/results/models/_latency_texts.json']' returned non-zero exit status 1.

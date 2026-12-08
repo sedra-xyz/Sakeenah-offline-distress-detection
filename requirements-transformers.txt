@@ -1,0 +1,6 @@
+# Optional: Level 1 compact transformers and Level 2/3 LLMs (need internet once to download models)
+torch>=2.2
+transformers>=4.44
+tokenizers>=0.15
+google-genai>=1.0          # Level 3, Gemini 2.5 Flash (needs GEMINI_API_KEY)
+# Level 2 needs Ollama installed separately: https://ollama.com  (ollama pull llama3.2:1b / llama3.2:3b)

@@ -1,0 +1,1 @@
+{"model": "llama3.2:1b", "backend": "ollama", "median_ms": 2438.7600000482053, "p95_ms": 2707.5304500060156, "offline": true}

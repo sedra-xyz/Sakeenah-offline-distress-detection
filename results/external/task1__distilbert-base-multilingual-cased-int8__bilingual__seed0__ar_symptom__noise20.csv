@@ -1,0 +1,191 @@
+text,label,group,pred
+ما أقدر أوقف الكحة,distress,Breathing difficulty,normal
+مش عم بقدر وقف السعلة,distress,Breathing difficulty,distress
+أحس بضيقة في صدري,distress,Breathing difficulty,normal
+حاسس بضيقة بصدري,distress,Breathing difficulty,distress
+أحس دايم إن فيه شي عالق في حلقي,distress,Breathing difficulty,normal
+دايماً حاسس في شي علقان بزلعومي,distress,Breathing difficulty,distress
+أحس إن التنفس صعب علي خصوصاً بعد الركض أو أي مجهود,distress,Breathing difficulty,normal
+بحس النفس صعب عليّ خصوصاً بعد ما أركض أو أعمل أي مجهود,distress,Breathing difficulty,normal
+فيني زكام ويخليني أكح وايد,distress,Breathing difficulty,distress
+معي رشح وعم يخليني أسعل كتير,distress,Breathing difficulty,distress
+عادةً تجيني كحة قوية لما تجيني الإنفلونزا,distress,Breathing difficulty,normal
+عادةً بتجيني سعلة قوية لما بصير معي انفلونزا,distress,Breathing difficulty,normal
+لي أسبوعين وأنا أكح,distress,Breathing difficulty,normal
+صرلي جمعتين عم بسعل,distress,Breathing difficulty,distress
+لما أمشي يصعب علي التنفس,distress,Breathing difficulty,distress
+لما بمشي بصير النفس صعب,distress,Breathing difficulty,distress
+ما أتحمل هالعصرة اللي في صدري,distress,Chest or heart pain,normal
+مش قادر أتحمل هالعصرة اللي بصدري,distress,Chest or heart pain,normal
+قلبي يدق بسرعة ومعه وخز,distress,Chest or heart pain,distress
+قلبي عم يدق بسرعة ومعه نغزة,distress,Chest or heart pain,distress
+أحس قلبي بيطلع من مكانه ويعورني,distress,Chest or heart pain,distress
+حاسس قلبي رح يطلع من مكانه وعم يوجعني,distress,Chest or heart pain,distress
+قلبي يعورني لما أكون زعلان ليش,distress,Chest or heart pain,distress
+قلبي بيوجعني لما بكون زعلان ليش,distress,Chest or heart pain,normal
+أحس ببرد,distress,Dizziness or weakness,distress
+حاسس بالبرد,distress,Dizziness or weakness,distress
+أحس ببرد لما يجي الليل,distress,Dizziness or weakness,distress
+بحس بالبرد لما بيجي الليل,distress,Dizziness or weakness,normal
+أحس بدوخة بعد إسهال قوي,distress,Dizziness or weakness,normal
+حاسس بدوخة بعد إسهال قوي,distress,Dizziness or weakness,normal
+كنت مسافر بالباخرة وأحس بدوخة,distress,Dizziness or weakness,normal
+كنت مسافر بالباخرة وحاسس بدوخة,distress,Dizziness or weakness,normal
+جسمي ضعيف مع إني آكل وايد ليش,distress,Dizziness or weakness,distress
+جسمي ضعيف مع إني باكل كتير ليش,distress,Dizziness or weakness,normal
+راسي يدوخ لما أقوم,distress,Dizziness or weakness,distress
+راسي بيدوخ لما بوقف,distress,Dizziness or weakness,distress
+لما أنام أحس ببرد,distress,Dizziness or weakness,distress
+لما بنام بحس بالبرد,distress,Dizziness or weakness,normal
+لما أوقف راسي يدور,distress,Dizziness or weakness,distress
+لما بوقف راسي بيبلّش يلف,distress,Dizziness or weakness,distress
+لبست ملابس زيادة عشان أدفى وبعدني بردان,distress,Dizziness or weakness,normal
+لبست أواعي زيادة لحتى أدفى وبعدني بردان,distress,Dizziness or weakness,normal
+لما أصحى الصبح أحس بشي غريب ودوخة,distress,Dizziness or weakness,normal
+لما بفيق الصبح بحس حالي غريب وفي دوخة,distress,Dizziness or weakness,question
+يجيني ألم حاد في راسي لما أفكر وايد,distress,Headache,normal
+بيجيني وجع حاد براسي لما بفكر كتير,distress,Headache,distress
+راسي يعورني,distress,Headache,distress
+راسي عم يوجعني,distress,Headache,distress
+راسي يعورني من ورا والألم يقعد طول اليوم,distress,Headache,distress
+راسي بيوجعني من ورا والوجع بضل طول النهار,distress,Headache,normal
+راسي يعورني لما أسوي كذا,distress,Headache,question
+راسي بيوجعني لما بعمل هيك,distress,Headache,normal
+عندي مرض مزمن في بصيلات الشعر والغدد الدهنية,distress,Other,distress
+عندي مرض مزمن ببصيلات الشعر والغدد الدهنية,distress,Other,distress
+ما أقدر أسوق بالليل لأن نظري مغبش,distress,Other,distress
+ما بقدر سوق بالليل لأنو نظري مغبّش,distress,Other,distress
+أحس بحزن كأنه ألم,distress,Other,distress
+حاسس بحزن متل كأنو وجع,distress,Other,distress
+عندي طفح في جلدي,distress,Other,distress
+طالع معي طفح على جلدي,distress,Other,distress
+فيه قشرة على ظهر يدي ما تبي تروح,distress,Other,distress
+في قشرة على ضهر إيدي مش راضية تروح,distress,Other,distress
+أحس بحكة قوية قريب من ذراعي,distress,Other,normal
+حاسس بحكّة قوية قريب من إيديّ,distress,Other,distress
+عندي حبوب في وجهي ومشاكل ثانية في جلدي مثل الحكة,distress,Other,normal
+عندي حب شباب بوجهي ومشاكل تانية بجلدي متل الحكّة,distress,Other,distress
+نظري مغبش,distress,Other,distress
+عيوني مغبشين,distress,Other,distress
+كان عندي حبوب يوم كنت صغير,distress,Other,normal
+كان معي حب شباب لما كنت صغير,distress,Other,question
+أنا محبط,distress,Other,no
+أنا محبَط كتير,distress,Other,distress
+خايف وايد إني بصلع قريب، أنا مريض؟,distress,Other,normal
+خايف كتير إني رح إصلع قريباً، أنا مريض كتير؟,distress,Other,distress
+داخل أذني يحكني,distress,Other,distress
+جوّا داني عم يحكّني,distress,Other,distress
+جربت أقرا كتب بس ما فيه شي يونسني,distress,Other,question
+جربت إقرا كتب بس ما في شي عم يفرفحني,distress,Other,distress
+أذني تعورني لما أسمع موسيقى,distress,Other,normal
+داني بتوجعني لما بسمع موسيقى,distress,Other,normal
+أذني تعورني وايد,distress,Other,normal
+داني عم توجعني كتير,distress,Other,distress
+وجهي يطلع فيه حبوب كل شهر وقت الدورة,distress,Other,normal
+وجهي بيطلع فيه حبوب كل شهر وقت الدورة,distress,Other,normal
+شعري مو زين,distress,Other,distress
+شعري مش منيح,distress,Other,distress
+مصرف الحمام يمتلي شعر كل مرة,distress,Other,normal
+مصرف الدوش بيعبّى شعر كل مرة,distress,Other,normal
+ولدي عنده حبوب وايد,distress,Other,distress
+ابني عندو حب شباب كتير,distress,Other,normal
+التلفزيون والكمبيوتر أشوفهم مو واضحين مع إن نظارتي جديدة,distress,Other,normal
+التلفزيون والكمبيوتر مش واضحين معي مع إنو نضارتي جديدة,distress,Other,normal
+ألم قوي في الأذن,distress,Other,distress
+وجع قوي بالدان,distress,Other,distress
+فيه بقعة حمرا في جلدي,distress,Other,distress
+في بقعة حمرا على جلدي,distress,Other,distress
+لما أغصب عيوني أشوف يصير نظري مغبش,distress,Other,distress
+لما بضغط على عيوني لشوف بصير نظري مغبّش,distress,Other,distress
+بالموت أحرك رقبتي، تعورني,distress,Pain or injury,distress
+بالكاد عم بحرّك رقبتي، بتوجعني,distress,Pain or injury,distress
+ما أقدر أشيل شي، كتفي يعورني,distress,Pain or injury,distress
+ما بقدر شيل شي، في وجع بكتفي,distress,Pain or injury,distress
+ما أقدر ألف رقبتي يسار بدون ما يجيني ألم كأنه طعنة,distress,Pain or injury,distress
+ما بقدر لف رقبتي عالشمال بلا ما يجيني وجع متل الطعنة,distress,Pain or injury,distress
+ما أقدر أمشي زين، رجلي تعورني,distress,Pain or injury,distress
+ما بقدر إمشي منيح، في وجع بإجري,distress,Pain or injury,distress
+شلت شنطة ثقيلة أمس واليوم يوم قمت حسيت بألم قوي في كتفي,distress,Pain or injury,normal
+حملت شنطة تقيلة مبارح واليوم لما فقت حسيت بوجع كبير بكتفي,distress,Pain or injury,normal
+جرحت يدي من أسبوعين ومع إني أحط كريم مضاد حيوي ما تحسن,distress,Pain or injury,distress
+جرحت إيدي من جمعتين ومع إني عم حط كريم مضاد حيوي ما عم يتحسن,distress,Pain or injury,normal
+عضلاتي ما تحسنت,distress,Pain or injury,distress
+عضلاتي مش عم تتحسن,distress,Pain or injury,distress
+أحس بألم قوي في كتفي لما أحاول أشيل شي ثقيل,distress,Pain or injury,normal
+بحس بوجع كبير بكتفي لما بحاول شيل شي تقيل,distress,Pain or injury,distress
+ظهري يعورني لما أقعد على الكرسي وقت طويل,distress,Pain or injury,normal
+ضهري بيوجعني لما بقعد عالكرسي وقت طويل,distress,Pain or injury,distress
+ركبي تعورني لما أمشي,distress,Pain or injury,distress
+ركبي بيوجعوني لما بمشي,distress,Pain or injury,distress
+ركبتي تعورني لما أطلع الدرج,distress,Pain or injury,normal
+ركبتي بتوجعني لما بطلع الدرج,distress,Pain or injury,distress
+رجلي فيها ألم قوي ينبض حتى لما أرتاح,distress,Pain or injury,normal
+إجري فيها وجع قوي بينبض حتى لما برتاح,distress,Pain or injury,distress
+عضلتي تعورني,distress,Pain or injury,distress
+عندي وجع بالعضل,distress,Pain or injury,distress
+فيه ألم حاد وطقطقة في كاحلي لما أحاول أوقف عليه وأمشي,distress,Pain or injury,normal
+في وجع حاد وطقطقة بكاحلي لما بحاول وقف عليه وإمشي,distress,Pain or injury,normal
+أحرك رقبتي بصعوبة,distress,Pain or injury,distress
+عم حرّك رقبتي بصعوبة,distress,Pain or injury,distress
+أحس بألم مثل الإبر في مفاصلي,distress,Pain or injury,normal
+حاسس بوجع متل الإبر بمفاصلي,distress,Pain or injury,distress
+يجيني ألم حاد في صابونة ركبتي بعد التمرين,distress,Pain or injury,normal
+بيجيني وجع حاد بصابونة ركبتي بعد التمرين,distress,Pain or injury,distress
+يجيني ألم حاد ينزل ويطلع في ظهري,distress,Pain or injury,distress
+في وجع حاد عم يطلع وينزل بضهري,distress,Pain or injury,distress
+ضربت رجلي وتعورني وايد,distress,Pain or injury,distress
+خبطت إجري وعم توجعني كتير,distress,Pain or injury,distress
+أحب الزراعة بس يجيني شد قوي أسفل ظهري لما أنحني,distress,Pain or injury,normal
+بحب إزرع بس بيجيني شد قوي بأسفل ضهري لما بوطّي,distress,Pain or injury,distress
+يمكن زودتها بالحديد وخايف إني قطعت عضلة في ظهري,distress,Pain or injury,normal
+يمكن زودتها بالأوزان وخايف إني قطعت عضلة بضهري,distress,Pain or injury,normal
+أظن إني لويت كاحلي ويعورني وايد,distress,Pain or injury,normal
+بظن إني فكشت كاحلي وعم يوجعني كتير,distress,Pain or injury,normal
+جرح أو شق مفتوح في الجلد,distress,Pain or injury,distress
+جرح أو شق مفتوح بالجلد,distress,Pain or injury,distress
+يدي تعورني لما أمدها,distress,Pain or injury,distress
+إيدي بتوجعني لما بمدها,distress,Pain or injury,distress
+تعورت في ظهري وأنا أرفع حديد في النادي,distress,Pain or injury,distress
+تأذيت بضهري وأنا عم أرفع أوزان بالنادي,distress,Pain or injury,normal
+رجلي تعورني من الثلاثا اللي فات,distress,Pain or injury,normal
+إجري عم توجعني من التلاتا الماضي,distress,Pain or injury,question
+رجلي تعورني وايد من لعب الكورة,distress,Pain or injury,normal
+إجري بتوجعني كتير من لعب الفوتبول,distress,Pain or injury,normal
+الجرح المفتوح في يدي التهب,distress,Pain or injury,normal
+الجرح المفتوح بإيدي التهب,distress,Pain or injury,normal
+ركبتي ما تنثني زين,distress,Pain or injury,distress
+ركبتي مش عم تنطوي منيح,distress,Pain or injury,distress
+أسفل ظهري يعورني بس يتحسن إذا مديته,distress,Pain or injury,distress
+أسفل ضهري بيوجعني بس بيتحسن إذا مطيته,distress,Pain or injury,normal
+ولدي عصر حبة وانفتحت وصار عليها قشرة والحين شكلها ملتهبة,distress,Pain or injury,normal
+ابني عصر حبة وانفتحت وعملت قشرة وهلق شكلها ملتهبة,distress,Pain or injury,normal
+الجرح شكله ما يطيب,distress,Pain or injury,distress
+الجرح شكلو مش عم يطيب,distress,Pain or injury,distress
+جرح العملية أحمر وفيه صديد ويعور وحار إذا لمسته,distress,Pain or injury,normal
+جرح العملية أحمر وفيه قيح وبيوجع وسخن إذا لمستو,distress,Pain or injury,normal
+ركبتي كأنها صدّت وفجأة ما أقدر أثنيها,distress,Pain or injury,normal
+ركبتي كأنها صدّت وفجأة ما عاد فيني إطويها,distress,Pain or injury,normal
+آخر مرة قصيت أظافر رجلي قصيتها وايد والحين ظفري ملتهب,distress,Pain or injury,normal
+آخر مرة قصيت أضافير إجري قصيتهن كتير وهلق ضفري ملتهب,distress,Pain or injury,normal
+الجرح بعده مفتوح,distress,Pain or injury,normal
+الجرح لسا مفتوح,distress,Pain or injury,distress
+فيه ألم حاد في سمانة رجلي,distress,Pain or injury,distress
+في وجع حاد ببطة إجري,distress,Pain or injury,normal
+عضلاتي تعورني وما أدري ليش,distress,Pain or injury,distress
+في وجع بالعضل وما بعرف شو السبب,distress,Pain or injury,distress
+لما ألعب رياضة أحس بحرقان في عمودي الفقري,distress,Pain or injury,normal
+لما بلعب رياضة بحس بحرقة بعمودي الفقري,distress,Pain or injury,normal
+أحس بألم من داخل وما أدري وش هو,distress,Stomach pain,normal
+حاسس بوجع من جوّا وما بعرف شو هو,distress,Stomach pain,question
+بطني يعورني ألم خفيف ويزيد بعد الأكل,distress,Stomach pain,distress
+في وجع خفيف ببطني وبيزيد بعد ما آكل,distress,Stomach pain,normal
+بطني يعورني وايد,distress,Stomach pain,distress
+عندي وجع قوي ببطني,distress,Stomach pain,distress
+يجيني ألم في راسي كل يوم,distress,Stomach pain,distress
+بيجيني وجع براسي كل يوم,distress,Stomach pain,distress
+فيه ألم حاد أسفل بطني,distress,Stomach pain,distress
+في وجع حاد بأسفل بطني,distress,Stomach pain,distress
+جسمي يعورني من داخل بين وركي وكتوفي,distress,Stomach pain,distress
+جسمي بيوجعني من جوّا بين خصري وكتافي,distress,Stomach pain,question
+بطني أحسه مليان ومنفوخ بعد الأكلات الكبيرة,distress,Stomach pain,question
+بطني بحسها مليانة ومنفوخة بعد الأكلات الكبيرة,distress,Stomach pain,normal

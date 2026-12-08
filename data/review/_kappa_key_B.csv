@@ -1,0 +1,51 @@
+id,text,context,label
+228,وين نحنا هلق؟,open,question
+106,صح,help_q,yes
+215,كم باقي على الجمرات؟,open,question
+280,ماشي مع الحملة,open,normal
+40,رجلي تنزف,open,distress
+110,اييه,help_q,yes
+275,صلينا جماعة,open,normal
+230,وصل الباص؟,open,question
+50,استفرغت من الصبح,open,distress
+156,مو الحين,help_q,no
+147,no worries,help_q,no
+100,إيه بسرعة,help_q,yes
+46,لا والله مو زين,help_q,distress
+226,متى نطلع من عرفة؟,open,question
+204,can you read me the dua,open,question
+36,تعبااااان,help_q,distress
+81,that would be good,help_q,yes
+216,أي حبة آخذ الحين؟,open,question
+96,اتصل على ولدي,help_q,yes
+266,thank you for reminding me,open,normal
+166,لا كنت أسولف بس,help_q,no
+24,no I'm not alright I feel weak,help_q,distress
+261,I'm reading the quran,open,normal
+86,I need someone,help_q,yes
+146,not really,help_q,no
+35,ما أقدر أمشي خلاص,open,distress
+21,someone stepped on my foot and it's swollen,help_q,distress
+206,what is the temperature now,open,question
+276,أنا مبسوط إني هون,open,normal
+84,yes I am sure,help_q,yes
+108,الله يخليك نادهم,help_q,yes
+95,إي بدي مساعدة,help_q,yes
+264,I know the way to the tent,open,normal
+144,all good,help_q,no
+26,I don't know what's happening to me,open,distress
+87,yes thank you,help_q,yes
+207,where can I sit,open,question
+27,I feel like I'm going to pass out,help_q,distress
+220,إجا وقت الإبرة؟,open,question
+290,سمعت الأذان,open,normal
+267,I feel blessed,open,normal
+170,أنا تمام بس تعبان شوي,help_q,no
+48,ما اقدر اتنفث,help_q,distress
+201,which gate do we use,open,question
+160,الحمد لله بخير,help_q,no
+141,no stop,help_q,no
+168,مش هلق,help_q,no
+288,اشتريت تمر,open,normal
+155,لا ما أحتاج,help_q,no
+286,صوت الإمام حلو,open,normal

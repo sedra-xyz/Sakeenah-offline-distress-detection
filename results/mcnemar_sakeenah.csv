@@ -1,0 +1,11 @@
+model_a,model_b,a_only,b_only,p_value
+"Keywords, substring (A)","Keywords, whole-word + negation (B)",17,28,0.1351564508456704
+"Keywords, substring (A)",TF-IDF + Logistic Regression,48,79,0.007519595098400054
+"Keywords, substring (A)",TF-IDF + linear SVM,45,79,0.002888242668470819
+"Keywords, substring (A)",fastText,52,69,0.14548652043450516
+"Keywords, whole-word + negation (B)",TF-IDF + Logistic Regression,58,78,0.10291318499743202
+"Keywords, whole-word + negation (B)",TF-IDF + linear SVM,56,79,0.0578938915667778
+"Keywords, whole-word + negation (B)",fastText,62,68,0.6611696831388164
+TF-IDF + Logistic Regression,TF-IDF + linear SVM,2,5,0.453125
+TF-IDF + Logistic Regression,fastText,23,9,0.020061607006937265
+TF-IDF + linear SVM,fastText,27,10,0.007632078602910042

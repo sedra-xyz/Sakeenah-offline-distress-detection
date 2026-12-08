@@ -1,0 +1,6 @@
+model,train,task,seed,threshold,size_mb,median_ms,p95_ms,offline,backend,n_api_calls
+bert-base-arabic-camelbert-da (8-bit),bilingual,1.0,0.0,0.125,179.904584,22.25949999410659,34.39391001593321,True,,
+distilbert-base-multilingual-cased (8-bit),,1.0,0.0,0.9505000114440918,412.208819,44.730400026310235,66.48822508868761,True,,
+distilbert-base-multilingual-cased (8-bit),,1.0,0.0,0.017500000074505806,412.208819,11.605350009631366,19.52279495308175,True,,
+gemini-3.5-flash-lite,,,,,,1519.9185000965372,4966.388289968017,False,gemini,635.0
+llama3.2:1b,,,,,,2438.7600000482053,2707.5304500060156,True,ollama,

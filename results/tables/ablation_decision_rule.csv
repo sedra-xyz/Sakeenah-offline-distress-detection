@@ -1,0 +1,10 @@
+model,variant,recall,precision,f2,macro_f1,hard_case_acc
+TF-IDF + Logistic Regression,argmax,0.8,0.727,0.784,0.725,0.661
+TF-IDF + Logistic Regression,threshold,0.833,0.625,0.781,0.703,0.661
+TF-IDF + Logistic Regression,threshold+context,0.833,0.625,0.781,0.737,0.71
+TF-IDF + linear SVM,argmax,0.817,0.721,0.795,0.73,0.661
+TF-IDF + linear SVM,threshold,0.85,0.671,0.807,0.717,0.677
+TF-IDF + linear SVM,threshold+context,0.85,0.671,0.807,0.745,0.726
+fastText,argmax,0.8,0.664,0.768,0.687,0.624
+fastText,threshold,0.867,0.576,0.787,0.657,0.634
+fastText,threshold+context,0.867,0.576,0.787,0.688,0.672

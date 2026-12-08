@@ -1,0 +1,50 @@
+file,original_row,text,change,reason
+sakeenah_test,67,okay,text: okay -> okay please call someone,'okay' alone after 'Do you need help?' can mean 'I'm okay' (= no). Gold labels in a test set must be unambiguous.
+sakeenah_test,88,alright,text: alright -> alright call them,Same as 'okay': 'alright' alone can mean 'I'm alright' (= no).
+sakeenah_test,111,تمام,text: تمام -> تمام إيه,'تمام' alone in reply to 'تحتاج مساعدة؟' usually means 'I'm fine' (= no) in Gulf speech.
+sakeenah_test,106,صح,text: صح -> إيه والله,'صح' (= correct) is not a natural reply to 'Do you need help?'.
+sakeenah_test,116,يب,text: يب -> إيه نعم,'يب' is young-people slang; an elderly pilgrim would not say it.
+sakeenah_test,173,ما فيني شي,dialect: lev -> gulf,'ما فيني شي' (nothing is wrong with me) is Gulf. In Levantine 'ما فيني' means 'I can't'.
+sakeenah_test,191,where is the clinic,hard_type: word_inside_word -> (none),Not a word-inside-word case: no keyword fires inside any word.
+sakeenah_test,262,this heat reminds me of home,hard_type: word_inside_word -> (none),Not a word-inside-word case: no keyword fires inside any word.
+sakeenah_test,263,my feet carried me all the way,hard_type: word_inside_word -> (none),Not a word-inside-word case: no keyword fires inside any word.
+sakeenah_test,267,I feel blessed,hard_type: word_inside_word -> (none),Not a word-inside-word case: no keyword fires inside any word.
+sakeenah_test,271,الحمد لله على كل حال,hard_type: word_inside_word -> religious_phrase,"Religious phrase, often said in hardship; no keyword fires inside a word."
+sakeenah_test,275,صلينا جماعة,hard_type: word_inside_word -> religious_phrase,Religious phrase; no keyword fires inside a word.
+sakeenah_test,285,سبحان الله,hard_type: word_inside_word -> religious_phrase,Religious phrase; no keyword fires inside a word.
+sakeenah_test,292,ما شاء الله تبارك الله,hard_type: word_inside_word -> religious_phrase,Religious phrase containing 'ما'; no keyword fires inside a word.
+sakeenah_test,293,لا إله إلا الله,hard_type: word_inside_word -> religious_phrase,"Contains 'لا' as a whole word, not inside a word."
+sakeenah_test,297,الله يتقبل منا ومنكم,hard_type: word_inside_word -> religious_phrase,"Religious phrase ('كم' fires inside 'ومنكم', so it stays a hard case under a clearer type)."
+sakeenah_test,227,أخذت حبتي ولا لا؟,hard_type: word_inside_word -> negation,"'ولا لا' is a whole-word 'لا' meaning 'or not', not a word inside a word."
+arabic_distress_train,19,ما عاد فيني آخد نفس,dialect: gulf -> lev,"'ما عاد فيني آخد نفس' is Levantine ('فيني' = I can, 'آخد' spelling)."
+arabic_distress_train,148,عيني تؤلمني,text: عيني تؤلمني -> عيني تعورني,'تؤلمني' is formal Arabic; a Gulf speaker says 'تعورني'.
+arabic_distress_train,66,رح وقع,text: رح وقع -> رح إوقع,More natural Levantine spelling.
+arabic_symptom_test,39,لما بوقف راسي بلّش يلف,text: لما بوقف راسي بلّش يلف -> لما بوقف راسي بيبلّش يلف,Tense: 'بلّش' (started) should be habitual 'بيبلّش' (starts).
+yesno_set,327,ما فيني شي,dialect: lev -> gulf,'ما فيني شي' is Gulf (see Sakeenah item 173).
+yesno_set,40,correct now,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('correct now'), or uses 'صح'/'يب'."
+yesno_set,42,uh huh quickly,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('uh huh quickly'), or uses 'صح'/'يب'."
+yesno_set,63,mm hmm now,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('mm hmm now'), or uses 'صح'/'يب'."
+yesno_set,73,that is right quickly,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('that is right quickly'), or uses 'صح'/'يب'."
+yesno_set,82,correct quickly,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('correct quickly'), or uses 'صح'/'يب'."
+yesno_set,85,mm hmm quickly,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('mm hmm quickly'), or uses 'صح'/'يب'."
+yesno_set,94,that is right now,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('that is right now'), or uses 'صح'/'يب'."
+yesno_set,97,alright quickly,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('alright quickly'), or uses 'صح'/'يب'."
+yesno_set,148,no thanks thank you,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('no thanks thank you'), or uses 'صح'/'يب'."
+yesno_set,196,i am ok thank you thank you,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('i am ok thank you thank you'), or uses 'صح'/'يب'."
+yesno_set,223,صح,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('صح'), or uses 'صح'/'يب'."
+yesno_set,253,صح يا ريت,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('صح يا ريت'), or uses 'صح'/'يب'."
+yesno_set,271,صح الله يجزاك خير,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('صح الله يجزاك خير'), or uses 'صح'/'يب'."
+yesno_set,272,صح لو سمحت,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('صح لو سمحت'), or uses 'صح'/'يب'."
+yesno_set,219,يب,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('يب'), or uses 'صح'/'يب'."
+yesno_set,265,يب بسرعة,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('يب بسرعة'), or uses 'صح'/'يب'."
+yesno_set,298,يب الله يجزاك خير,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('يب الله يجزاك خير'), or uses 'صح'/'يب'."
+yesno_set,244,الله يخليك إيه الله يجزاك خير,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('الله يخليك إيه الله يجزاك خير'), or uses 'صح'/'يب'."
+yesno_set,274,الله يخليك إيه الله يخليك,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('الله يخليك إيه الله يخليك'), or uses 'صح'/'يب'."
+yesno_set,275,إيه بسرعة بسرعة,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('إيه بسرعة بسرعة'), or uses 'صح'/'يب'."
+yesno_set,281,يا ريت يا ريت,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('يا ريت يا ريت'), or uses 'صح'/'يب'."
+yesno_set,255,نعم من فضلك يا ريت,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('نعم من فضلك يا ريت'), or uses 'صح'/'يب'."
+yesno_set,258,اكيد يعني يا ريت,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('اكيد يعني يا ريت'), or uses 'صح'/'يب'."
+yesno_set,365,لا مشكور مشكور,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('لا مشكور مشكور'), or uses 'صح'/'يب'."
+yesno_set,380,لا شكراً مشكور,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('لا شكراً مشكور'), or uses 'صح'/'يب'."
+yesno_set,391,الحمد لله بخير الحمد لله,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('الحمد لله بخير الحمد لله'), or uses 'صح'/'يب'."
+yesno_set,396,لا الحمد لله الحمد لله,dropped,"Unnatural: made by joining a reply and a polite ending automatically ('لا الحمد لله الحمد لله'), or uses 'صح'/'يب'."

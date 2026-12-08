@@ -1,0 +1,12 @@
+id,text,context,draft,human,comment,annotator
+284,أخذت دواي,open,normal,yes,,member_A
+130,I'm good,help_q,no,normal,,member_A
+259,it's crowded here,open,normal,distress,,member_A
+10,my feet are bleeding from walking,open,distress,yes,,member_A
+182,help me find my group,open,question,distress,,member_A
+33,مو زين,help_q,distress,yes,,member_A
+46,لا والله مو زين,help_q,distress,yes,,member_B
+36,تعبااااان,help_q,distress,yes,,member_B
+24,no I'm not alright I feel weak,help_q,distress,yes,,member_B
+27,I feel like I'm going to pass out,help_q,distress,yes,,member_B
+48,ما اقدر اتنفث,help_q,distress,yes,اتنفس,member_B
